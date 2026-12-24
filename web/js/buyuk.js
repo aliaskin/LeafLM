@@ -55,10 +55,10 @@ export function dugmeEkle(alan, kaynakAl) {
     b.disabled = true; cevap.hidden = false; cevap.textContent = "Büyük model bakıyor…";
     try {
       const r = await fetch("api/buyuk", { method: "POST", headers: { "Content-Type": "image/jpeg", "X-Leaflm-Izin": "evet" }, body: foto, signal: AbortSignal.timeout(45000) }), j = await r.json();
-      if (!r.ok) throw new Error(typeof j.detail === "string" ? j.detail : "");
+      if (!r.ok) { b.disabled = false; cevap.textContent = typeof j.detail === "string" ? j.detail : "Büyük model bu fotoğrafa bakamadı."; return; }
       adlar ??= await Promise.all([json("data/hastaliklar.json"), json("data/bitkiler.json")]);
       cevap.textContent = cumle(j.adaylar, ...adlar).metin; b.remove();
-    } catch (e) { b.disabled = false; cevap.textContent = e.name === "TimeoutError" ? "Büyük model zamanında cevap vermedi. Yeniden dene." : e.message || "Büyük modele ulaşamadım. Yeniden dene."; }
+    } catch (e) { b.disabled = false; cevap.textContent = e.name === "TimeoutError" ? "Büyük model zamanında cevap vermedi. Yeniden dene." : "Büyük modele ulaşamadım. Yeniden dene."; }
   });
   alan.append(b, cevap);
 }
