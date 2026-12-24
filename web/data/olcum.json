@@ -1,43 +1,43 @@
 {
  "lab": {
-  "dogruluk": 0.9682,
+  "dogruluk": 0.9836,
   "adet": 1100
  },
  "saha": {
-  "dogruluk": 0.678,
+  "dogruluk": 0.7119,
   "adet": 236
  },
  "lab_urun": {
-  "dogruluk": 0.9964,
+  "dogruluk": 0.9982,
   "adet": 1100
  },
  "saha_urun": {
-  "dogruluk": 0.839,
+  "dogruluk": 0.8644,
   "adet": 236
  },
  "yaprak_degil": {
-  "dogruluk": 0.97,
+  "dogruluk": 0.98,
   "adet": 200
  },
  "uygulama_saha": {
   "n": 236,
-  "yaprak": 187,
+  "yaprak": 186,
   "urunD": 175,
-  "durum": 166,
-  "durumD": 129,
-  "tur": 16,
-  "b": 33,
+  "durum": 163,
+  "durumD": 130,
+  "tur": 14,
+  "b": 36,
   "saglikYanlis": 0
  },
  "uygulama_lab": {
   "n": 1100,
-  "yaprak": 1080,
-  "urunD": 1077,
-  "durum": 984,
-  "durumD": 969,
+  "yaprak": 1089,
+  "urunD": 1087,
+  "durum": 1018,
+  "durumD": 1004,
   "tur": 4,
-  "b": 16,
-  "saglikYanlis": 0
+  "b": 7,
+  "saglikYanlis": 2
  },
- "model_bayt": 11270933
+ "model_bayt": 11270958
 }

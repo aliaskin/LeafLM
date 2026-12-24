@@ -39,9 +39,9 @@ Eğitimde kullanılmayan fotoğraflarla:
 | | Laboratuvar (PlantVillage) | İnternetten toplanmış fotoğraflar (PlantDoc) |
 |---|---|---|
 | Fotoğraf | 1100 | 236 |
-| Bitki ve hastalık birlikte doğru | %96,8 | %67,8 |
-| Bitkinin adı doğru | %99,6 | %83,9 |
-| Uygulama bir durum söylediğinde doğru | %98,5 (984 fotoğraf) | %77,7 (166 fotoğraf) |
+| Bitki ve hastalık birlikte doğru | %98,4 | %71,2 |
+| Bitkinin adı doğru | %99,8 | %86,4 |
+| Uygulama bir durum söylediğinde doğru | %98,6 (1018 fotoğraf) | %79,8 (163 fotoğraf) |
 
 PlantDoc testi küçük (236 fotoğraf), bu yüzden birkaç puanlık oynama normaldir.
 <!--/OLCUM-->
