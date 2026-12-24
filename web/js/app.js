@@ -1,11 +1,14 @@
 // Arayüz: kamera, fotoğraf, öğretme ve son bakılanlar. Tanıma işi tani.js içinde.
 import * as Tani from "./tani.js";
 import * as Gecmis from "./gecmis.js";
+import * as Buyuk from "./buyuk.js";
+import { Tempo } from "./tempo.js";
 import { el, dugme, karar, sonucKarti, bolum } from "./kart.js";
 import { sayfayiYaz } from "./sayfa.js";
 
 const $ = id => document.getElementById(id);
 const uyg = $("uygulama"), video = $("video"), tuval = $("tuval");
+const tempo = new Tempo();
 let akis = null, canli = false, donuyor = false, yon = "environment", son = null, sira = 0, modelHazir = false, veriHazir;
 const veri = new Promise(ok => veriHazir = ok);
 
@@ -52,20 +55,23 @@ async function kameraAc() {
   return true;
 }
 function bakmayaBasla() {
-  canli = true; Tani.kareSifirla(); son = null; $("dondur").textContent = "Dondur"; etiket("Bakıyorum…");
+  canli = true; Tani.kareSifirla(); tempo.sifirla(); son = null; $("dondur").textContent = "Dondur"; etiket("Bakıyorum…");
   const k = el("article", null, "sonuc bekle"); k.append(el("h2", "Bakıyorum"), el("p", "Tek bir yaprağı çerçeveye al ve yaklaş. Adını bulunca burada yazar.")); yerlestir(k); dongu();
 }
 const dondur = () => { canli = false; video.pause(); etiket("Görüntü donduruldu"); $("dondur").textContent = "Devam et"; };
 async function dongu() {
   if (donuyor) return; donuyor = true;
   try { await modelBekle(); } catch { donuyor = false; return; }
+  let yerlesti = false; // ekrandaki ad son karede de aynı çıktı mı
   while (canli) {
     if (video.readyState >= 2 && !document.hidden) try {
-      const p = videoKes(0.86), r = await Tani.kareBak(p, kucukResim()); if (!canli) break;
+      const p = videoKes(0.86); if (!tempo.bak(p, yerlesti, performance.now())) { await new Promise(r => setTimeout(r, 250)); continue; }
+      const t0 = performance.now(), r = await Tani.kareBak(p, kucukResim()); tempo.olc(performance.now() - t0); if (!canli) break;
       etiket("Canlı");
+      yerlesti = !!son?.adVar && r.s.anahtar === son.anahtar;
       if (r.s.anahtar === son?.anahtar) Object.assign(son, { v: r.s.v, kucuk: r.s.kucuk }); else if (r.kararli) goster(r.s, "kamera");
     } catch (e) { dondur(); mesaj("Bir şey ters gitti", "Görüntüye bakarken hata oldu: " + e.message); }
-    await new Promise(r => setTimeout(r, 120));
+    await new Promise(r => setTimeout(r, tempo.bekle(yerlesti)));
   }
   donuyor = false; if (canli) dongu();
 }
@@ -94,6 +100,7 @@ function goster(s, kaynak) {
     if (kaynak !== "ornek") { Gecmis.ekle(s, kaynak); gecmisYaz(); }
   } else {
     alt = el("div", null, "dogru"); alt.append(el("span", "Tanımadığım bir bitki olabilir."), dugme("Bu bitkiyi öğret", () => { if (canli) dondur(); ogretPenceresi({ eldeki: s }); }));
+    Buyuk.dugmeEkle(alt, () => { if (canli) dondur(); return akis ? { kaynak: video, w: video.videoWidth, h: video.videoHeight } : { kaynak: tuval, w: tuval.width, h: tuval.height }; });
   }
   yerlestir(sonucKarti(s, { alt, acinca: () => { if (canli) dondur(); } }));
 }
@@ -185,7 +192,8 @@ gecmisYaz();
 (async () => {
   try {
     await Tani.yukle(o => { $("cubuk").value = o * 100; $("yuklemeMetin").textContent = `Modeller iniyor, ${Tani.yuzde(o)}`; });
-    Tani.hazir.then(() => { modelHazir = true; $("yukleme").classList.add("bitti"); $("yuklemeMetin").textContent = "Hazır. Fotoğrafın bu cihazdan çıkmaz."; }, e => { $("yukleme").classList.add("bitti"); $("yuklemeMetin").textContent = "Modeller yüklenemedi. Sayfayı yenile."; console.error(e); });
+    Tani.hazir.then(() => { modelHazir = true; $("yukleme").classList.add("bitti"); $("yuklemeMetin").textContent = "Hazır. " + Buyuk.gizlilik(); }, e => { $("yukleme").classList.add("bitti"); $("yuklemeMetin").textContent = "Modeller yüklenemedi. Sayfayı yenile."; console.error(e); });
+    Buyuk.baslat().then(() => { if (modelHazir) $("yuklemeMetin").textContent = "Hazır. " + Buyuk.gizlilik(); });
     Tani.baslat(); sayfayiYaz({ ogret: ad => ogretPenceresi({ ad }) }); ogretilenYaz(); veriHazir();
     Tani.adlar().forEach(x => $("adlar").append(new Option(x)));
     $("ornekler").append(...Tani.ornekFotolar().map(o => { const b = dugme(null, async () => fotograf(await (await fetch(o.yol)).blob(), true)), im = el("img"); im.src = o.yol; im.alt = o.ad; im.width = im.height = 96; b.append(im); return b; }));
