@@ -1,0 +1,138 @@
+{
+ "taranan": {
+  "bos": 29,
+  "ok": 444522,
+  "yok": 270
+ },
+ "aynı dosya": 110,
+ "aynı kare (çevrilmiş dahil)": 175,
+ "hastalık setiyle ortak": 0,
+ "fotoğrafı az diye çıkarılan tür": 0,
+ "fotoğrafçı": 31540,
+ "adı bulunan": 31540,
+ "inat_tekil": 392108,
+ "set_tekil": 127092,
+ "toplam": 519200,
+ "bitki_turu": 10000,
+ "etken_turu": 480,
+ "zararli_turu": 899,
+ "familya": 377,
+ "turkce_tur": 512,
+ "turkce_cins": 3090,
+ "katman": {
+  "1": [
+   392108,
+   11379,
+   53
+  ]
+ },
+ "lisans": {
+  "CC-BY": 309150,
+  "CC-BY-SA": 82473,
+  "CC0": 69720,
+  "CC-BY-NC": 53573,
+  "MIT": 3068,
+  "CC-BY-NC-SA": 1215,
+  "PD": 1
+ },
+ "ayrim": {
+  "egitim": 361182,
+  "test": 102113,
+  "dogrulama": 55905
+ },
+ "yetistirilen_test": 2830,
+ "durum": 89,
+ "durum_foto": 89491,
+ "durumlu_bitki": 26,
+ "set": {
+  "appleleaf9_github": {
+   "dosya": 14584,
+   "sınıfsız": 2,
+   "aynı dosya": 309,
+   "aynı kare (çevrilmiş dahil)": 557,
+   "tekil": 13716
+  },
+  "banana_leaf_disease_classification": {
+   "dosya": 1288,
+   "tekil": 1288
+  },
+  "bean_disease_uganda": {
+   "dosya": 1295,
+   "tekil": 1295
+  },
+  "blackgram_plant_leaf_disease_classification": {
+   "dosya": 1007,
+   "aynı kare (çevrilmiş dahil)": 4,
+   "tekil": 1003
+  },
+  "chilli_leaf_classification": {
+   "dosya": 10974,
+   "aynı kare (çevrilmiş dahil)": 27,
+   "aynı çekimden türetilmiş fazla kare": 7417,
+   "tekil": 3530
+  },
+  "coconut_tree_disease_classification": {
+   "dosya": 5798,
+   "aynı dosya": 34,
+   "aynı kare (çevrilmiş dahil)": 192,
+   "tekil": 5572
+  },
+  "cucumber_disease_classification": {
+   "dosya": 1805,
+   "aynı dosya": 9,
+   "aynı kare (çevrilmiş dahil)": 54,
+   "tekil": 1742
+  },
+  "guava_disease_pakistan": {
+   "dosya": 306,
+   "tekil": 306
+  },
+  "java_plum_leaf_disease_classification": {
+   "dosya": 2400,
+   "aynı dosya": 128,
+   "aynı kare (çevrilmiş dahil)": 1211,
+   "tekil": 1061
+  },
+  "mango_leaf_disease_classification": {
+   "dosya": 4000,
+   "kucuk": 3,
+   "aynı dosya": 21,
+   "aynı kare (çevrilmiş dahil)": 322,
+   "tekil": 3654
+  },
+  "onion_leaf_classification": {
+   "dosya": 4502,
+   "aynı kare (çevrilmiş dahil)": 6,
+   "aynı çekimden türetilmiş fazla kare": 1718,
+   "tekil": 2778
+  },
+  "paddy_disease_classification": {
+   "dosya": 10407,
+   "aynı dosya": 74,
+   "aynı kare (çevrilmiş dahil)": 345,
+   "tekil": 9988
+  },
+  "papaya_leaf_disease_classification": {
+   "dosya": 2159,
+   "aynı dosya": 302,
+   "tekil": 1857
+  },
+  "plantvillage_github": {
+   "dosya": 54305,
+   "aynı dosya": 21,
+   "aynı kare (çevrilmiş dahil)": 54,
+   "tekil": 54230
+  },
+  "soybean_insect_classification": {
+   "dosya": 6410,
+   "aynı dosya": 70,
+   "aynı kare (çevrilmiş dahil)": 2703,
+   "tekil": 3637
+  },
+  "tea_leaf_disease_classification": {
+   "dosya": 5867,
+   "aynı kare (çevrilmiş dahil)": 336,
+   "tekil": 5531
+  }
+ }
+}

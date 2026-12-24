@@ -1,0 +1,48 @@
+# Veri setini paketleyip bu reponun Releases bölümüne koyar. Kendiliğinden çalışmaz:
+# Actions > Veri paketleri > Run workflow. Yarıda kalırsa yeniden başlatın, yüklenmiş paketleri atlar.
+name: Veri paketleri
+on:
+  workflow_dispatch:
+    inputs:
+      katman:
+        description: Hangi katman (önce 1'i deneyin)
+        type: choice
+        options: ["1", "2", "3", "hepsi"]
+        default: "1"
+permissions:
+  contents: write
+concurrency: veri-paketleri
+env:
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs:
+      paketler: ${{ steps.p.outputs.paketler }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pandas pyarrow requests pillow
+      - run: gh release view veri-v1 >/dev/null 2>&1 || gh release create veri-v1 --title "Leaf LM veri seti v1" --notes-file veri/SURUM_NOTU.md --latest=false
+      - id: p
+        env:
+          KATMAN: ${{ inputs.katman }}
+        run: |
+          python veri/paketle.py --liste "$KATMAN" > hepsi.json
+          gh release view veri-v1 --json assets --jq '[.assets[]|select(.state=="uploaded")|.name|rtrimstr(".tar")]' > var.json
+          echo "paketler=$(jq -c --slurpfile v var.json '. - $v[0]' hepsi.json)" >> "$GITHUB_OUTPUT"
+  paket:
+    needs: liste
+    if: needs.liste.outputs.paketler != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        paket: ${{ fromJSON(needs.liste.outputs.paketler) }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pandas pyarrow requests pillow
+      - env:
+          PAKET: ${{ matrix.paket }}
+        run: python veri/paketle.py "$PAKET" cikti && gh release upload veri-v1 "cikti/$PAKET.tar" --clobber
