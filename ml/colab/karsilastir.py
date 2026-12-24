@@ -86,7 +86,6 @@ def main(kok, sitede="canli"):
                  f"| {s['once']['rouge_l']} | {s['sonra']['rouge_l']} |" for s in dil]
     (kok / "KARSILASTIRMA.md").write_text("\n".join(yazi) + "\n", encoding="utf-8")
     (kok / "karar.json").write_text(json.dumps(karar, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("\n".join(yazi))
     return karar
 
 
@@ -96,3 +95,4 @@ if __name__ == "__main__":
     p.add_argument("--sitede", default="canli")
     a = p.parse_args()
     main(a.kok, a.sitede)
+    print(Path(a.kok, "KARSILASTIRMA.md").read_text(encoding="utf-8"))

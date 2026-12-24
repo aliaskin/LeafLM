@@ -20,7 +20,8 @@ Büyük modeller telefona sığmaz, öğretmen olurlar. `birlesik` deneyi üçü
 1. Bir kişi Drive'da `LeafLM` klasörü açıp diğer ikisiyle **düzenleyebilir** olarak paylaşır. Diğerleri klasöre sağ tıklayıp
    **Düzenle > Kısayol ekle > Drive'ım** der. Kısayol Drive'ın ana sayfasında durmalı.
 2. Repo herkese açık değilse herkes kendi GitHub anahtarını Colab'da sol menüdeki **Secrets** bölümüne `GITHUB_TOKEN` adıyla koyar.
-3. Defteri Colab'da aç: **Dosya > Not defterini aç > GitHub**, `aliaskin/LeafLM`.
+3. Defteri Colab'da aç: **Dosya > Not defterini aç > GitHub**, `aliaskin/LeafLM`, dal olarak `colab-egitim` (defterler `main` dalına geçince `main`). Repo özelse
+   özel repoları göster kutusunu işaretle.
 4. **Çalışma zamanı > Türünü değiştir > T4 GPU**, ilk hücrede `KISI` sayını yaz, **Tümünü çalıştır**.
 
 Anahtarlar koda, repoya, sohbete yazılmaz. Herkes yalnız kendi hesabını kullanır: Colab, sınırı aşmak için birden çok hesap
@@ -44,4 +45,10 @@ kullanmayı yasaklıyor.
 
 ## Denenen ve denenmeyen
 
-BURAYA
+**Denenen (ekran kartsız bir bilgisayarda, gerçek fotoğraflarla küçük kümelerde):** fotoğraf indirme, zorla kapatılan
+eğitimin kaldığı yerden sürmesi, iki öğretmenden öğrenen küçük model, dışa aktarılan dosyanın eğitilen modelle aynı cevabı
+vermesi, karşılaştırma ve 1, 2, 4, 5 numaralı defterlerin baştan sona çalışması. Sitedeki hastalık modeli bu düzende
+PlantVillage'da %98,4, PlantDoc'ta %68,6 veriyor. Sitenin kendi ölçümü %98,4 ve %71,2, fark fotoğraf kırpmasından olabilir.
+
+**Denenmeyen:** gerçek Colab, T4 kartı, 88 bin fotoğrafın tamamı, büyük gövdeler, paylaşılan Drive klasörü, gerçek Gemini
+anahtarı ve Mac'teki Colab bağlantısı. İlk çalıştırmada `TUR = 1` yapıp `DENEY` adını `deneme` koyun, akışın bittiğini görün.

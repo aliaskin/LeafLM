@@ -18,13 +18,16 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     for k in ("gorev", "liste", "onnx", "deney", "cikti"):
         p.add_argument("--" + k, required=True)
-    p.add_argument("--siniflar", help="modelin sınıf sırası (JSON liste). Verilmezse listedeki sınıfların sırası")
+    p.add_argument("--siniflar", help="modelin sınıf sırası (JSON liste ya da web/data/bitkiler.json). Verilmezse listedeki sınıfların sırası")
     p.add_argument("--foto", default="/content/foto")
     p.add_argument("--kisi", default="1")
     a = p.parse_args()
     satirlar = O.liste_oku(a.liste)
     imza, ad = O.surum(satirlar), sorted({s["sinif"] for s in satirlar})
-    siniflar = json.load(open(a.siniflar, encoding="utf-8")) if a.siniflar else [c for c in ad if c != "_not_leaf"] + ["_not_leaf"] * ("_not_leaf" in ad)
+    siniflar = [c for c in ad if c != "_not_leaf"] + ["_not_leaf"] * ("_not_leaf" in ad)
+    if a.siniflar:
+        siniflar = json.loads(Path(a.siniflar).read_text(encoding="utf-8"))
+        siniflar = siniflar["siralama"] if isinstance(siniflar, dict) else siniflar  # web/data/bitkiler.json
     satirlar = O.fotograflari_hazirla([s for s in satirlar if s["ayrim"] != "train"], a.foto, Path(a.cikti) / "fotolar" / a.gorev, a.kisi)
     secenek = ort.SessionOptions()
     secenek.log_severity_level = 3
