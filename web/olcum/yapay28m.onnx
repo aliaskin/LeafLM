@@ -1,0 +1,1658 @@
+pytorch2.16.0:¡ú
+N
+stem.0.weight_boystem.0.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.0.blocks.0.conv_dw.weight_boy stages.0.blocks.0.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.0.blocks.1.conv_dw.weight_boy stages.0.blocks.1.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.0.blocks.2.conv_dw.weight_boy stages.0.blocks.2.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+l
+ stages.1.downsample.1.weight_boystages.1.downsample.1.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.1.blocks.0.conv_dw.weight_boy stages.1.blocks.0.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+p
+"stages.1.blocks.0.mlp.fc1.bias_boystages.1.blocks.0.mlp.fc1.bias"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.1.blocks.1.conv_dw.weight_boy stages.1.blocks.1.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.1.blocks.2.conv_dw.weight_boy stages.1.blocks.2.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+l
+ stages.2.downsample.1.weight_boystages.2.downsample.1.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.2.blocks.0.conv_dw.weight_boy stages.2.blocks.0.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+p
+"stages.2.blocks.0.mlp.fc1.bias_boystages.2.blocks.0.mlp.fc1.bias"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.2.blocks.1.conv_dw.weight_boy stages.2.blocks.1.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.2.blocks.2.conv_dw.weight_boy stages.2.blocks.2.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.2.blocks.3.conv_dw.weight_boy stages.2.blocks.3.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.2.blocks.4.conv_dw.weight_boy stages.2.blocks.4.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.2.blocks.5.conv_dw.weight_boy stages.2.blocks.5.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.2.blocks.6.conv_dw.weight_boy stages.2.blocks.6.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.2.blocks.7.conv_dw.weight_boy stages.2.blocks.7.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.2.blocks.8.conv_dw.weight_boy stages.2.blocks.8.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+l
+ stages.3.downsample.1.weight_boystages.3.downsample.1.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.3.blocks.0.conv_dw.weight_boy stages.3.blocks.0.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+n
+!stages.3.blocks.0.norm.weight_boystages.3.blocks.0.norm.weight"ConstantOfShape*
+value*"
+×#<Bv 
+p
+"stages.3.blocks.0.mlp.fc1.bias_boystages.3.blocks.0.mlp.fc1.bias"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.3.blocks.1.conv_dw.weight_boy stages.3.blocks.1.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+t
+$stages.3.blocks.2.conv_dw.weight_boy stages.3.blocks.2.conv_dw.weight"ConstantOfShape*
+value*"
+×#<Bv 
+P
+head.fc.weight_boyhead.fc.weight"ConstantOfShape*
+value*"
+×#<Bv 
+L
+head.fc.bias_boyhead.fc.bias"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_601_boyonnx::MatMul_601"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_602_boyonnx::MatMul_602"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_604_boyonnx::MatMul_604"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_605_boyonnx::MatMul_605"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_607_boyonnx::MatMul_607"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_608_boyonnx::MatMul_608"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_610_boyonnx::MatMul_610"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_611_boyonnx::MatMul_611"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_613_boyonnx::MatMul_613"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_614_boyonnx::MatMul_614"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_616_boyonnx::MatMul_616"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_617_boyonnx::MatMul_617"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_619_boyonnx::MatMul_619"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_620_boyonnx::MatMul_620"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_622_boyonnx::MatMul_622"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_623_boyonnx::MatMul_623"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_625_boyonnx::MatMul_625"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_626_boyonnx::MatMul_626"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_628_boyonnx::MatMul_628"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_629_boyonnx::MatMul_629"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_631_boyonnx::MatMul_631"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_632_boyonnx::MatMul_632"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_634_boyonnx::MatMul_634"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_635_boyonnx::MatMul_635"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_637_boyonnx::MatMul_637"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_638_boyonnx::MatMul_638"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_640_boyonnx::MatMul_640"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_641_boyonnx::MatMul_641"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_643_boyonnx::MatMul_643"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_644_boyonnx::MatMul_644"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_646_boyonnx::MatMul_646"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_647_boyonnx::MatMul_647"ConstantOfShape*
+value*"
+×#<Bv 
+N
+onnx::Mul_648_boyonnx::Mul_648"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_649_boyonnx::MatMul_649"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_650_boyonnx::MatMul_650"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_652_boyonnx::MatMul_652"ConstantOfShape*
+value*"
+×#<Bv 
+T
+onnx::MatMul_653_boyonnx::MatMul_653"ConstantOfShape*
+value*"
+×#<Bv 
+5
+onnx::Mul_648onnx::Mul_654Identity_54"Identity
+5
+onnx::Mul_648onnx::Mul_651Identity_55"Identity
+5
+onnx::Mul_621onnx::Mul_645Identity_56"Identity
+5
+onnx::Mul_621onnx::Mul_642Identity_57"Identity
+5
+onnx::Mul_621onnx::Mul_639Identity_58"Identity
+5
+onnx::Mul_621onnx::Mul_636Identity_59"Identity
+5
+onnx::Mul_621onnx::Mul_633Identity_60"Identity
+5
+onnx::Mul_621onnx::Mul_630Identity_61"Identity
+5
+onnx::Mul_621onnx::Mul_627Identity_62"Identity
+5
+onnx::Mul_621onnx::Mul_624Identity_63"Identity
+5
+onnx::Mul_612onnx::Mul_618Identity_64"Identity
+5
+onnx::Mul_612onnx::Mul_615Identity_65"Identity
+5
+onnx::Mul_603onnx::Mul_609Identity_66"Identity
+5
+onnx::Mul_603onnx::Mul_606Identity_67"Identity
+G
+stages.1.blocks.0.mlp.fc1.biashead.norm.biasIdentity_68"Identity
+H
+stages.3.blocks.0.norm.weighthead.norm.weightIdentity_69"Identity
+W
+stages.1.blocks.0.mlp.fc1.biasstages.3.blocks.2.mlp.fc2.biasIdentity_70"Identity
+W
+stages.3.blocks.0.mlp.fc1.biasstages.3.blocks.2.mlp.fc1.biasIdentity_71"Identity
+T
+stages.1.blocks.0.mlp.fc1.biasstages.3.blocks.2.norm.biasIdentity_72"Identity
+U
+stages.3.blocks.0.norm.weightstages.3.blocks.2.norm.weightIdentity_73"Identity
+W
+stages.1.blocks.0.mlp.fc1.biasstages.3.blocks.2.conv_dw.biasIdentity_74"Identity
+W
+stages.1.blocks.0.mlp.fc1.biasstages.3.blocks.1.mlp.fc2.biasIdentity_75"Identity
+W
+stages.3.blocks.0.mlp.fc1.biasstages.3.blocks.1.mlp.fc1.biasIdentity_76"Identity
+T
+stages.1.blocks.0.mlp.fc1.biasstages.3.blocks.1.norm.biasIdentity_77"Identity
+U
+stages.3.blocks.0.norm.weightstages.3.blocks.1.norm.weightIdentity_78"Identity
+W
+stages.1.blocks.0.mlp.fc1.biasstages.3.blocks.1.conv_dw.biasIdentity_79"Identity
+W
+stages.1.blocks.0.mlp.fc1.biasstages.3.blocks.0.mlp.fc2.biasIdentity_80"Identity
+T
+stages.1.blocks.0.mlp.fc1.biasstages.3.blocks.0.norm.biasIdentity_81"Identity
+W
+stages.1.blocks.0.mlp.fc1.biasstages.3.blocks.0.conv_dw.biasIdentity_82"Identity
+S
+stages.1.blocks.0.mlp.fc1.biasstages.3.downsample.1.biasIdentity_83"Identity
+S
+stages.0.blocks.0.mlp.fc1.biasstages.3.downsample.0.biasIdentity_84"Identity
+T
+stages.2.blocks.0.norm.weightstages.3.downsample.0.weightIdentity_85"Identity
+W
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.8.mlp.fc2.biasIdentity_86"Identity
+W
+stages.2.blocks.0.mlp.fc1.biasstages.2.blocks.8.mlp.fc1.biasIdentity_87"Identity
+T
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.8.norm.biasIdentity_88"Identity
+U
+stages.2.blocks.0.norm.weightstages.2.blocks.8.norm.weightIdentity_89"Identity
+W
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.8.conv_dw.biasIdentity_90"Identity
+W
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.7.mlp.fc2.biasIdentity_91"Identity
+W
+stages.2.blocks.0.mlp.fc1.biasstages.2.blocks.7.mlp.fc1.biasIdentity_92"Identity
+T
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.7.norm.biasIdentity_93"Identity
+U
+stages.2.blocks.0.norm.weightstages.2.blocks.7.norm.weightIdentity_94"Identity
+W
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.7.conv_dw.biasIdentity_95"Identity
+W
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.6.mlp.fc2.biasIdentity_96"Identity
+W
+stages.2.blocks.0.mlp.fc1.biasstages.2.blocks.6.mlp.fc1.biasIdentity_97"Identity
+T
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.6.norm.biasIdentity_98"Identity
+U
+stages.2.blocks.0.norm.weightstages.2.blocks.6.norm.weightIdentity_99"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.6.conv_dw.biasIdentity_100"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.5.mlp.fc2.biasIdentity_101"Identity
+X
+stages.2.blocks.0.mlp.fc1.biasstages.2.blocks.5.mlp.fc1.biasIdentity_102"Identity
+U
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.5.norm.biasIdentity_103"Identity
+V
+stages.2.blocks.0.norm.weightstages.2.blocks.5.norm.weightIdentity_104"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.5.conv_dw.biasIdentity_105"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.4.mlp.fc2.biasIdentity_106"Identity
+X
+stages.2.blocks.0.mlp.fc1.biasstages.2.blocks.4.mlp.fc1.biasIdentity_107"Identity
+U
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.4.norm.biasIdentity_108"Identity
+V
+stages.2.blocks.0.norm.weightstages.2.blocks.4.norm.weightIdentity_109"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.4.conv_dw.biasIdentity_110"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.3.mlp.fc2.biasIdentity_111"Identity
+X
+stages.2.blocks.0.mlp.fc1.biasstages.2.blocks.3.mlp.fc1.biasIdentity_112"Identity
+U
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.3.norm.biasIdentity_113"Identity
+V
+stages.2.blocks.0.norm.weightstages.2.blocks.3.norm.weightIdentity_114"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.3.conv_dw.biasIdentity_115"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.2.mlp.fc2.biasIdentity_116"Identity
+X
+stages.2.blocks.0.mlp.fc1.biasstages.2.blocks.2.mlp.fc1.biasIdentity_117"Identity
+U
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.2.norm.biasIdentity_118"Identity
+V
+stages.2.blocks.0.norm.weightstages.2.blocks.2.norm.weightIdentity_119"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.2.conv_dw.biasIdentity_120"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.1.mlp.fc2.biasIdentity_121"Identity
+X
+stages.2.blocks.0.mlp.fc1.biasstages.2.blocks.1.mlp.fc1.biasIdentity_122"Identity
+U
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.1.norm.biasIdentity_123"Identity
+V
+stages.2.blocks.0.norm.weightstages.2.blocks.1.norm.weightIdentity_124"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.1.conv_dw.biasIdentity_125"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.0.mlp.fc2.biasIdentity_126"Identity
+U
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.0.norm.biasIdentity_127"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.2.blocks.0.conv_dw.biasIdentity_128"Identity
+T
+stages.0.blocks.0.mlp.fc1.biasstages.2.downsample.1.biasIdentity_129"Identity
+P
+stages.1.downsample.1.biasstages.2.downsample.0.biasIdentity_130"Identity
+U
+stages.1.blocks.0.norm.weightstages.2.downsample.0.weightIdentity_131"Identity
+T
+stages.1.downsample.1.biasstages.1.blocks.2.mlp.fc2.biasIdentity_132"Identity
+X
+stages.1.blocks.0.mlp.fc1.biasstages.1.blocks.2.mlp.fc1.biasIdentity_133"Identity
+Q
+stages.1.downsample.1.biasstages.1.blocks.2.norm.biasIdentity_134"Identity
+V
+stages.1.blocks.0.norm.weightstages.1.blocks.2.norm.weightIdentity_135"Identity
+T
+stages.1.downsample.1.biasstages.1.blocks.2.conv_dw.biasIdentity_136"Identity
+T
+stages.1.downsample.1.biasstages.1.blocks.1.mlp.fc2.biasIdentity_137"Identity
+X
+stages.1.blocks.0.mlp.fc1.biasstages.1.blocks.1.mlp.fc1.biasIdentity_138"Identity
+Q
+stages.1.downsample.1.biasstages.1.blocks.1.norm.biasIdentity_139"Identity
+V
+stages.1.blocks.0.norm.weightstages.1.blocks.1.norm.weightIdentity_140"Identity
+T
+stages.1.downsample.1.biasstages.1.blocks.1.conv_dw.biasIdentity_141"Identity
+T
+stages.1.downsample.1.biasstages.1.blocks.0.mlp.fc2.biasIdentity_142"Identity
+Q
+stages.1.downsample.1.biasstages.1.blocks.0.norm.biasIdentity_143"Identity
+T
+stages.1.downsample.1.biasstages.1.blocks.0.conv_dw.biasIdentity_144"Identity
+A
+stem.0.biasstages.1.downsample.0.biasIdentity_145"Identity
+E
+stem.1.weightstages.1.downsample.0.weightIdentity_146"Identity
+E
+stem.0.biasstages.0.blocks.2.mlp.fc2.biasIdentity_147"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.0.blocks.2.mlp.fc1.biasIdentity_148"Identity
+B
+stem.0.biasstages.0.blocks.2.norm.biasIdentity_149"Identity
+F
+stem.1.weightstages.0.blocks.2.norm.weightIdentity_150"Identity
+E
+stem.0.biasstages.0.blocks.2.conv_dw.biasIdentity_151"Identity
+E
+stem.0.biasstages.0.blocks.1.mlp.fc2.biasIdentity_152"Identity
+X
+stages.0.blocks.0.mlp.fc1.biasstages.0.blocks.1.mlp.fc1.biasIdentity_153"Identity
+B
+stem.0.biasstages.0.blocks.1.norm.biasIdentity_154"Identity
+F
+stem.1.weightstages.0.blocks.1.norm.weightIdentity_155"Identity
+E
+stem.0.biasstages.0.blocks.1.conv_dw.biasIdentity_156"Identity
+E
+stem.0.biasstages.0.blocks.0.mlp.fc2.biasIdentity_157"Identity
+B
+stem.0.biasstages.0.blocks.0.norm.biasIdentity_158"Identity
+F
+stem.1.weightstages.0.blocks.0.norm.weightIdentity_159"Identity
+E
+stem.0.biasstages.0.blocks.0.conv_dw.biasIdentity_160"Identity
+2
+stem.0.biasstem.1.biasIdentity_161"Identity
+²
+x
+stem.0.weight
+stem.0.bias/stem/stem.0/Conv_output_0/stem/stem.0/Conv"Conv*
+	dilations@@ *
+group *
+kernel_shape@@ *
+pads@ @ @ @  *
+strides@@ 
+s
+/stem/stem.0/Conv_output_0/stem/stem.1/Transpose_output_0/stem/stem.1/Transpose"	Transpose*
+perm@ @@@ 
+Å
+/stem/stem.1/Transpose_output_0
+stem.1.weight
+stem.1.bias(/stem/stem.1/LayerNormalization_output_0/stem/stem.1/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+…
+(/stem/stem.1/LayerNormalization_output_0!/stem/stem.1/Transpose_1_output_0/stem/stem.1/Transpose_1"	Transpose*
+perm@ @@@ 
+°
+!/stem/stem.1/Transpose_1_output_0
+ stages.0.blocks.0.conv_dw.weight
+stages.0.blocks.0.conv_dw.bias6/stages/stages.0/blocks/blocks.0/conv_dw/Conv_output_0-/stages/stages.0/blocks/blocks.0/conv_dw/Conv"Conv*
+	dilations@@ *
+group` *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.0/blocks/blocks.0/conv_dw/Conv_output_03/stages/stages.0/blocks/blocks.0/Transpose_output_0*/stages/stages.0/blocks/blocks.0/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.0/blocks/blocks.0/Transpose_output_0
+stages.0.blocks.0.norm.weight
+stages.0.blocks.0.norm.biasA/stages/stages.0/blocks/blocks.0/norm/LayerNormalization_output_08/stages/stages.0/blocks/blocks.0/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.0/blocks/blocks.0/norm/LayerNormalization_output_0
+onnx::MatMul_6018/stages/stages.0/blocks/blocks.0/mlp/fc1/MatMul_output_0//stages/stages.0/blocks/blocks.0/mlp/fc1/MatMul"MatMul
+Ä
+stages.0.blocks.0.mlp.fc1.bias
+8/stages/stages.0/blocks/blocks.0/mlp/fc1/MatMul_output_05/stages/stages.0/blocks/blocks.0/mlp/fc1/Add_output_0,/stages/stages.0/blocks/blocks.0/mlp/fc1/Add"Add
+:/stages/stages.0/blocks/blocks.0/mlp/act/Constant_output_01/stages/stages.0/blocks/blocks.0/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.0/blocks/blocks.0/mlp/fc1/Add_output_0
+:/stages/stages.0/blocks/blocks.0/mlp/act/Constant_output_05/stages/stages.0/blocks/blocks.0/mlp/act/Div_output_0,/stages/stages.0/blocks/blocks.0/mlp/act/Div"Div
+¡
+5/stages/stages.0/blocks/blocks.0/mlp/act/Div_output_05/stages/stages.0/blocks/blocks.0/mlp/act/Erf_output_0,/stages/stages.0/blocks/blocks.0/mlp/act/Erf"Erf
+“</stages/stages.0/blocks/blocks.0/mlp/act/Constant_1_output_03/stages/stages.0/blocks/blocks.0/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.0/blocks/blocks.0/mlp/act/Erf_output_0
+</stages/stages.0/blocks/blocks.0/mlp/act/Constant_1_output_05/stages/stages.0/blocks/blocks.0/mlp/act/Add_output_0,/stages/stages.0/blocks/blocks.0/mlp/act/Add"Add
+Ø
+5/stages/stages.0/blocks/blocks.0/mlp/fc1/Add_output_0
+5/stages/stages.0/blocks/blocks.0/mlp/act/Add_output_05/stages/stages.0/blocks/blocks.0/mlp/act/Mul_output_0,/stages/stages.0/blocks/blocks.0/mlp/act/Mul"Mul
+“</stages/stages.0/blocks/blocks.0/mlp/act/Constant_2_output_03/stages/stages.0/blocks/blocks.0/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.0/blocks/blocks.0/mlp/act/Mul_output_0
+</stages/stages.0/blocks/blocks.0/mlp/act/Constant_2_output_07/stages/stages.0/blocks/blocks.0/mlp/act/Mul_1_output_0./stages/stages.0/blocks/blocks.0/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.0/blocks/blocks.0/mlp/act/Mul_1_output_0
+onnx::MatMul_6028/stages/stages.0/blocks/blocks.0/mlp/fc2/MatMul_output_0//stages/stages.0/blocks/blocks.0/mlp/fc2/MatMul"MatMul
+Ä
+stages.0.blocks.0.mlp.fc2.bias
+8/stages/stages.0/blocks/blocks.0/mlp/fc2/MatMul_output_05/stages/stages.0/blocks/blocks.0/mlp/fc2/Add_output_0,/stages/stages.0/blocks/blocks.0/mlp/fc2/Add"Add
+º
+5/stages/stages.0/blocks/blocks.0/mlp/fc2/Add_output_05/stages/stages.0/blocks/blocks.0/Transpose_1_output_0,/stages/stages.0/blocks/blocks.0/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.0/blocks/blocks.0/Transpose_1_output_0
+onnx::Mul_603-/stages/stages.0/blocks/blocks.0/Mul_output_0$/stages/stages.0/blocks/blocks.0/Mul"Mul
+¬
+-/stages/stages.0/blocks/blocks.0/Mul_output_0
+!/stem/stem.1/Transpose_1_output_0-/stages/stages.0/blocks/blocks.0/Add_output_0$/stages/stages.0/blocks/blocks.0/Add"Add
+¼
+-/stages/stages.0/blocks/blocks.0/Add_output_0
+ stages.0.blocks.1.conv_dw.weight
+stages.0.blocks.1.conv_dw.bias6/stages/stages.0/blocks/blocks.1/conv_dw/Conv_output_0-/stages/stages.0/blocks/blocks.1/conv_dw/Conv"Conv*
+	dilations@@ *
+group` *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.0/blocks/blocks.1/conv_dw/Conv_output_03/stages/stages.0/blocks/blocks.1/Transpose_output_0*/stages/stages.0/blocks/blocks.1/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.0/blocks/blocks.1/Transpose_output_0
+stages.0.blocks.1.norm.weight
+stages.0.blocks.1.norm.biasA/stages/stages.0/blocks/blocks.1/norm/LayerNormalization_output_08/stages/stages.0/blocks/blocks.1/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.0/blocks/blocks.1/norm/LayerNormalization_output_0
+onnx::MatMul_6048/stages/stages.0/blocks/blocks.1/mlp/fc1/MatMul_output_0//stages/stages.0/blocks/blocks.1/mlp/fc1/MatMul"MatMul
+Ä
+stages.0.blocks.1.mlp.fc1.bias
+8/stages/stages.0/blocks/blocks.1/mlp/fc1/MatMul_output_05/stages/stages.0/blocks/blocks.1/mlp/fc1/Add_output_0,/stages/stages.0/blocks/blocks.1/mlp/fc1/Add"Add
+:/stages/stages.0/blocks/blocks.1/mlp/act/Constant_output_01/stages/stages.0/blocks/blocks.1/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.0/blocks/blocks.1/mlp/fc1/Add_output_0
+:/stages/stages.0/blocks/blocks.1/mlp/act/Constant_output_05/stages/stages.0/blocks/blocks.1/mlp/act/Div_output_0,/stages/stages.0/blocks/blocks.1/mlp/act/Div"Div
+¡
+5/stages/stages.0/blocks/blocks.1/mlp/act/Div_output_05/stages/stages.0/blocks/blocks.1/mlp/act/Erf_output_0,/stages/stages.0/blocks/blocks.1/mlp/act/Erf"Erf
+“</stages/stages.0/blocks/blocks.1/mlp/act/Constant_1_output_03/stages/stages.0/blocks/blocks.1/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.0/blocks/blocks.1/mlp/act/Erf_output_0
+</stages/stages.0/blocks/blocks.1/mlp/act/Constant_1_output_05/stages/stages.0/blocks/blocks.1/mlp/act/Add_output_0,/stages/stages.0/blocks/blocks.1/mlp/act/Add"Add
+Ø
+5/stages/stages.0/blocks/blocks.1/mlp/fc1/Add_output_0
+5/stages/stages.0/blocks/blocks.1/mlp/act/Add_output_05/stages/stages.0/blocks/blocks.1/mlp/act/Mul_output_0,/stages/stages.0/blocks/blocks.1/mlp/act/Mul"Mul
+“</stages/stages.0/blocks/blocks.1/mlp/act/Constant_2_output_03/stages/stages.0/blocks/blocks.1/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.0/blocks/blocks.1/mlp/act/Mul_output_0
+</stages/stages.0/blocks/blocks.1/mlp/act/Constant_2_output_07/stages/stages.0/blocks/blocks.1/mlp/act/Mul_1_output_0./stages/stages.0/blocks/blocks.1/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.0/blocks/blocks.1/mlp/act/Mul_1_output_0
+onnx::MatMul_6058/stages/stages.0/blocks/blocks.1/mlp/fc2/MatMul_output_0//stages/stages.0/blocks/blocks.1/mlp/fc2/MatMul"MatMul
+Ä
+stages.0.blocks.1.mlp.fc2.bias
+8/stages/stages.0/blocks/blocks.1/mlp/fc2/MatMul_output_05/stages/stages.0/blocks/blocks.1/mlp/fc2/Add_output_0,/stages/stages.0/blocks/blocks.1/mlp/fc2/Add"Add
+º
+5/stages/stages.0/blocks/blocks.1/mlp/fc2/Add_output_05/stages/stages.0/blocks/blocks.1/Transpose_1_output_0,/stages/stages.0/blocks/blocks.1/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.0/blocks/blocks.1/Transpose_1_output_0
+onnx::Mul_606-/stages/stages.0/blocks/blocks.1/Mul_output_0$/stages/stages.0/blocks/blocks.1/Mul"Mul
+¸
+-/stages/stages.0/blocks/blocks.1/Mul_output_0
+-/stages/stages.0/blocks/blocks.0/Add_output_0-/stages/stages.0/blocks/blocks.1/Add_output_0$/stages/stages.0/blocks/blocks.1/Add"Add
+¼
+-/stages/stages.0/blocks/blocks.1/Add_output_0
+ stages.0.blocks.2.conv_dw.weight
+stages.0.blocks.2.conv_dw.bias6/stages/stages.0/blocks/blocks.2/conv_dw/Conv_output_0-/stages/stages.0/blocks/blocks.2/conv_dw/Conv"Conv*
+	dilations@@ *
+group` *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.0/blocks/blocks.2/conv_dw/Conv_output_03/stages/stages.0/blocks/blocks.2/Transpose_output_0*/stages/stages.0/blocks/blocks.2/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.0/blocks/blocks.2/Transpose_output_0
+stages.0.blocks.2.norm.weight
+stages.0.blocks.2.norm.biasA/stages/stages.0/blocks/blocks.2/norm/LayerNormalization_output_08/stages/stages.0/blocks/blocks.2/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.0/blocks/blocks.2/norm/LayerNormalization_output_0
+onnx::MatMul_6078/stages/stages.0/blocks/blocks.2/mlp/fc1/MatMul_output_0//stages/stages.0/blocks/blocks.2/mlp/fc1/MatMul"MatMul
+Ä
+stages.0.blocks.2.mlp.fc1.bias
+8/stages/stages.0/blocks/blocks.2/mlp/fc1/MatMul_output_05/stages/stages.0/blocks/blocks.2/mlp/fc1/Add_output_0,/stages/stages.0/blocks/blocks.2/mlp/fc1/Add"Add
+:/stages/stages.0/blocks/blocks.2/mlp/act/Constant_output_01/stages/stages.0/blocks/blocks.2/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.0/blocks/blocks.2/mlp/fc1/Add_output_0
+:/stages/stages.0/blocks/blocks.2/mlp/act/Constant_output_05/stages/stages.0/blocks/blocks.2/mlp/act/Div_output_0,/stages/stages.0/blocks/blocks.2/mlp/act/Div"Div
+¡
+5/stages/stages.0/blocks/blocks.2/mlp/act/Div_output_05/stages/stages.0/blocks/blocks.2/mlp/act/Erf_output_0,/stages/stages.0/blocks/blocks.2/mlp/act/Erf"Erf
+“</stages/stages.0/blocks/blocks.2/mlp/act/Constant_1_output_03/stages/stages.0/blocks/blocks.2/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.0/blocks/blocks.2/mlp/act/Erf_output_0
+</stages/stages.0/blocks/blocks.2/mlp/act/Constant_1_output_05/stages/stages.0/blocks/blocks.2/mlp/act/Add_output_0,/stages/stages.0/blocks/blocks.2/mlp/act/Add"Add
+Ø
+5/stages/stages.0/blocks/blocks.2/mlp/fc1/Add_output_0
+5/stages/stages.0/blocks/blocks.2/mlp/act/Add_output_05/stages/stages.0/blocks/blocks.2/mlp/act/Mul_output_0,/stages/stages.0/blocks/blocks.2/mlp/act/Mul"Mul
+“</stages/stages.0/blocks/blocks.2/mlp/act/Constant_2_output_03/stages/stages.0/blocks/blocks.2/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.0/blocks/blocks.2/mlp/act/Mul_output_0
+</stages/stages.0/blocks/blocks.2/mlp/act/Constant_2_output_07/stages/stages.0/blocks/blocks.2/mlp/act/Mul_1_output_0./stages/stages.0/blocks/blocks.2/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.0/blocks/blocks.2/mlp/act/Mul_1_output_0
+onnx::MatMul_6088/stages/stages.0/blocks/blocks.2/mlp/fc2/MatMul_output_0//stages/stages.0/blocks/blocks.2/mlp/fc2/MatMul"MatMul
+Ä
+stages.0.blocks.2.mlp.fc2.bias
+8/stages/stages.0/blocks/blocks.2/mlp/fc2/MatMul_output_05/stages/stages.0/blocks/blocks.2/mlp/fc2/Add_output_0,/stages/stages.0/blocks/blocks.2/mlp/fc2/Add"Add
+º
+5/stages/stages.0/blocks/blocks.2/mlp/fc2/Add_output_05/stages/stages.0/blocks/blocks.2/Transpose_1_output_0,/stages/stages.0/blocks/blocks.2/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.0/blocks/blocks.2/Transpose_1_output_0
+onnx::Mul_609-/stages/stages.0/blocks/blocks.2/Mul_output_0$/stages/stages.0/blocks/blocks.2/Mul"Mul
+¸
+-/stages/stages.0/blocks/blocks.2/Mul_output_0
+-/stages/stages.0/blocks/blocks.1/Add_output_0-/stages/stages.0/blocks/blocks.2/Add_output_0$/stages/stages.0/blocks/blocks.2/Add"Add
+¾
+-/stages/stages.0/blocks/blocks.2/Add_output_0;/stages/stages.1/downsample/downsample.0/Transpose_output_02/stages/stages.1/downsample/downsample.0/Transpose"	Transpose*
+perm@ @@@ 
+·
+;/stages/stages.1/downsample/downsample.0/Transpose_output_0
+stages.1.downsample.0.weight
+stages.1.downsample.0.biasD/stages/stages.1/downsample/downsample.0/LayerNormalization_output_0;/stages/stages.1/downsample/downsample.0/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+Ù
+D/stages/stages.1/downsample/downsample.0/LayerNormalization_output_0=/stages/stages.1/downsample/downsample.0/Transpose_1_output_04/stages/stages.1/downsample/downsample.0/Transpose_1"	Transpose*
+perm@ @@@ 
+Ä
+=/stages/stages.1/downsample/downsample.0/Transpose_1_output_0
+stages.1.downsample.1.weight
+stages.1.downsample.1.bias6/stages/stages.1/downsample/downsample.1/Conv_output_0-/stages/stages.1/downsample/downsample.1/Conv"Conv*
+	dilations@@ *
+group *
+kernel_shape@@ *
+pads@ @ @ @  *
+strides@@ 
+Æ
+6/stages/stages.1/downsample/downsample.1/Conv_output_0
+ stages.1.blocks.0.conv_dw.weight
+stages.1.blocks.0.conv_dw.bias6/stages/stages.1/blocks/blocks.0/conv_dw/Conv_output_0-/stages/stages.1/blocks/blocks.0/conv_dw/Conv"Conv*
+	dilations@@ *
+groupÀ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.1/blocks/blocks.0/conv_dw/Conv_output_03/stages/stages.1/blocks/blocks.0/Transpose_output_0*/stages/stages.1/blocks/blocks.0/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.1/blocks/blocks.0/Transpose_output_0
+stages.1.blocks.0.norm.weight
+stages.1.blocks.0.norm.biasA/stages/stages.1/blocks/blocks.0/norm/LayerNormalization_output_08/stages/stages.1/blocks/blocks.0/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.1/blocks/blocks.0/norm/LayerNormalization_output_0
+onnx::MatMul_6108/stages/stages.1/blocks/blocks.0/mlp/fc1/MatMul_output_0//stages/stages.1/blocks/blocks.0/mlp/fc1/MatMul"MatMul
+Ä
+stages.1.blocks.0.mlp.fc1.bias
+8/stages/stages.1/blocks/blocks.0/mlp/fc1/MatMul_output_05/stages/stages.1/blocks/blocks.0/mlp/fc1/Add_output_0,/stages/stages.1/blocks/blocks.0/mlp/fc1/Add"Add
+:/stages/stages.1/blocks/blocks.0/mlp/act/Constant_output_01/stages/stages.1/blocks/blocks.0/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.1/blocks/blocks.0/mlp/fc1/Add_output_0
+:/stages/stages.1/blocks/blocks.0/mlp/act/Constant_output_05/stages/stages.1/blocks/blocks.0/mlp/act/Div_output_0,/stages/stages.1/blocks/blocks.0/mlp/act/Div"Div
+¡
+5/stages/stages.1/blocks/blocks.0/mlp/act/Div_output_05/stages/stages.1/blocks/blocks.0/mlp/act/Erf_output_0,/stages/stages.1/blocks/blocks.0/mlp/act/Erf"Erf
+“</stages/stages.1/blocks/blocks.0/mlp/act/Constant_1_output_03/stages/stages.1/blocks/blocks.0/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.1/blocks/blocks.0/mlp/act/Erf_output_0
+</stages/stages.1/blocks/blocks.0/mlp/act/Constant_1_output_05/stages/stages.1/blocks/blocks.0/mlp/act/Add_output_0,/stages/stages.1/blocks/blocks.0/mlp/act/Add"Add
+Ø
+5/stages/stages.1/blocks/blocks.0/mlp/fc1/Add_output_0
+5/stages/stages.1/blocks/blocks.0/mlp/act/Add_output_05/stages/stages.1/blocks/blocks.0/mlp/act/Mul_output_0,/stages/stages.1/blocks/blocks.0/mlp/act/Mul"Mul
+“</stages/stages.1/blocks/blocks.0/mlp/act/Constant_2_output_03/stages/stages.1/blocks/blocks.0/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.1/blocks/blocks.0/mlp/act/Mul_output_0
+</stages/stages.1/blocks/blocks.0/mlp/act/Constant_2_output_07/stages/stages.1/blocks/blocks.0/mlp/act/Mul_1_output_0./stages/stages.1/blocks/blocks.0/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.1/blocks/blocks.0/mlp/act/Mul_1_output_0
+onnx::MatMul_6118/stages/stages.1/blocks/blocks.0/mlp/fc2/MatMul_output_0//stages/stages.1/blocks/blocks.0/mlp/fc2/MatMul"MatMul
+Ä
+stages.1.blocks.0.mlp.fc2.bias
+8/stages/stages.1/blocks/blocks.0/mlp/fc2/MatMul_output_05/stages/stages.1/blocks/blocks.0/mlp/fc2/Add_output_0,/stages/stages.1/blocks/blocks.0/mlp/fc2/Add"Add
+º
+5/stages/stages.1/blocks/blocks.0/mlp/fc2/Add_output_05/stages/stages.1/blocks/blocks.0/Transpose_1_output_0,/stages/stages.1/blocks/blocks.0/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.1/blocks/blocks.0/Transpose_1_output_0
+onnx::Mul_612-/stages/stages.1/blocks/blocks.0/Mul_output_0$/stages/stages.1/blocks/blocks.0/Mul"Mul
+Á
+-/stages/stages.1/blocks/blocks.0/Mul_output_0
+6/stages/stages.1/downsample/downsample.1/Conv_output_0-/stages/stages.1/blocks/blocks.0/Add_output_0$/stages/stages.1/blocks/blocks.0/Add"Add
+½
+-/stages/stages.1/blocks/blocks.0/Add_output_0
+ stages.1.blocks.1.conv_dw.weight
+stages.1.blocks.1.conv_dw.bias6/stages/stages.1/blocks/blocks.1/conv_dw/Conv_output_0-/stages/stages.1/blocks/blocks.1/conv_dw/Conv"Conv*
+	dilations@@ *
+groupÀ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.1/blocks/blocks.1/conv_dw/Conv_output_03/stages/stages.1/blocks/blocks.1/Transpose_output_0*/stages/stages.1/blocks/blocks.1/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.1/blocks/blocks.1/Transpose_output_0
+stages.1.blocks.1.norm.weight
+stages.1.blocks.1.norm.biasA/stages/stages.1/blocks/blocks.1/norm/LayerNormalization_output_08/stages/stages.1/blocks/blocks.1/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.1/blocks/blocks.1/norm/LayerNormalization_output_0
+onnx::MatMul_6138/stages/stages.1/blocks/blocks.1/mlp/fc1/MatMul_output_0//stages/stages.1/blocks/blocks.1/mlp/fc1/MatMul"MatMul
+Ä
+stages.1.blocks.1.mlp.fc1.bias
+8/stages/stages.1/blocks/blocks.1/mlp/fc1/MatMul_output_05/stages/stages.1/blocks/blocks.1/mlp/fc1/Add_output_0,/stages/stages.1/blocks/blocks.1/mlp/fc1/Add"Add
+:/stages/stages.1/blocks/blocks.1/mlp/act/Constant_output_01/stages/stages.1/blocks/blocks.1/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.1/blocks/blocks.1/mlp/fc1/Add_output_0
+:/stages/stages.1/blocks/blocks.1/mlp/act/Constant_output_05/stages/stages.1/blocks/blocks.1/mlp/act/Div_output_0,/stages/stages.1/blocks/blocks.1/mlp/act/Div"Div
+¡
+5/stages/stages.1/blocks/blocks.1/mlp/act/Div_output_05/stages/stages.1/blocks/blocks.1/mlp/act/Erf_output_0,/stages/stages.1/blocks/blocks.1/mlp/act/Erf"Erf
+“</stages/stages.1/blocks/blocks.1/mlp/act/Constant_1_output_03/stages/stages.1/blocks/blocks.1/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.1/blocks/blocks.1/mlp/act/Erf_output_0
+</stages/stages.1/blocks/blocks.1/mlp/act/Constant_1_output_05/stages/stages.1/blocks/blocks.1/mlp/act/Add_output_0,/stages/stages.1/blocks/blocks.1/mlp/act/Add"Add
+Ø
+5/stages/stages.1/blocks/blocks.1/mlp/fc1/Add_output_0
+5/stages/stages.1/blocks/blocks.1/mlp/act/Add_output_05/stages/stages.1/blocks/blocks.1/mlp/act/Mul_output_0,/stages/stages.1/blocks/blocks.1/mlp/act/Mul"Mul
+“</stages/stages.1/blocks/blocks.1/mlp/act/Constant_2_output_03/stages/stages.1/blocks/blocks.1/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.1/blocks/blocks.1/mlp/act/Mul_output_0
+</stages/stages.1/blocks/blocks.1/mlp/act/Constant_2_output_07/stages/stages.1/blocks/blocks.1/mlp/act/Mul_1_output_0./stages/stages.1/blocks/blocks.1/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.1/blocks/blocks.1/mlp/act/Mul_1_output_0
+onnx::MatMul_6148/stages/stages.1/blocks/blocks.1/mlp/fc2/MatMul_output_0//stages/stages.1/blocks/blocks.1/mlp/fc2/MatMul"MatMul
+Ä
+stages.1.blocks.1.mlp.fc2.bias
+8/stages/stages.1/blocks/blocks.1/mlp/fc2/MatMul_output_05/stages/stages.1/blocks/blocks.1/mlp/fc2/Add_output_0,/stages/stages.1/blocks/blocks.1/mlp/fc2/Add"Add
+º
+5/stages/stages.1/blocks/blocks.1/mlp/fc2/Add_output_05/stages/stages.1/blocks/blocks.1/Transpose_1_output_0,/stages/stages.1/blocks/blocks.1/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.1/blocks/blocks.1/Transpose_1_output_0
+onnx::Mul_615-/stages/stages.1/blocks/blocks.1/Mul_output_0$/stages/stages.1/blocks/blocks.1/Mul"Mul
+¸
+-/stages/stages.1/blocks/blocks.1/Mul_output_0
+-/stages/stages.1/blocks/blocks.0/Add_output_0-/stages/stages.1/blocks/blocks.1/Add_output_0$/stages/stages.1/blocks/blocks.1/Add"Add
+½
+-/stages/stages.1/blocks/blocks.1/Add_output_0
+ stages.1.blocks.2.conv_dw.weight
+stages.1.blocks.2.conv_dw.bias6/stages/stages.1/blocks/blocks.2/conv_dw/Conv_output_0-/stages/stages.1/blocks/blocks.2/conv_dw/Conv"Conv*
+	dilations@@ *
+groupÀ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.1/blocks/blocks.2/conv_dw/Conv_output_03/stages/stages.1/blocks/blocks.2/Transpose_output_0*/stages/stages.1/blocks/blocks.2/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.1/blocks/blocks.2/Transpose_output_0
+stages.1.blocks.2.norm.weight
+stages.1.blocks.2.norm.biasA/stages/stages.1/blocks/blocks.2/norm/LayerNormalization_output_08/stages/stages.1/blocks/blocks.2/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.1/blocks/blocks.2/norm/LayerNormalization_output_0
+onnx::MatMul_6168/stages/stages.1/blocks/blocks.2/mlp/fc1/MatMul_output_0//stages/stages.1/blocks/blocks.2/mlp/fc1/MatMul"MatMul
+Ä
+stages.1.blocks.2.mlp.fc1.bias
+8/stages/stages.1/blocks/blocks.2/mlp/fc1/MatMul_output_05/stages/stages.1/blocks/blocks.2/mlp/fc1/Add_output_0,/stages/stages.1/blocks/blocks.2/mlp/fc1/Add"Add
+:/stages/stages.1/blocks/blocks.2/mlp/act/Constant_output_01/stages/stages.1/blocks/blocks.2/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.1/blocks/blocks.2/mlp/fc1/Add_output_0
+:/stages/stages.1/blocks/blocks.2/mlp/act/Constant_output_05/stages/stages.1/blocks/blocks.2/mlp/act/Div_output_0,/stages/stages.1/blocks/blocks.2/mlp/act/Div"Div
+¡
+5/stages/stages.1/blocks/blocks.2/mlp/act/Div_output_05/stages/stages.1/blocks/blocks.2/mlp/act/Erf_output_0,/stages/stages.1/blocks/blocks.2/mlp/act/Erf"Erf
+“</stages/stages.1/blocks/blocks.2/mlp/act/Constant_1_output_03/stages/stages.1/blocks/blocks.2/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.1/blocks/blocks.2/mlp/act/Erf_output_0
+</stages/stages.1/blocks/blocks.2/mlp/act/Constant_1_output_05/stages/stages.1/blocks/blocks.2/mlp/act/Add_output_0,/stages/stages.1/blocks/blocks.2/mlp/act/Add"Add
+Ø
+5/stages/stages.1/blocks/blocks.2/mlp/fc1/Add_output_0
+5/stages/stages.1/blocks/blocks.2/mlp/act/Add_output_05/stages/stages.1/blocks/blocks.2/mlp/act/Mul_output_0,/stages/stages.1/blocks/blocks.2/mlp/act/Mul"Mul
+“</stages/stages.1/blocks/blocks.2/mlp/act/Constant_2_output_03/stages/stages.1/blocks/blocks.2/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.1/blocks/blocks.2/mlp/act/Mul_output_0
+</stages/stages.1/blocks/blocks.2/mlp/act/Constant_2_output_07/stages/stages.1/blocks/blocks.2/mlp/act/Mul_1_output_0./stages/stages.1/blocks/blocks.2/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.1/blocks/blocks.2/mlp/act/Mul_1_output_0
+onnx::MatMul_6178/stages/stages.1/blocks/blocks.2/mlp/fc2/MatMul_output_0//stages/stages.1/blocks/blocks.2/mlp/fc2/MatMul"MatMul
+Ä
+stages.1.blocks.2.mlp.fc2.bias
+8/stages/stages.1/blocks/blocks.2/mlp/fc2/MatMul_output_05/stages/stages.1/blocks/blocks.2/mlp/fc2/Add_output_0,/stages/stages.1/blocks/blocks.2/mlp/fc2/Add"Add
+º
+5/stages/stages.1/blocks/blocks.2/mlp/fc2/Add_output_05/stages/stages.1/blocks/blocks.2/Transpose_1_output_0,/stages/stages.1/blocks/blocks.2/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.1/blocks/blocks.2/Transpose_1_output_0
+onnx::Mul_618-/stages/stages.1/blocks/blocks.2/Mul_output_0$/stages/stages.1/blocks/blocks.2/Mul"Mul
+¸
+-/stages/stages.1/blocks/blocks.2/Mul_output_0
+-/stages/stages.1/blocks/blocks.1/Add_output_0-/stages/stages.1/blocks/blocks.2/Add_output_0$/stages/stages.1/blocks/blocks.2/Add"Add
+¾
+-/stages/stages.1/blocks/blocks.2/Add_output_0;/stages/stages.2/downsample/downsample.0/Transpose_output_02/stages/stages.2/downsample/downsample.0/Transpose"	Transpose*
+perm@ @@@ 
+·
+;/stages/stages.2/downsample/downsample.0/Transpose_output_0
+stages.2.downsample.0.weight
+stages.2.downsample.0.biasD/stages/stages.2/downsample/downsample.0/LayerNormalization_output_0;/stages/stages.2/downsample/downsample.0/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+Ù
+D/stages/stages.2/downsample/downsample.0/LayerNormalization_output_0=/stages/stages.2/downsample/downsample.0/Transpose_1_output_04/stages/stages.2/downsample/downsample.0/Transpose_1"	Transpose*
+perm@ @@@ 
+Ä
+=/stages/stages.2/downsample/downsample.0/Transpose_1_output_0
+stages.2.downsample.1.weight
+stages.2.downsample.1.bias6/stages/stages.2/downsample/downsample.1/Conv_output_0-/stages/stages.2/downsample/downsample.1/Conv"Conv*
+	dilations@@ *
+group *
+kernel_shape@@ *
+pads@ @ @ @  *
+strides@@ 
+Æ
+6/stages/stages.2/downsample/downsample.1/Conv_output_0
+ stages.2.blocks.0.conv_dw.weight
+stages.2.blocks.0.conv_dw.bias6/stages/stages.2/blocks/blocks.0/conv_dw/Conv_output_0-/stages/stages.2/blocks/blocks.0/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.2/blocks/blocks.0/conv_dw/Conv_output_03/stages/stages.2/blocks/blocks.0/Transpose_output_0*/stages/stages.2/blocks/blocks.0/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.2/blocks/blocks.0/Transpose_output_0
+stages.2.blocks.0.norm.weight
+stages.2.blocks.0.norm.biasA/stages/stages.2/blocks/blocks.0/norm/LayerNormalization_output_08/stages/stages.2/blocks/blocks.0/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.2/blocks/blocks.0/norm/LayerNormalization_output_0
+onnx::MatMul_6198/stages/stages.2/blocks/blocks.0/mlp/fc1/MatMul_output_0//stages/stages.2/blocks/blocks.0/mlp/fc1/MatMul"MatMul
+Ä
+stages.2.blocks.0.mlp.fc1.bias
+8/stages/stages.2/blocks/blocks.0/mlp/fc1/MatMul_output_05/stages/stages.2/blocks/blocks.0/mlp/fc1/Add_output_0,/stages/stages.2/blocks/blocks.0/mlp/fc1/Add"Add
+:/stages/stages.2/blocks/blocks.0/mlp/act/Constant_output_01/stages/stages.2/blocks/blocks.0/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.2/blocks/blocks.0/mlp/fc1/Add_output_0
+:/stages/stages.2/blocks/blocks.0/mlp/act/Constant_output_05/stages/stages.2/blocks/blocks.0/mlp/act/Div_output_0,/stages/stages.2/blocks/blocks.0/mlp/act/Div"Div
+¡
+5/stages/stages.2/blocks/blocks.0/mlp/act/Div_output_05/stages/stages.2/blocks/blocks.0/mlp/act/Erf_output_0,/stages/stages.2/blocks/blocks.0/mlp/act/Erf"Erf
+“</stages/stages.2/blocks/blocks.0/mlp/act/Constant_1_output_03/stages/stages.2/blocks/blocks.0/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.2/blocks/blocks.0/mlp/act/Erf_output_0
+</stages/stages.2/blocks/blocks.0/mlp/act/Constant_1_output_05/stages/stages.2/blocks/blocks.0/mlp/act/Add_output_0,/stages/stages.2/blocks/blocks.0/mlp/act/Add"Add
+Ø
+5/stages/stages.2/blocks/blocks.0/mlp/fc1/Add_output_0
+5/stages/stages.2/blocks/blocks.0/mlp/act/Add_output_05/stages/stages.2/blocks/blocks.0/mlp/act/Mul_output_0,/stages/stages.2/blocks/blocks.0/mlp/act/Mul"Mul
+“</stages/stages.2/blocks/blocks.0/mlp/act/Constant_2_output_03/stages/stages.2/blocks/blocks.0/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.2/blocks/blocks.0/mlp/act/Mul_output_0
+</stages/stages.2/blocks/blocks.0/mlp/act/Constant_2_output_07/stages/stages.2/blocks/blocks.0/mlp/act/Mul_1_output_0./stages/stages.2/blocks/blocks.0/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.2/blocks/blocks.0/mlp/act/Mul_1_output_0
+onnx::MatMul_6208/stages/stages.2/blocks/blocks.0/mlp/fc2/MatMul_output_0//stages/stages.2/blocks/blocks.0/mlp/fc2/MatMul"MatMul
+Ä
+stages.2.blocks.0.mlp.fc2.bias
+8/stages/stages.2/blocks/blocks.0/mlp/fc2/MatMul_output_05/stages/stages.2/blocks/blocks.0/mlp/fc2/Add_output_0,/stages/stages.2/blocks/blocks.0/mlp/fc2/Add"Add
+º
+5/stages/stages.2/blocks/blocks.0/mlp/fc2/Add_output_05/stages/stages.2/blocks/blocks.0/Transpose_1_output_0,/stages/stages.2/blocks/blocks.0/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.2/blocks/blocks.0/Transpose_1_output_0
+onnx::Mul_621-/stages/stages.2/blocks/blocks.0/Mul_output_0$/stages/stages.2/blocks/blocks.0/Mul"Mul
+Á
+-/stages/stages.2/blocks/blocks.0/Mul_output_0
+6/stages/stages.2/downsample/downsample.1/Conv_output_0-/stages/stages.2/blocks/blocks.0/Add_output_0$/stages/stages.2/blocks/blocks.0/Add"Add
+½
+-/stages/stages.2/blocks/blocks.0/Add_output_0
+ stages.2.blocks.1.conv_dw.weight
+stages.2.blocks.1.conv_dw.bias6/stages/stages.2/blocks/blocks.1/conv_dw/Conv_output_0-/stages/stages.2/blocks/blocks.1/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.2/blocks/blocks.1/conv_dw/Conv_output_03/stages/stages.2/blocks/blocks.1/Transpose_output_0*/stages/stages.2/blocks/blocks.1/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.2/blocks/blocks.1/Transpose_output_0
+stages.2.blocks.1.norm.weight
+stages.2.blocks.1.norm.biasA/stages/stages.2/blocks/blocks.1/norm/LayerNormalization_output_08/stages/stages.2/blocks/blocks.1/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.2/blocks/blocks.1/norm/LayerNormalization_output_0
+onnx::MatMul_6228/stages/stages.2/blocks/blocks.1/mlp/fc1/MatMul_output_0//stages/stages.2/blocks/blocks.1/mlp/fc1/MatMul"MatMul
+Ä
+stages.2.blocks.1.mlp.fc1.bias
+8/stages/stages.2/blocks/blocks.1/mlp/fc1/MatMul_output_05/stages/stages.2/blocks/blocks.1/mlp/fc1/Add_output_0,/stages/stages.2/blocks/blocks.1/mlp/fc1/Add"Add
+:/stages/stages.2/blocks/blocks.1/mlp/act/Constant_output_01/stages/stages.2/blocks/blocks.1/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.2/blocks/blocks.1/mlp/fc1/Add_output_0
+:/stages/stages.2/blocks/blocks.1/mlp/act/Constant_output_05/stages/stages.2/blocks/blocks.1/mlp/act/Div_output_0,/stages/stages.2/blocks/blocks.1/mlp/act/Div"Div
+¡
+5/stages/stages.2/blocks/blocks.1/mlp/act/Div_output_05/stages/stages.2/blocks/blocks.1/mlp/act/Erf_output_0,/stages/stages.2/blocks/blocks.1/mlp/act/Erf"Erf
+“</stages/stages.2/blocks/blocks.1/mlp/act/Constant_1_output_03/stages/stages.2/blocks/blocks.1/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.2/blocks/blocks.1/mlp/act/Erf_output_0
+</stages/stages.2/blocks/blocks.1/mlp/act/Constant_1_output_05/stages/stages.2/blocks/blocks.1/mlp/act/Add_output_0,/stages/stages.2/blocks/blocks.1/mlp/act/Add"Add
+Ø
+5/stages/stages.2/blocks/blocks.1/mlp/fc1/Add_output_0
+5/stages/stages.2/blocks/blocks.1/mlp/act/Add_output_05/stages/stages.2/blocks/blocks.1/mlp/act/Mul_output_0,/stages/stages.2/blocks/blocks.1/mlp/act/Mul"Mul
+“</stages/stages.2/blocks/blocks.1/mlp/act/Constant_2_output_03/stages/stages.2/blocks/blocks.1/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.2/blocks/blocks.1/mlp/act/Mul_output_0
+</stages/stages.2/blocks/blocks.1/mlp/act/Constant_2_output_07/stages/stages.2/blocks/blocks.1/mlp/act/Mul_1_output_0./stages/stages.2/blocks/blocks.1/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.2/blocks/blocks.1/mlp/act/Mul_1_output_0
+onnx::MatMul_6238/stages/stages.2/blocks/blocks.1/mlp/fc2/MatMul_output_0//stages/stages.2/blocks/blocks.1/mlp/fc2/MatMul"MatMul
+Ä
+stages.2.blocks.1.mlp.fc2.bias
+8/stages/stages.2/blocks/blocks.1/mlp/fc2/MatMul_output_05/stages/stages.2/blocks/blocks.1/mlp/fc2/Add_output_0,/stages/stages.2/blocks/blocks.1/mlp/fc2/Add"Add
+º
+5/stages/stages.2/blocks/blocks.1/mlp/fc2/Add_output_05/stages/stages.2/blocks/blocks.1/Transpose_1_output_0,/stages/stages.2/blocks/blocks.1/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.2/blocks/blocks.1/Transpose_1_output_0
+onnx::Mul_624-/stages/stages.2/blocks/blocks.1/Mul_output_0$/stages/stages.2/blocks/blocks.1/Mul"Mul
+¸
+-/stages/stages.2/blocks/blocks.1/Mul_output_0
+-/stages/stages.2/blocks/blocks.0/Add_output_0-/stages/stages.2/blocks/blocks.1/Add_output_0$/stages/stages.2/blocks/blocks.1/Add"Add
+½
+-/stages/stages.2/blocks/blocks.1/Add_output_0
+ stages.2.blocks.2.conv_dw.weight
+stages.2.blocks.2.conv_dw.bias6/stages/stages.2/blocks/blocks.2/conv_dw/Conv_output_0-/stages/stages.2/blocks/blocks.2/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.2/blocks/blocks.2/conv_dw/Conv_output_03/stages/stages.2/blocks/blocks.2/Transpose_output_0*/stages/stages.2/blocks/blocks.2/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.2/blocks/blocks.2/Transpose_output_0
+stages.2.blocks.2.norm.weight
+stages.2.blocks.2.norm.biasA/stages/stages.2/blocks/blocks.2/norm/LayerNormalization_output_08/stages/stages.2/blocks/blocks.2/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.2/blocks/blocks.2/norm/LayerNormalization_output_0
+onnx::MatMul_6258/stages/stages.2/blocks/blocks.2/mlp/fc1/MatMul_output_0//stages/stages.2/blocks/blocks.2/mlp/fc1/MatMul"MatMul
+Ä
+stages.2.blocks.2.mlp.fc1.bias
+8/stages/stages.2/blocks/blocks.2/mlp/fc1/MatMul_output_05/stages/stages.2/blocks/blocks.2/mlp/fc1/Add_output_0,/stages/stages.2/blocks/blocks.2/mlp/fc1/Add"Add
+:/stages/stages.2/blocks/blocks.2/mlp/act/Constant_output_01/stages/stages.2/blocks/blocks.2/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.2/blocks/blocks.2/mlp/fc1/Add_output_0
+:/stages/stages.2/blocks/blocks.2/mlp/act/Constant_output_05/stages/stages.2/blocks/blocks.2/mlp/act/Div_output_0,/stages/stages.2/blocks/blocks.2/mlp/act/Div"Div
+¡
+5/stages/stages.2/blocks/blocks.2/mlp/act/Div_output_05/stages/stages.2/blocks/blocks.2/mlp/act/Erf_output_0,/stages/stages.2/blocks/blocks.2/mlp/act/Erf"Erf
+“</stages/stages.2/blocks/blocks.2/mlp/act/Constant_1_output_03/stages/stages.2/blocks/blocks.2/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.2/blocks/blocks.2/mlp/act/Erf_output_0
+</stages/stages.2/blocks/blocks.2/mlp/act/Constant_1_output_05/stages/stages.2/blocks/blocks.2/mlp/act/Add_output_0,/stages/stages.2/blocks/blocks.2/mlp/act/Add"Add
+Ø
+5/stages/stages.2/blocks/blocks.2/mlp/fc1/Add_output_0
+5/stages/stages.2/blocks/blocks.2/mlp/act/Add_output_05/stages/stages.2/blocks/blocks.2/mlp/act/Mul_output_0,/stages/stages.2/blocks/blocks.2/mlp/act/Mul"Mul
+“</stages/stages.2/blocks/blocks.2/mlp/act/Constant_2_output_03/stages/stages.2/blocks/blocks.2/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.2/blocks/blocks.2/mlp/act/Mul_output_0
+</stages/stages.2/blocks/blocks.2/mlp/act/Constant_2_output_07/stages/stages.2/blocks/blocks.2/mlp/act/Mul_1_output_0./stages/stages.2/blocks/blocks.2/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.2/blocks/blocks.2/mlp/act/Mul_1_output_0
+onnx::MatMul_6268/stages/stages.2/blocks/blocks.2/mlp/fc2/MatMul_output_0//stages/stages.2/blocks/blocks.2/mlp/fc2/MatMul"MatMul
+Ä
+stages.2.blocks.2.mlp.fc2.bias
+8/stages/stages.2/blocks/blocks.2/mlp/fc2/MatMul_output_05/stages/stages.2/blocks/blocks.2/mlp/fc2/Add_output_0,/stages/stages.2/blocks/blocks.2/mlp/fc2/Add"Add
+º
+5/stages/stages.2/blocks/blocks.2/mlp/fc2/Add_output_05/stages/stages.2/blocks/blocks.2/Transpose_1_output_0,/stages/stages.2/blocks/blocks.2/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.2/blocks/blocks.2/Transpose_1_output_0
+onnx::Mul_627-/stages/stages.2/blocks/blocks.2/Mul_output_0$/stages/stages.2/blocks/blocks.2/Mul"Mul
+¸
+-/stages/stages.2/blocks/blocks.2/Mul_output_0
+-/stages/stages.2/blocks/blocks.1/Add_output_0-/stages/stages.2/blocks/blocks.2/Add_output_0$/stages/stages.2/blocks/blocks.2/Add"Add
+½
+-/stages/stages.2/blocks/blocks.2/Add_output_0
+ stages.2.blocks.3.conv_dw.weight
+stages.2.blocks.3.conv_dw.bias6/stages/stages.2/blocks/blocks.3/conv_dw/Conv_output_0-/stages/stages.2/blocks/blocks.3/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.2/blocks/blocks.3/conv_dw/Conv_output_03/stages/stages.2/blocks/blocks.3/Transpose_output_0*/stages/stages.2/blocks/blocks.3/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.2/blocks/blocks.3/Transpose_output_0
+stages.2.blocks.3.norm.weight
+stages.2.blocks.3.norm.biasA/stages/stages.2/blocks/blocks.3/norm/LayerNormalization_output_08/stages/stages.2/blocks/blocks.3/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.2/blocks/blocks.3/norm/LayerNormalization_output_0
+onnx::MatMul_6288/stages/stages.2/blocks/blocks.3/mlp/fc1/MatMul_output_0//stages/stages.2/blocks/blocks.3/mlp/fc1/MatMul"MatMul
+Ä
+stages.2.blocks.3.mlp.fc1.bias
+8/stages/stages.2/blocks/blocks.3/mlp/fc1/MatMul_output_05/stages/stages.2/blocks/blocks.3/mlp/fc1/Add_output_0,/stages/stages.2/blocks/blocks.3/mlp/fc1/Add"Add
+:/stages/stages.2/blocks/blocks.3/mlp/act/Constant_output_01/stages/stages.2/blocks/blocks.3/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.2/blocks/blocks.3/mlp/fc1/Add_output_0
+:/stages/stages.2/blocks/blocks.3/mlp/act/Constant_output_05/stages/stages.2/blocks/blocks.3/mlp/act/Div_output_0,/stages/stages.2/blocks/blocks.3/mlp/act/Div"Div
+¡
+5/stages/stages.2/blocks/blocks.3/mlp/act/Div_output_05/stages/stages.2/blocks/blocks.3/mlp/act/Erf_output_0,/stages/stages.2/blocks/blocks.3/mlp/act/Erf"Erf
+“</stages/stages.2/blocks/blocks.3/mlp/act/Constant_1_output_03/stages/stages.2/blocks/blocks.3/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.2/blocks/blocks.3/mlp/act/Erf_output_0
+</stages/stages.2/blocks/blocks.3/mlp/act/Constant_1_output_05/stages/stages.2/blocks/blocks.3/mlp/act/Add_output_0,/stages/stages.2/blocks/blocks.3/mlp/act/Add"Add
+Ø
+5/stages/stages.2/blocks/blocks.3/mlp/fc1/Add_output_0
+5/stages/stages.2/blocks/blocks.3/mlp/act/Add_output_05/stages/stages.2/blocks/blocks.3/mlp/act/Mul_output_0,/stages/stages.2/blocks/blocks.3/mlp/act/Mul"Mul
+“</stages/stages.2/blocks/blocks.3/mlp/act/Constant_2_output_03/stages/stages.2/blocks/blocks.3/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.2/blocks/blocks.3/mlp/act/Mul_output_0
+</stages/stages.2/blocks/blocks.3/mlp/act/Constant_2_output_07/stages/stages.2/blocks/blocks.3/mlp/act/Mul_1_output_0./stages/stages.2/blocks/blocks.3/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.2/blocks/blocks.3/mlp/act/Mul_1_output_0
+onnx::MatMul_6298/stages/stages.2/blocks/blocks.3/mlp/fc2/MatMul_output_0//stages/stages.2/blocks/blocks.3/mlp/fc2/MatMul"MatMul
+Ä
+stages.2.blocks.3.mlp.fc2.bias
+8/stages/stages.2/blocks/blocks.3/mlp/fc2/MatMul_output_05/stages/stages.2/blocks/blocks.3/mlp/fc2/Add_output_0,/stages/stages.2/blocks/blocks.3/mlp/fc2/Add"Add
+º
+5/stages/stages.2/blocks/blocks.3/mlp/fc2/Add_output_05/stages/stages.2/blocks/blocks.3/Transpose_1_output_0,/stages/stages.2/blocks/blocks.3/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.2/blocks/blocks.3/Transpose_1_output_0
+onnx::Mul_630-/stages/stages.2/blocks/blocks.3/Mul_output_0$/stages/stages.2/blocks/blocks.3/Mul"Mul
+¸
+-/stages/stages.2/blocks/blocks.3/Mul_output_0
+-/stages/stages.2/blocks/blocks.2/Add_output_0-/stages/stages.2/blocks/blocks.3/Add_output_0$/stages/stages.2/blocks/blocks.3/Add"Add
+½
+-/stages/stages.2/blocks/blocks.3/Add_output_0
+ stages.2.blocks.4.conv_dw.weight
+stages.2.blocks.4.conv_dw.bias6/stages/stages.2/blocks/blocks.4/conv_dw/Conv_output_0-/stages/stages.2/blocks/blocks.4/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.2/blocks/blocks.4/conv_dw/Conv_output_03/stages/stages.2/blocks/blocks.4/Transpose_output_0*/stages/stages.2/blocks/blocks.4/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.2/blocks/blocks.4/Transpose_output_0
+stages.2.blocks.4.norm.weight
+stages.2.blocks.4.norm.biasA/stages/stages.2/blocks/blocks.4/norm/LayerNormalization_output_08/stages/stages.2/blocks/blocks.4/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.2/blocks/blocks.4/norm/LayerNormalization_output_0
+onnx::MatMul_6318/stages/stages.2/blocks/blocks.4/mlp/fc1/MatMul_output_0//stages/stages.2/blocks/blocks.4/mlp/fc1/MatMul"MatMul
+Ä
+stages.2.blocks.4.mlp.fc1.bias
+8/stages/stages.2/blocks/blocks.4/mlp/fc1/MatMul_output_05/stages/stages.2/blocks/blocks.4/mlp/fc1/Add_output_0,/stages/stages.2/blocks/blocks.4/mlp/fc1/Add"Add
+:/stages/stages.2/blocks/blocks.4/mlp/act/Constant_output_01/stages/stages.2/blocks/blocks.4/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.2/blocks/blocks.4/mlp/fc1/Add_output_0
+:/stages/stages.2/blocks/blocks.4/mlp/act/Constant_output_05/stages/stages.2/blocks/blocks.4/mlp/act/Div_output_0,/stages/stages.2/blocks/blocks.4/mlp/act/Div"Div
+¡
+5/stages/stages.2/blocks/blocks.4/mlp/act/Div_output_05/stages/stages.2/blocks/blocks.4/mlp/act/Erf_output_0,/stages/stages.2/blocks/blocks.4/mlp/act/Erf"Erf
+“</stages/stages.2/blocks/blocks.4/mlp/act/Constant_1_output_03/stages/stages.2/blocks/blocks.4/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.2/blocks/blocks.4/mlp/act/Erf_output_0
+</stages/stages.2/blocks/blocks.4/mlp/act/Constant_1_output_05/stages/stages.2/blocks/blocks.4/mlp/act/Add_output_0,/stages/stages.2/blocks/blocks.4/mlp/act/Add"Add
+Ø
+5/stages/stages.2/blocks/blocks.4/mlp/fc1/Add_output_0
+5/stages/stages.2/blocks/blocks.4/mlp/act/Add_output_05/stages/stages.2/blocks/blocks.4/mlp/act/Mul_output_0,/stages/stages.2/blocks/blocks.4/mlp/act/Mul"Mul
+“</stages/stages.2/blocks/blocks.4/mlp/act/Constant_2_output_03/stages/stages.2/blocks/blocks.4/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.2/blocks/blocks.4/mlp/act/Mul_output_0
+</stages/stages.2/blocks/blocks.4/mlp/act/Constant_2_output_07/stages/stages.2/blocks/blocks.4/mlp/act/Mul_1_output_0./stages/stages.2/blocks/blocks.4/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.2/blocks/blocks.4/mlp/act/Mul_1_output_0
+onnx::MatMul_6328/stages/stages.2/blocks/blocks.4/mlp/fc2/MatMul_output_0//stages/stages.2/blocks/blocks.4/mlp/fc2/MatMul"MatMul
+Ä
+stages.2.blocks.4.mlp.fc2.bias
+8/stages/stages.2/blocks/blocks.4/mlp/fc2/MatMul_output_05/stages/stages.2/blocks/blocks.4/mlp/fc2/Add_output_0,/stages/stages.2/blocks/blocks.4/mlp/fc2/Add"Add
+º
+5/stages/stages.2/blocks/blocks.4/mlp/fc2/Add_output_05/stages/stages.2/blocks/blocks.4/Transpose_1_output_0,/stages/stages.2/blocks/blocks.4/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.2/blocks/blocks.4/Transpose_1_output_0
+onnx::Mul_633-/stages/stages.2/blocks/blocks.4/Mul_output_0$/stages/stages.2/blocks/blocks.4/Mul"Mul
+¸
+-/stages/stages.2/blocks/blocks.4/Mul_output_0
+-/stages/stages.2/blocks/blocks.3/Add_output_0-/stages/stages.2/blocks/blocks.4/Add_output_0$/stages/stages.2/blocks/blocks.4/Add"Add
+½
+-/stages/stages.2/blocks/blocks.4/Add_output_0
+ stages.2.blocks.5.conv_dw.weight
+stages.2.blocks.5.conv_dw.bias6/stages/stages.2/blocks/blocks.5/conv_dw/Conv_output_0-/stages/stages.2/blocks/blocks.5/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.2/blocks/blocks.5/conv_dw/Conv_output_03/stages/stages.2/blocks/blocks.5/Transpose_output_0*/stages/stages.2/blocks/blocks.5/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.2/blocks/blocks.5/Transpose_output_0
+stages.2.blocks.5.norm.weight
+stages.2.blocks.5.norm.biasA/stages/stages.2/blocks/blocks.5/norm/LayerNormalization_output_08/stages/stages.2/blocks/blocks.5/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.2/blocks/blocks.5/norm/LayerNormalization_output_0
+onnx::MatMul_6348/stages/stages.2/blocks/blocks.5/mlp/fc1/MatMul_output_0//stages/stages.2/blocks/blocks.5/mlp/fc1/MatMul"MatMul
+Ä
+stages.2.blocks.5.mlp.fc1.bias
+8/stages/stages.2/blocks/blocks.5/mlp/fc1/MatMul_output_05/stages/stages.2/blocks/blocks.5/mlp/fc1/Add_output_0,/stages/stages.2/blocks/blocks.5/mlp/fc1/Add"Add
+:/stages/stages.2/blocks/blocks.5/mlp/act/Constant_output_01/stages/stages.2/blocks/blocks.5/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.2/blocks/blocks.5/mlp/fc1/Add_output_0
+:/stages/stages.2/blocks/blocks.5/mlp/act/Constant_output_05/stages/stages.2/blocks/blocks.5/mlp/act/Div_output_0,/stages/stages.2/blocks/blocks.5/mlp/act/Div"Div
+¡
+5/stages/stages.2/blocks/blocks.5/mlp/act/Div_output_05/stages/stages.2/blocks/blocks.5/mlp/act/Erf_output_0,/stages/stages.2/blocks/blocks.5/mlp/act/Erf"Erf
+“</stages/stages.2/blocks/blocks.5/mlp/act/Constant_1_output_03/stages/stages.2/blocks/blocks.5/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.2/blocks/blocks.5/mlp/act/Erf_output_0
+</stages/stages.2/blocks/blocks.5/mlp/act/Constant_1_output_05/stages/stages.2/blocks/blocks.5/mlp/act/Add_output_0,/stages/stages.2/blocks/blocks.5/mlp/act/Add"Add
+Ø
+5/stages/stages.2/blocks/blocks.5/mlp/fc1/Add_output_0
+5/stages/stages.2/blocks/blocks.5/mlp/act/Add_output_05/stages/stages.2/blocks/blocks.5/mlp/act/Mul_output_0,/stages/stages.2/blocks/blocks.5/mlp/act/Mul"Mul
+“</stages/stages.2/blocks/blocks.5/mlp/act/Constant_2_output_03/stages/stages.2/blocks/blocks.5/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.2/blocks/blocks.5/mlp/act/Mul_output_0
+</stages/stages.2/blocks/blocks.5/mlp/act/Constant_2_output_07/stages/stages.2/blocks/blocks.5/mlp/act/Mul_1_output_0./stages/stages.2/blocks/blocks.5/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.2/blocks/blocks.5/mlp/act/Mul_1_output_0
+onnx::MatMul_6358/stages/stages.2/blocks/blocks.5/mlp/fc2/MatMul_output_0//stages/stages.2/blocks/blocks.5/mlp/fc2/MatMul"MatMul
+Ä
+stages.2.blocks.5.mlp.fc2.bias
+8/stages/stages.2/blocks/blocks.5/mlp/fc2/MatMul_output_05/stages/stages.2/blocks/blocks.5/mlp/fc2/Add_output_0,/stages/stages.2/blocks/blocks.5/mlp/fc2/Add"Add
+º
+5/stages/stages.2/blocks/blocks.5/mlp/fc2/Add_output_05/stages/stages.2/blocks/blocks.5/Transpose_1_output_0,/stages/stages.2/blocks/blocks.5/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.2/blocks/blocks.5/Transpose_1_output_0
+onnx::Mul_636-/stages/stages.2/blocks/blocks.5/Mul_output_0$/stages/stages.2/blocks/blocks.5/Mul"Mul
+¸
+-/stages/stages.2/blocks/blocks.5/Mul_output_0
+-/stages/stages.2/blocks/blocks.4/Add_output_0-/stages/stages.2/blocks/blocks.5/Add_output_0$/stages/stages.2/blocks/blocks.5/Add"Add
+½
+-/stages/stages.2/blocks/blocks.5/Add_output_0
+ stages.2.blocks.6.conv_dw.weight
+stages.2.blocks.6.conv_dw.bias6/stages/stages.2/blocks/blocks.6/conv_dw/Conv_output_0-/stages/stages.2/blocks/blocks.6/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.2/blocks/blocks.6/conv_dw/Conv_output_03/stages/stages.2/blocks/blocks.6/Transpose_output_0*/stages/stages.2/blocks/blocks.6/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.2/blocks/blocks.6/Transpose_output_0
+stages.2.blocks.6.norm.weight
+stages.2.blocks.6.norm.biasA/stages/stages.2/blocks/blocks.6/norm/LayerNormalization_output_08/stages/stages.2/blocks/blocks.6/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.2/blocks/blocks.6/norm/LayerNormalization_output_0
+onnx::MatMul_6378/stages/stages.2/blocks/blocks.6/mlp/fc1/MatMul_output_0//stages/stages.2/blocks/blocks.6/mlp/fc1/MatMul"MatMul
+Ä
+stages.2.blocks.6.mlp.fc1.bias
+8/stages/stages.2/blocks/blocks.6/mlp/fc1/MatMul_output_05/stages/stages.2/blocks/blocks.6/mlp/fc1/Add_output_0,/stages/stages.2/blocks/blocks.6/mlp/fc1/Add"Add
+:/stages/stages.2/blocks/blocks.6/mlp/act/Constant_output_01/stages/stages.2/blocks/blocks.6/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.2/blocks/blocks.6/mlp/fc1/Add_output_0
+:/stages/stages.2/blocks/blocks.6/mlp/act/Constant_output_05/stages/stages.2/blocks/blocks.6/mlp/act/Div_output_0,/stages/stages.2/blocks/blocks.6/mlp/act/Div"Div
+¡
+5/stages/stages.2/blocks/blocks.6/mlp/act/Div_output_05/stages/stages.2/blocks/blocks.6/mlp/act/Erf_output_0,/stages/stages.2/blocks/blocks.6/mlp/act/Erf"Erf
+“</stages/stages.2/blocks/blocks.6/mlp/act/Constant_1_output_03/stages/stages.2/blocks/blocks.6/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.2/blocks/blocks.6/mlp/act/Erf_output_0
+</stages/stages.2/blocks/blocks.6/mlp/act/Constant_1_output_05/stages/stages.2/blocks/blocks.6/mlp/act/Add_output_0,/stages/stages.2/blocks/blocks.6/mlp/act/Add"Add
+Ø
+5/stages/stages.2/blocks/blocks.6/mlp/fc1/Add_output_0
+5/stages/stages.2/blocks/blocks.6/mlp/act/Add_output_05/stages/stages.2/blocks/blocks.6/mlp/act/Mul_output_0,/stages/stages.2/blocks/blocks.6/mlp/act/Mul"Mul
+“</stages/stages.2/blocks/blocks.6/mlp/act/Constant_2_output_03/stages/stages.2/blocks/blocks.6/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.2/blocks/blocks.6/mlp/act/Mul_output_0
+</stages/stages.2/blocks/blocks.6/mlp/act/Constant_2_output_07/stages/stages.2/blocks/blocks.6/mlp/act/Mul_1_output_0./stages/stages.2/blocks/blocks.6/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.2/blocks/blocks.6/mlp/act/Mul_1_output_0
+onnx::MatMul_6388/stages/stages.2/blocks/blocks.6/mlp/fc2/MatMul_output_0//stages/stages.2/blocks/blocks.6/mlp/fc2/MatMul"MatMul
+Ä
+stages.2.blocks.6.mlp.fc2.bias
+8/stages/stages.2/blocks/blocks.6/mlp/fc2/MatMul_output_05/stages/stages.2/blocks/blocks.6/mlp/fc2/Add_output_0,/stages/stages.2/blocks/blocks.6/mlp/fc2/Add"Add
+º
+5/stages/stages.2/blocks/blocks.6/mlp/fc2/Add_output_05/stages/stages.2/blocks/blocks.6/Transpose_1_output_0,/stages/stages.2/blocks/blocks.6/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.2/blocks/blocks.6/Transpose_1_output_0
+onnx::Mul_639-/stages/stages.2/blocks/blocks.6/Mul_output_0$/stages/stages.2/blocks/blocks.6/Mul"Mul
+¸
+-/stages/stages.2/blocks/blocks.6/Mul_output_0
+-/stages/stages.2/blocks/blocks.5/Add_output_0-/stages/stages.2/blocks/blocks.6/Add_output_0$/stages/stages.2/blocks/blocks.6/Add"Add
+½
+-/stages/stages.2/blocks/blocks.6/Add_output_0
+ stages.2.blocks.7.conv_dw.weight
+stages.2.blocks.7.conv_dw.bias6/stages/stages.2/blocks/blocks.7/conv_dw/Conv_output_0-/stages/stages.2/blocks/blocks.7/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.2/blocks/blocks.7/conv_dw/Conv_output_03/stages/stages.2/blocks/blocks.7/Transpose_output_0*/stages/stages.2/blocks/blocks.7/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.2/blocks/blocks.7/Transpose_output_0
+stages.2.blocks.7.norm.weight
+stages.2.blocks.7.norm.biasA/stages/stages.2/blocks/blocks.7/norm/LayerNormalization_output_08/stages/stages.2/blocks/blocks.7/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.2/blocks/blocks.7/norm/LayerNormalization_output_0
+onnx::MatMul_6408/stages/stages.2/blocks/blocks.7/mlp/fc1/MatMul_output_0//stages/stages.2/blocks/blocks.7/mlp/fc1/MatMul"MatMul
+Ä
+stages.2.blocks.7.mlp.fc1.bias
+8/stages/stages.2/blocks/blocks.7/mlp/fc1/MatMul_output_05/stages/stages.2/blocks/blocks.7/mlp/fc1/Add_output_0,/stages/stages.2/blocks/blocks.7/mlp/fc1/Add"Add
+:/stages/stages.2/blocks/blocks.7/mlp/act/Constant_output_01/stages/stages.2/blocks/blocks.7/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.2/blocks/blocks.7/mlp/fc1/Add_output_0
+:/stages/stages.2/blocks/blocks.7/mlp/act/Constant_output_05/stages/stages.2/blocks/blocks.7/mlp/act/Div_output_0,/stages/stages.2/blocks/blocks.7/mlp/act/Div"Div
+¡
+5/stages/stages.2/blocks/blocks.7/mlp/act/Div_output_05/stages/stages.2/blocks/blocks.7/mlp/act/Erf_output_0,/stages/stages.2/blocks/blocks.7/mlp/act/Erf"Erf
+“</stages/stages.2/blocks/blocks.7/mlp/act/Constant_1_output_03/stages/stages.2/blocks/blocks.7/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.2/blocks/blocks.7/mlp/act/Erf_output_0
+</stages/stages.2/blocks/blocks.7/mlp/act/Constant_1_output_05/stages/stages.2/blocks/blocks.7/mlp/act/Add_output_0,/stages/stages.2/blocks/blocks.7/mlp/act/Add"Add
+Ø
+5/stages/stages.2/blocks/blocks.7/mlp/fc1/Add_output_0
+5/stages/stages.2/blocks/blocks.7/mlp/act/Add_output_05/stages/stages.2/blocks/blocks.7/mlp/act/Mul_output_0,/stages/stages.2/blocks/blocks.7/mlp/act/Mul"Mul
+“</stages/stages.2/blocks/blocks.7/mlp/act/Constant_2_output_03/stages/stages.2/blocks/blocks.7/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.2/blocks/blocks.7/mlp/act/Mul_output_0
+</stages/stages.2/blocks/blocks.7/mlp/act/Constant_2_output_07/stages/stages.2/blocks/blocks.7/mlp/act/Mul_1_output_0./stages/stages.2/blocks/blocks.7/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.2/blocks/blocks.7/mlp/act/Mul_1_output_0
+onnx::MatMul_6418/stages/stages.2/blocks/blocks.7/mlp/fc2/MatMul_output_0//stages/stages.2/blocks/blocks.7/mlp/fc2/MatMul"MatMul
+Ä
+stages.2.blocks.7.mlp.fc2.bias
+8/stages/stages.2/blocks/blocks.7/mlp/fc2/MatMul_output_05/stages/stages.2/blocks/blocks.7/mlp/fc2/Add_output_0,/stages/stages.2/blocks/blocks.7/mlp/fc2/Add"Add
+º
+5/stages/stages.2/blocks/blocks.7/mlp/fc2/Add_output_05/stages/stages.2/blocks/blocks.7/Transpose_1_output_0,/stages/stages.2/blocks/blocks.7/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.2/blocks/blocks.7/Transpose_1_output_0
+onnx::Mul_642-/stages/stages.2/blocks/blocks.7/Mul_output_0$/stages/stages.2/blocks/blocks.7/Mul"Mul
+¸
+-/stages/stages.2/blocks/blocks.7/Mul_output_0
+-/stages/stages.2/blocks/blocks.6/Add_output_0-/stages/stages.2/blocks/blocks.7/Add_output_0$/stages/stages.2/blocks/blocks.7/Add"Add
+½
+-/stages/stages.2/blocks/blocks.7/Add_output_0
+ stages.2.blocks.8.conv_dw.weight
+stages.2.blocks.8.conv_dw.bias6/stages/stages.2/blocks/blocks.8/conv_dw/Conv_output_0-/stages/stages.2/blocks/blocks.8/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.2/blocks/blocks.8/conv_dw/Conv_output_03/stages/stages.2/blocks/blocks.8/Transpose_output_0*/stages/stages.2/blocks/blocks.8/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.2/blocks/blocks.8/Transpose_output_0
+stages.2.blocks.8.norm.weight
+stages.2.blocks.8.norm.biasA/stages/stages.2/blocks/blocks.8/norm/LayerNormalization_output_08/stages/stages.2/blocks/blocks.8/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.2/blocks/blocks.8/norm/LayerNormalization_output_0
+onnx::MatMul_6438/stages/stages.2/blocks/blocks.8/mlp/fc1/MatMul_output_0//stages/stages.2/blocks/blocks.8/mlp/fc1/MatMul"MatMul
+Ä
+stages.2.blocks.8.mlp.fc1.bias
+8/stages/stages.2/blocks/blocks.8/mlp/fc1/MatMul_output_05/stages/stages.2/blocks/blocks.8/mlp/fc1/Add_output_0,/stages/stages.2/blocks/blocks.8/mlp/fc1/Add"Add
+:/stages/stages.2/blocks/blocks.8/mlp/act/Constant_output_01/stages/stages.2/blocks/blocks.8/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.2/blocks/blocks.8/mlp/fc1/Add_output_0
+:/stages/stages.2/blocks/blocks.8/mlp/act/Constant_output_05/stages/stages.2/blocks/blocks.8/mlp/act/Div_output_0,/stages/stages.2/blocks/blocks.8/mlp/act/Div"Div
+¡
+5/stages/stages.2/blocks/blocks.8/mlp/act/Div_output_05/stages/stages.2/blocks/blocks.8/mlp/act/Erf_output_0,/stages/stages.2/blocks/blocks.8/mlp/act/Erf"Erf
+“</stages/stages.2/blocks/blocks.8/mlp/act/Constant_1_output_03/stages/stages.2/blocks/blocks.8/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.2/blocks/blocks.8/mlp/act/Erf_output_0
+</stages/stages.2/blocks/blocks.8/mlp/act/Constant_1_output_05/stages/stages.2/blocks/blocks.8/mlp/act/Add_output_0,/stages/stages.2/blocks/blocks.8/mlp/act/Add"Add
+Ø
+5/stages/stages.2/blocks/blocks.8/mlp/fc1/Add_output_0
+5/stages/stages.2/blocks/blocks.8/mlp/act/Add_output_05/stages/stages.2/blocks/blocks.8/mlp/act/Mul_output_0,/stages/stages.2/blocks/blocks.8/mlp/act/Mul"Mul
+“</stages/stages.2/blocks/blocks.8/mlp/act/Constant_2_output_03/stages/stages.2/blocks/blocks.8/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.2/blocks/blocks.8/mlp/act/Mul_output_0
+</stages/stages.2/blocks/blocks.8/mlp/act/Constant_2_output_07/stages/stages.2/blocks/blocks.8/mlp/act/Mul_1_output_0./stages/stages.2/blocks/blocks.8/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.2/blocks/blocks.8/mlp/act/Mul_1_output_0
+onnx::MatMul_6448/stages/stages.2/blocks/blocks.8/mlp/fc2/MatMul_output_0//stages/stages.2/blocks/blocks.8/mlp/fc2/MatMul"MatMul
+Ä
+stages.2.blocks.8.mlp.fc2.bias
+8/stages/stages.2/blocks/blocks.8/mlp/fc2/MatMul_output_05/stages/stages.2/blocks/blocks.8/mlp/fc2/Add_output_0,/stages/stages.2/blocks/blocks.8/mlp/fc2/Add"Add
+º
+5/stages/stages.2/blocks/blocks.8/mlp/fc2/Add_output_05/stages/stages.2/blocks/blocks.8/Transpose_1_output_0,/stages/stages.2/blocks/blocks.8/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.2/blocks/blocks.8/Transpose_1_output_0
+onnx::Mul_645-/stages/stages.2/blocks/blocks.8/Mul_output_0$/stages/stages.2/blocks/blocks.8/Mul"Mul
+¸
+-/stages/stages.2/blocks/blocks.8/Mul_output_0
+-/stages/stages.2/blocks/blocks.7/Add_output_0-/stages/stages.2/blocks/blocks.8/Add_output_0$/stages/stages.2/blocks/blocks.8/Add"Add
+¾
+-/stages/stages.2/blocks/blocks.8/Add_output_0;/stages/stages.3/downsample/downsample.0/Transpose_output_02/stages/stages.3/downsample/downsample.0/Transpose"	Transpose*
+perm@ @@@ 
+·
+;/stages/stages.3/downsample/downsample.0/Transpose_output_0
+stages.3.downsample.0.weight
+stages.3.downsample.0.biasD/stages/stages.3/downsample/downsample.0/LayerNormalization_output_0;/stages/stages.3/downsample/downsample.0/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+Ù
+D/stages/stages.3/downsample/downsample.0/LayerNormalization_output_0=/stages/stages.3/downsample/downsample.0/Transpose_1_output_04/stages/stages.3/downsample/downsample.0/Transpose_1"	Transpose*
+perm@ @@@ 
+Ä
+=/stages/stages.3/downsample/downsample.0/Transpose_1_output_0
+stages.3.downsample.1.weight
+stages.3.downsample.1.bias6/stages/stages.3/downsample/downsample.1/Conv_output_0-/stages/stages.3/downsample/downsample.1/Conv"Conv*
+	dilations@@ *
+group *
+kernel_shape@@ *
+pads@ @ @ @  *
+strides@@ 
+Æ
+6/stages/stages.3/downsample/downsample.1/Conv_output_0
+ stages.3.blocks.0.conv_dw.weight
+stages.3.blocks.0.conv_dw.bias6/stages/stages.3/blocks/blocks.0/conv_dw/Conv_output_0-/stages/stages.3/blocks/blocks.0/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.3/blocks/blocks.0/conv_dw/Conv_output_03/stages/stages.3/blocks/blocks.0/Transpose_output_0*/stages/stages.3/blocks/blocks.0/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.3/blocks/blocks.0/Transpose_output_0
+stages.3.blocks.0.norm.weight
+stages.3.blocks.0.norm.biasA/stages/stages.3/blocks/blocks.0/norm/LayerNormalization_output_08/stages/stages.3/blocks/blocks.0/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.3/blocks/blocks.0/norm/LayerNormalization_output_0
+onnx::MatMul_6468/stages/stages.3/blocks/blocks.0/mlp/fc1/MatMul_output_0//stages/stages.3/blocks/blocks.0/mlp/fc1/MatMul"MatMul
+Ä
+stages.3.blocks.0.mlp.fc1.bias
+8/stages/stages.3/blocks/blocks.0/mlp/fc1/MatMul_output_05/stages/stages.3/blocks/blocks.0/mlp/fc1/Add_output_0,/stages/stages.3/blocks/blocks.0/mlp/fc1/Add"Add
+:/stages/stages.3/blocks/blocks.0/mlp/act/Constant_output_01/stages/stages.3/blocks/blocks.0/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.3/blocks/blocks.0/mlp/fc1/Add_output_0
+:/stages/stages.3/blocks/blocks.0/mlp/act/Constant_output_05/stages/stages.3/blocks/blocks.0/mlp/act/Div_output_0,/stages/stages.3/blocks/blocks.0/mlp/act/Div"Div
+¡
+5/stages/stages.3/blocks/blocks.0/mlp/act/Div_output_05/stages/stages.3/blocks/blocks.0/mlp/act/Erf_output_0,/stages/stages.3/blocks/blocks.0/mlp/act/Erf"Erf
+“</stages/stages.3/blocks/blocks.0/mlp/act/Constant_1_output_03/stages/stages.3/blocks/blocks.0/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.3/blocks/blocks.0/mlp/act/Erf_output_0
+</stages/stages.3/blocks/blocks.0/mlp/act/Constant_1_output_05/stages/stages.3/blocks/blocks.0/mlp/act/Add_output_0,/stages/stages.3/blocks/blocks.0/mlp/act/Add"Add
+Ø
+5/stages/stages.3/blocks/blocks.0/mlp/fc1/Add_output_0
+5/stages/stages.3/blocks/blocks.0/mlp/act/Add_output_05/stages/stages.3/blocks/blocks.0/mlp/act/Mul_output_0,/stages/stages.3/blocks/blocks.0/mlp/act/Mul"Mul
+“</stages/stages.3/blocks/blocks.0/mlp/act/Constant_2_output_03/stages/stages.3/blocks/blocks.0/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.3/blocks/blocks.0/mlp/act/Mul_output_0
+</stages/stages.3/blocks/blocks.0/mlp/act/Constant_2_output_07/stages/stages.3/blocks/blocks.0/mlp/act/Mul_1_output_0./stages/stages.3/blocks/blocks.0/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.3/blocks/blocks.0/mlp/act/Mul_1_output_0
+onnx::MatMul_6478/stages/stages.3/blocks/blocks.0/mlp/fc2/MatMul_output_0//stages/stages.3/blocks/blocks.0/mlp/fc2/MatMul"MatMul
+Ä
+stages.3.blocks.0.mlp.fc2.bias
+8/stages/stages.3/blocks/blocks.0/mlp/fc2/MatMul_output_05/stages/stages.3/blocks/blocks.0/mlp/fc2/Add_output_0,/stages/stages.3/blocks/blocks.0/mlp/fc2/Add"Add
+º
+5/stages/stages.3/blocks/blocks.0/mlp/fc2/Add_output_05/stages/stages.3/blocks/blocks.0/Transpose_1_output_0,/stages/stages.3/blocks/blocks.0/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.3/blocks/blocks.0/Transpose_1_output_0
+onnx::Mul_648-/stages/stages.3/blocks/blocks.0/Mul_output_0$/stages/stages.3/blocks/blocks.0/Mul"Mul
+Á
+-/stages/stages.3/blocks/blocks.0/Mul_output_0
+6/stages/stages.3/downsample/downsample.1/Conv_output_0-/stages/stages.3/blocks/blocks.0/Add_output_0$/stages/stages.3/blocks/blocks.0/Add"Add
+½
+-/stages/stages.3/blocks/blocks.0/Add_output_0
+ stages.3.blocks.1.conv_dw.weight
+stages.3.blocks.1.conv_dw.bias6/stages/stages.3/blocks/blocks.1/conv_dw/Conv_output_0-/stages/stages.3/blocks/blocks.1/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.3/blocks/blocks.1/conv_dw/Conv_output_03/stages/stages.3/blocks/blocks.1/Transpose_output_0*/stages/stages.3/blocks/blocks.1/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.3/blocks/blocks.1/Transpose_output_0
+stages.3.blocks.1.norm.weight
+stages.3.blocks.1.norm.biasA/stages/stages.3/blocks/blocks.1/norm/LayerNormalization_output_08/stages/stages.3/blocks/blocks.1/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.3/blocks/blocks.1/norm/LayerNormalization_output_0
+onnx::MatMul_6498/stages/stages.3/blocks/blocks.1/mlp/fc1/MatMul_output_0//stages/stages.3/blocks/blocks.1/mlp/fc1/MatMul"MatMul
+Ä
+stages.3.blocks.1.mlp.fc1.bias
+8/stages/stages.3/blocks/blocks.1/mlp/fc1/MatMul_output_05/stages/stages.3/blocks/blocks.1/mlp/fc1/Add_output_0,/stages/stages.3/blocks/blocks.1/mlp/fc1/Add"Add
+:/stages/stages.3/blocks/blocks.1/mlp/act/Constant_output_01/stages/stages.3/blocks/blocks.1/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.3/blocks/blocks.1/mlp/fc1/Add_output_0
+:/stages/stages.3/blocks/blocks.1/mlp/act/Constant_output_05/stages/stages.3/blocks/blocks.1/mlp/act/Div_output_0,/stages/stages.3/blocks/blocks.1/mlp/act/Div"Div
+¡
+5/stages/stages.3/blocks/blocks.1/mlp/act/Div_output_05/stages/stages.3/blocks/blocks.1/mlp/act/Erf_output_0,/stages/stages.3/blocks/blocks.1/mlp/act/Erf"Erf
+“</stages/stages.3/blocks/blocks.1/mlp/act/Constant_1_output_03/stages/stages.3/blocks/blocks.1/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.3/blocks/blocks.1/mlp/act/Erf_output_0
+</stages/stages.3/blocks/blocks.1/mlp/act/Constant_1_output_05/stages/stages.3/blocks/blocks.1/mlp/act/Add_output_0,/stages/stages.3/blocks/blocks.1/mlp/act/Add"Add
+Ø
+5/stages/stages.3/blocks/blocks.1/mlp/fc1/Add_output_0
+5/stages/stages.3/blocks/blocks.1/mlp/act/Add_output_05/stages/stages.3/blocks/blocks.1/mlp/act/Mul_output_0,/stages/stages.3/blocks/blocks.1/mlp/act/Mul"Mul
+“</stages/stages.3/blocks/blocks.1/mlp/act/Constant_2_output_03/stages/stages.3/blocks/blocks.1/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.3/blocks/blocks.1/mlp/act/Mul_output_0
+</stages/stages.3/blocks/blocks.1/mlp/act/Constant_2_output_07/stages/stages.3/blocks/blocks.1/mlp/act/Mul_1_output_0./stages/stages.3/blocks/blocks.1/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.3/blocks/blocks.1/mlp/act/Mul_1_output_0
+onnx::MatMul_6508/stages/stages.3/blocks/blocks.1/mlp/fc2/MatMul_output_0//stages/stages.3/blocks/blocks.1/mlp/fc2/MatMul"MatMul
+Ä
+stages.3.blocks.1.mlp.fc2.bias
+8/stages/stages.3/blocks/blocks.1/mlp/fc2/MatMul_output_05/stages/stages.3/blocks/blocks.1/mlp/fc2/Add_output_0,/stages/stages.3/blocks/blocks.1/mlp/fc2/Add"Add
+º
+5/stages/stages.3/blocks/blocks.1/mlp/fc2/Add_output_05/stages/stages.3/blocks/blocks.1/Transpose_1_output_0,/stages/stages.3/blocks/blocks.1/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.3/blocks/blocks.1/Transpose_1_output_0
+onnx::Mul_651-/stages/stages.3/blocks/blocks.1/Mul_output_0$/stages/stages.3/blocks/blocks.1/Mul"Mul
+¸
+-/stages/stages.3/blocks/blocks.1/Mul_output_0
+-/stages/stages.3/blocks/blocks.0/Add_output_0-/stages/stages.3/blocks/blocks.1/Add_output_0$/stages/stages.3/blocks/blocks.1/Add"Add
+½
+-/stages/stages.3/blocks/blocks.1/Add_output_0
+ stages.3.blocks.2.conv_dw.weight
+stages.3.blocks.2.conv_dw.bias6/stages/stages.3/blocks/blocks.2/conv_dw/Conv_output_0-/stages/stages.3/blocks/blocks.2/conv_dw/Conv"Conv*
+	dilations@@ *
+group€ *
+kernel_shape@@ *
+pads@@@@ *
+strides@@ 
+·
+6/stages/stages.3/blocks/blocks.2/conv_dw/Conv_output_03/stages/stages.3/blocks/blocks.2/Transpose_output_0*/stages/stages.3/blocks/blocks.2/Transpose"	Transpose*
+perm@ @@@ 
+«
+3/stages/stages.3/blocks/blocks.2/Transpose_output_0
+stages.3.blocks.2.norm.weight
+stages.3.blocks.2.norm.biasA/stages/stages.3/blocks/blocks.2/norm/LayerNormalization_output_08/stages/stages.3/blocks/blocks.2/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+È
+A/stages/stages.3/blocks/blocks.2/norm/LayerNormalization_output_0
+onnx::MatMul_6528/stages/stages.3/blocks/blocks.2/mlp/fc1/MatMul_output_0//stages/stages.3/blocks/blocks.2/mlp/fc1/MatMul"MatMul
+Ä
+stages.3.blocks.2.mlp.fc1.bias
+8/stages/stages.3/blocks/blocks.2/mlp/fc1/MatMul_output_05/stages/stages.3/blocks/blocks.2/mlp/fc1/Add_output_0,/stages/stages.3/blocks/blocks.2/mlp/fc1/Add"Add
+:/stages/stages.3/blocks/blocks.2/mlp/act/Constant_output_01/stages/stages.3/blocks/blocks.2/mlp/act/Constant"Constant*
+value*Jóµ? 
+Ý
+5/stages/stages.3/blocks/blocks.2/mlp/fc1/Add_output_0
+:/stages/stages.3/blocks/blocks.2/mlp/act/Constant_output_05/stages/stages.3/blocks/blocks.2/mlp/act/Div_output_0,/stages/stages.3/blocks/blocks.2/mlp/act/Div"Div
+¡
+5/stages/stages.3/blocks/blocks.2/mlp/act/Div_output_05/stages/stages.3/blocks/blocks.2/mlp/act/Erf_output_0,/stages/stages.3/blocks/blocks.2/mlp/act/Erf"Erf
+“</stages/stages.3/blocks/blocks.2/mlp/act/Constant_1_output_03/stages/stages.3/blocks/blocks.2/mlp/act/Constant_1"Constant*
+value*J  €? 
+ß
+5/stages/stages.3/blocks/blocks.2/mlp/act/Erf_output_0
+</stages/stages.3/blocks/blocks.2/mlp/act/Constant_1_output_05/stages/stages.3/blocks/blocks.2/mlp/act/Add_output_0,/stages/stages.3/blocks/blocks.2/mlp/act/Add"Add
+Ø
+5/stages/stages.3/blocks/blocks.2/mlp/fc1/Add_output_0
+5/stages/stages.3/blocks/blocks.2/mlp/act/Add_output_05/stages/stages.3/blocks/blocks.2/mlp/act/Mul_output_0,/stages/stages.3/blocks/blocks.2/mlp/act/Mul"Mul
+“</stages/stages.3/blocks/blocks.2/mlp/act/Constant_2_output_03/stages/stages.3/blocks/blocks.2/mlp/act/Constant_2"Constant*
+value*J   ? 
+ã
+5/stages/stages.3/blocks/blocks.2/mlp/act/Mul_output_0
+</stages/stages.3/blocks/blocks.2/mlp/act/Constant_2_output_07/stages/stages.3/blocks/blocks.2/mlp/act/Mul_1_output_0./stages/stages.3/blocks/blocks.2/mlp/act/Mul_1"Mul
+¾
+7/stages/stages.3/blocks/blocks.2/mlp/act/Mul_1_output_0
+onnx::MatMul_6538/stages/stages.3/blocks/blocks.2/mlp/fc2/MatMul_output_0//stages/stages.3/blocks/blocks.2/mlp/fc2/MatMul"MatMul
+Ä
+stages.3.blocks.2.mlp.fc2.bias
+8/stages/stages.3/blocks/blocks.2/mlp/fc2/MatMul_output_05/stages/stages.3/blocks/blocks.2/mlp/fc2/Add_output_0,/stages/stages.3/blocks/blocks.2/mlp/fc2/Add"Add
+º
+5/stages/stages.3/blocks/blocks.2/mlp/fc2/Add_output_05/stages/stages.3/blocks/blocks.2/Transpose_1_output_0,/stages/stages.3/blocks/blocks.2/Transpose_1"	Transpose*
+perm@ @@@ 
+ 
+5/stages/stages.3/blocks/blocks.2/Transpose_1_output_0
+onnx::Mul_654-/stages/stages.3/blocks/blocks.2/Mul_output_0$/stages/stages.3/blocks/blocks.2/Mul"Mul
+¸
+-/stages/stages.3/blocks/blocks.2/Mul_output_0
+-/stages/stages.3/blocks/blocks.1/Add_output_0-/stages/stages.3/blocks/blocks.2/Add_output_0$/stages/stages.3/blocks/blocks.2/Add"Add
+Ÿ
+-/stages/stages.3/blocks/blocks.2/Add_output_01/head/global_pool/pool/GlobalAveragePool_output_0(/head/global_pool/pool/GlobalAveragePool"GlobalAveragePool
+†
+1/head/global_pool/pool/GlobalAveragePool_output_0/head/norm/Transpose_output_0/head/norm/Transpose"	Transpose*
+perm@ @@@ 
+Å
+/head/norm/Transpose_output_0
+head.norm.weight
+head.norm.bias&/head/norm/LayerNormalization_output_0/head/norm/LayerNormalization"LayerNormalization*
+axisÿÿÿÿÿÿÿÿÿ *
+epsilon½7†5 
+
+&/head/norm/LayerNormalization_output_0/head/norm/Transpose_1_output_0/head/norm/Transpose_1"	Transpose*
+perm@ @@@ 
+n
+/head/norm/Transpose_1_output_0/head/flatten/Flatten_output_0/head/flatten/Flatten"Flatten*
+axis 
+†
+/head/flatten/Flatten_output_0
+head.fc.weight
+head.fc.biasy/head/fc/Gemm"Gemm*
+alpha  €? *
+beta  €? *
+transB 
+main_graph*9Bstem.0.weight_boyJ `                            *”`Bstem.0.biasJ€                                                                                                                                                                                                                                                                                                                                                                                                *–`Bstem.1.weightJ€  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?*LB$stages.0.blocks.0.conv_dw.weight_boyJ `                            *¨€Bstages.0.blocks.0.mlp.fc1.biasJ€                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                *LB$stages.0.blocks.1.conv_dw.weight_boyJ `                            *LB$stages.0.blocks.2.conv_dw.weight_boyJ `                            *HB stages.1.downsample.1.weight_boyJ À       `                     *¤ÀBstages.1.downsample.1.biasJ€                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                *LB$stages.1.blocks.0.conv_dw.weight_boyJ À                            *§ÀBstages.1.blocks.0.norm.weightJ€  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?*2B"stages.1.blocks.0.mlp.fc1.bias_boyJ       *LB$stages.1.blocks.1.conv_dw.weight_boyJ À                            *LB$stages.1.blocks.2.conv_dw.weight_boyJ À                            *HB stages.2.downsample.1.weight_boyJ €      À                     *LB$stages.2.blocks.0.conv_dw.weight_boyJ €                           *§€Bstages.2.blocks.0.norm.weightJ€  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?  €?*2B"stages.2.blocks.0.mlp.fc1.bias_boyJ       *LB$stages.2.blocks.1.conv_dw.weight_boyJ €                           *LB$stages.2.blocks.2.conv_dw.weight_boyJ €                           *LB$stages.2.blocks.3.conv_dw.weight_boyJ €                           *LB$stages.2.blocks.4.conv_dw.weight_boyJ €                           *LB$stages.2.blocks.5.conv_dw.weight_boyJ €                           *LB$stages.2.blocks.6.conv_dw.weight_boyJ €                           *LB$stages.2.blocks.7.conv_dw.weight_boyJ €                           *LB$stages.2.blocks.8.conv_dw.weight_boyJ €                           *HB stages.3.downsample.1.weight_boyJ        €                    *LB$stages.3.blocks.0.conv_dw.weight_boyJ                             *1B!stages.3.blocks.0.norm.weight_boyJ       *2B"stages.3.blocks.0.mlp.fc1.bias_boyJ       *LB$stages.3.blocks.1.conv_dw.weight_boyJ                             *LB$stages.3.blocks.2.conv_dw.weight_boyJ                             **Bhead.fc.weight_boyJè             * Bhead.fc.bias_boyJè      *,Bonnx::MatMul_601_boyJ`       €      *,Bonnx::MatMul_602_boyJ€      `       *œ`Bonnx::Mul_603J€½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5*,Bonnx::MatMul_604_boyJ`       €      *,Bonnx::MatMul_605_boyJ€      `       *,Bonnx::MatMul_607_boyJ`       €      *,Bonnx::MatMul_608_boyJ€      `       *,Bonnx::MatMul_610_boyJÀ              *,Bonnx::MatMul_611_boyJ       À       *ÀBonnx::Mul_612J€½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5*,Bonnx::MatMul_613_boyJÀ              *,Bonnx::MatMul_614_boyJ       À       *,Bonnx::MatMul_616_boyJÀ              *,Bonnx::MatMul_617_boyJ       À       *,Bonnx::MatMul_619_boyJ€             *,Bonnx::MatMul_620_boyJ       €      *€Bonnx::Mul_621J€½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5½7†5*,Bonnx::MatMul_622_boyJ€             *,Bonnx::MatMul_623_boyJ       €      *,Bonnx::MatMul_625_boyJ€             *,Bonnx::MatMul_626_boyJ       €      *,Bonnx::MatMul_628_boyJ€             *,Bonnx::MatMul_629_boyJ       €      *,Bonnx::MatMul_631_boyJ€             *,Bonnx::MatMul_632_boyJ       €      *,Bonnx::MatMul_634_boyJ€             *,Bonnx::MatMul_635_boyJ       €      *,Bonnx::MatMul_637_boyJ€             *,Bonnx::MatMul_638_boyJ       €      *,Bonnx::MatMul_640_boyJ€             *,Bonnx::MatMul_641_boyJ       €      *,Bonnx::MatMul_643_boyJ€             *,Bonnx::MatMul_644_boyJ       €      *,Bonnx::MatMul_646_boyJ              *,Bonnx::MatMul_647_boyJ              *9Bonnx::Mul_648_boyJ                             *,Bonnx::MatMul_649_boyJ              *,Bonnx::MatMul_650_boyJ              *,Bonnx::MatMul_652_boyJ              *,Bonnx::MatMul_653_boyJ              Z
+x
+
+
+
+à
+àb
+y
+	
+
+èB
