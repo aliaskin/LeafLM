@@ -59,6 +59,18 @@ Ayrıntılar `web/data/olcum.json` içinde.
 Birbirini bekletmemek için sözleşmeler sabit: modellerin çıktı sırası `web/data/hastaliklar.json` ve
 `web/data/turler.json` ile aynıdır, karar kuralları yalnız `web/js/karar.js` içindedir.
 
+### Arayüz dosyaları
+
+| Dosya | İşi |
+|---|---|
+| `web/js/tani.js` | Modeli ve veri dosyalarını bilen tek yer. **Model değişince yalnız bu dosya, `isci.js` ve `karar.js` değişir** |
+| `web/js/app.js` | Kamera, fotoğraf, öğretme, son bakılanlar |
+| `web/js/sayfa.js` | Aracın altındaki bölümler. Sayılar ve listeler `tani.js` üzerinden veri dosyalarından gelir |
+| `web/js/kart.js` | Sonuç kartı ve yaprak çizimleri |
+| `web/js/gecmis.js` | Son bakılanlar, cihazda durur |
+
+24 Aralık'taki yeni tasarımdan önceki sürüm `tasarim-oncesi` dalında.
+
 ## Test
 
 ```bash
