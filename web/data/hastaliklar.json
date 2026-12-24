@@ -1,0 +1,706 @@
+{
+ "kaynaklar": {
+  "iastate": {
+   "ad": "Iowa State Üniversitesi: Can Sick Plants Make People Sick?",
+   "url": "https://yardandgarden.extension.iastate.edu/article/2018/10/can-sick-plants-make-people-sick"
+  },
+  "msu": {
+   "ad": "Michigan State Üniversitesi: geç yanıklıklı domates ve patates",
+   "url": "https://www.canr.msu.edu/news/are_tomatoes_and_potatoes_with_late_blight_safe_for_eating_and_canning"
+  },
+  "umn_tomato": {
+   "ad": "Minnesota Üniversitesi: Tomato leaf spot diseases",
+   "url": "https://extension.umn.edu/plant-diseases/tomato-leaf-spot-diseases"
+  },
+  "umn_virus": {
+   "ad": "Minnesota Üniversitesi: Tomato viruses",
+   "url": "https://extension.umn.edu/disease-management/tomato-viruses"
+  },
+  "umn_home": {
+   "ad": "Minnesota Üniversitesi: Managing plant diseases in the home garden",
+   "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden"
+  },
+  "umn_scab": {
+   "ad": "Minnesota Üniversitesi: Apple scab",
+   "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/apple-scab"
+  },
+  "umn_mildew": {
+   "ad": "Minnesota Üniversitesi: Powdery mildew of cucurbits",
+   "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/powdery-mildew-of-cucurbits"
+  },
+  "poison": {
+   "ad": "National Capital Poison Center: Poisonous and non-poisonous plants",
+   "url": "https://www.poison.org/articles/plant"
+  }
+ },
+ "bitkiler": {
+  "Apple": {
+   "ad": "Elma",
+   "latince": "Malus domestica",
+   "hakkinda": "Gülgillerden, serin iklim seven bir meyve ağacı. Bol güneş ve iyi süzülen toprak ister."
+  },
+  "Blueberry": {
+   "ad": "Yaban mersini",
+   "latince": "Vaccinium corymbosum",
+   "hakkinda": "Asitli toprak seven çalı. Kireçli toprakta yaprakları sararır."
+  },
+  "Cherry_(including_sour)": {
+   "ad": "Kiraz / vişne",
+   "latince": "Prunus avium, P. cerasus",
+   "hakkinda": "Gülgillerden bir meyve ağacı. Su tutan ağır toprağı sevmez."
+  },
+  "Corn_(maize)": {
+   "ad": "Mısır",
+   "latince": "Zea mays",
+   "hakkinda": "Buğdaygillerden, sıcak ve bol güneş isteyen tek yıllık bitki."
+  },
+  "Grape": {
+   "ad": "Asma (üzüm)",
+   "latince": "Vitis vinifera",
+   "hakkinda": "Tırmanıcı, uzun ömürlü bir bitki. Havadar budama hastalıkları azaltır."
+  },
+  "Orange": {
+   "ad": "Portakal",
+   "latince": "Citrus sinensis",
+   "hakkinda": "Turunçgillerden, dona duyarlı, hep yeşil bir ağaç."
+  },
+  "Peach": {
+   "ad": "Şeftali",
+   "latince": "Prunus persica",
+   "hakkinda": "Gülgillerden, ılıman iklim seven meyve ağacı."
+  },
+  "Pepper,_bell": {
+   "ad": "Dolmalık biber",
+   "latince": "Capsicum annuum",
+   "hakkinda": "Patlıcangillerden, sıcak seven sebze. Düzenli ama yaprağı ıslatmadan sulanır."
+  },
+  "Potato": {
+   "ad": "Patates",
+   "latince": "Solanum tuberosum",
+   "hakkinda": "Patlıcangillerden, yumrusu yenen bitki. Yumruların ışık görmemesi için boğaz doldurulur."
+  },
+  "Raspberry": {
+   "ad": "Ahududu",
+   "latince": "Rubus idaeus",
+   "hakkinda": "Gülgillerden, dikenli çalı. Yaşlı dalları her yıl budanır."
+  },
+  "Soybean": {
+   "ad": "Soya",
+   "latince": "Glycine max",
+   "hakkinda": "Baklagillerden, köklerindeki bakterilerle azot bağlayabilen tek yıllık bitki."
+  },
+  "Squash": {
+   "ad": "Kabak",
+   "latince": "Cucurbita",
+   "hakkinda": "Kabakgillerden, geniş yapraklı, sıcak seven sebze."
+  },
+  "Strawberry": {
+   "ad": "Çilek",
+   "latince": "Fragaria × ananassa",
+   "hakkinda": "Gülgillerden, alçak boylu, kollarıyla yayılan bitki."
+  },
+  "Tomato": {
+   "ad": "Domates",
+   "latince": "Solanum lycopersicum",
+   "hakkinda": "Patlıcangillerden, bol güneş ve düzenli sulama isteyen sebze. Desteğe bağlanması yaprakları kuru tutar."
+  }
+ },
+ "siniflar": [
+  {
+   "sinif": "Apple___Apple_scab",
+   "bitki": "Apple",
+   "durum": "Karaleke",
+   "saglikli": false,
+   "karar": "Elmada karaleke belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Dökülen yaprakları topla ve uzaklaştır.",
+    "Dalları seyrelt ki yapraklar çabuk kurusun.",
+    "Yeni ağaç alacaksan dayanıklı çeşit seç."
+   ],
+   "bakim_kaynak": "umn_scab",
+   "yeme": "Karalekeli meyve çoğu zaman yemeye uygun olmaz. Küflü ya da çürük olanı yeme.",
+   "yeme_kaynak": "umn_scab"
+  },
+  {
+   "sinif": "Apple___Black_rot",
+   "bitki": "Apple",
+   "durum": "Siyah çürüklük",
+   "saglikli": false,
+   "karar": "Elmada siyah çürüklük belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Apple___Cedar_apple_rust",
+   "bitki": "Apple",
+   "durum": "Memeli pas",
+   "saglikli": false,
+   "karar": "Elmada pas hastalığı belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Apple___healthy",
+   "bitki": "Apple",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Blueberry___healthy",
+   "bitki": "Blueberry",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Cherry_(including_sour)___Powdery_mildew",
+   "bitki": "Cherry_(including_sour)",
+   "durum": "Külleme",
+   "saglikli": false,
+   "karar": "Kirazda külleme belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Cherry_(including_sour)___healthy",
+   "bitki": "Cherry_(including_sour)",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+   "bitki": "Corn_(maize)",
+   "durum": "Gri yaprak lekesi",
+   "saglikli": false,
+   "karar": "Mısırda gri yaprak lekesi belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Corn_(maize)___Common_rust_",
+   "bitki": "Corn_(maize)",
+   "durum": "Pas",
+   "saglikli": false,
+   "karar": "Mısırda pas belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Corn_(maize)___Northern_Leaf_Blight",
+   "bitki": "Corn_(maize)",
+   "durum": "Kuzey yaprak yanıklığı",
+   "saglikli": false,
+   "karar": "Mısırda yaprak yanıklığı belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Corn_(maize)___healthy",
+   "bitki": "Corn_(maize)",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Grape___Black_rot",
+   "bitki": "Grape",
+   "durum": "Siyah çürüklük",
+   "saglikli": false,
+   "karar": "Asmada siyah çürüklük belirtisi var.",
+   "onem": "yuksek",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Grape___Esca_(Black_Measles)",
+   "bitki": "Grape",
+   "durum": "Kav hastalığı (Esca)",
+   "saglikli": false,
+   "karar": "Asmada kav hastalığı belirtisi var.",
+   "onem": "yuksek",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+   "bitki": "Grape",
+   "durum": "Yaprak yanıklığı",
+   "saglikli": false,
+   "karar": "Asmada yaprak yanıklığı belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Grape___healthy",
+   "bitki": "Grape",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Orange___Haunglongbing_(Citrus_greening)",
+   "bitki": "Orange",
+   "durum": "Turunçgil yeşillenmesi (HLB)",
+   "saglikli": false,
+   "karar": "Turunçgil yeşillenmesine benziyor.",
+   "onem": "yuksek",
+   "bakim": [
+    "Bu sonuç tek başına yeterli değil, il veya ilçe tarım müdürlüğüne danış."
+   ],
+   "bakim_kaynak": null,
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Peach___Bacterial_spot",
+   "bitki": "Peach",
+   "durum": "Bakteriyel leke",
+   "saglikli": false,
+   "karar": "Şeftalide bakteriyel leke belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Peach___healthy",
+   "bitki": "Peach",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Pepper,_bell___Bacterial_spot",
+   "bitki": "Pepper,_bell",
+   "durum": "Bakteriyel leke",
+   "saglikli": false,
+   "karar": "Biberde bakteriyel leke belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Lekeli yaprakları kopar, ama bitkinin üçte birinden fazlasını alma.",
+    "Dipten sula, toprağı malçla ve bitkiyi desteğe bağla.",
+    "Aynı yere iki yıl domates veya biber dikme.",
+    "Yapraklar ıslakken bitkiyle çalışma."
+   ],
+   "bakim_kaynak": "umn_tomato",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Pepper,_bell___healthy",
+   "bitki": "Pepper,_bell",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Potato___Early_blight",
+   "bitki": "Potato",
+   "durum": "Erken yanıklık",
+   "saglikli": false,
+   "karar": "Patateste erken yanıklık belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Potato___Late_blight",
+   "bitki": "Potato",
+   "durum": "Geç yanıklık (mildiyö)",
+   "saglikli": false,
+   "karar": "Patateste geç yanıklık belirtisi var.",
+   "onem": "yuksek",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Lekeli domatesi veya patatesi yeme, lekeli kısmı kesip atsan bile. Lekesiz domates yenebilir, çabuk tüket.",
+   "yeme_kaynak": "msu"
+  },
+  {
+   "sinif": "Potato___healthy",
+   "bitki": "Potato",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Raspberry___healthy",
+   "bitki": "Raspberry",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Soybean___healthy",
+   "bitki": "Soybean",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Squash___Powdery_mildew",
+   "bitki": "Squash",
+   "durum": "Külleme",
+   "saglikli": false,
+   "karar": "Kabakta külleme belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Bitkilerin arasını aç, yabani otları temizle.",
+    "Fazla azotlu gübre verme.",
+    "Seneye dayanıklı çeşit seç."
+   ],
+   "bakim_kaynak": "umn_mildew",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Strawberry___Leaf_scorch",
+   "bitki": "Strawberry",
+   "durum": "Yaprak yanıklığı",
+   "saglikli": false,
+   "karar": "Çilekte yaprak yanıklığı belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Strawberry___healthy",
+   "bitki": "Strawberry",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Tomato___Bacterial_spot",
+   "bitki": "Tomato",
+   "durum": "Bakteriyel leke",
+   "saglikli": false,
+   "karar": "Domateste bakteriyel leke belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Lekeli yaprakları kopar, ama bitkinin üçte birinden fazlasını alma.",
+    "Dipten sula, toprağı malçla ve bitkiyi desteğe bağla.",
+    "Aynı yere iki yıl domates veya biber dikme.",
+    "Yapraklar ıslakken bitkiyle çalışma."
+   ],
+   "bakim_kaynak": "umn_tomato",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Tomato___Early_blight",
+   "bitki": "Tomato",
+   "durum": "Erken yanıklık",
+   "saglikli": false,
+   "karar": "Domateste erken yanıklık belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Lekeli yaprakları kopar, ama bitkinin üçte birinden fazlasını alma.",
+    "Dipten sula, toprağı malçla ve bitkiyi desteğe bağla.",
+    "Aynı yere iki yıl domates veya biber dikme.",
+    "Yapraklar ıslakken bitkiyle çalışma."
+   ],
+   "bakim_kaynak": "umn_tomato",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Tomato___Late_blight",
+   "bitki": "Tomato",
+   "durum": "Geç yanıklık (mildiyö)",
+   "saglikli": false,
+   "karar": "Domateste geç yanıklık belirtisi var.",
+   "onem": "yuksek",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Lekeli domatesi veya patatesi yeme, lekeli kısmı kesip atsan bile. Lekesiz domates yenebilir, çabuk tüket.",
+   "yeme_kaynak": "msu"
+  },
+  {
+   "sinif": "Tomato___Leaf_Mold",
+   "bitki": "Tomato",
+   "durum": "Yaprak küfü",
+   "saglikli": false,
+   "karar": "Domateste yaprak küfü belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Tomato___Septoria_leaf_spot",
+   "bitki": "Tomato",
+   "durum": "Septoria yaprak lekesi",
+   "saglikli": false,
+   "karar": "Domateste Septoria yaprak lekesi belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Lekeli yaprakları kopar, ama bitkinin üçte birinden fazlasını alma.",
+    "Dipten sula, toprağı malçla ve bitkiyi desteğe bağla.",
+    "Aynı yere iki yıl domates veya biber dikme.",
+    "Yapraklar ıslakken bitkiyle çalışma."
+   ],
+   "bakim_kaynak": "umn_tomato",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Tomato___Spider_mites Two-spotted_spider_mite",
+   "bitki": "Tomato",
+   "durum": "Kırmızı örümcek zararı",
+   "saglikli": false,
+   "karar": "Domateste kırmızı örümcek zararı belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Tomato___Target_Spot",
+   "bitki": "Tomato",
+   "durum": "Hedef leke",
+   "saglikli": false,
+   "karar": "Domateste hedef leke belirtisi var.",
+   "onem": "orta",
+   "bakim": [
+    "Belirtili yaprakları temizle, ama bir seferde yaprakların üçte birinden fazlasını alma.",
+    "Yaprağı değil toprağı sula, sulamayı sabah yap.",
+    "Bitkiler arasında hava akacak kadar boşluk bırak."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+   "bitki": "Tomato",
+   "durum": "Sarı yaprak kıvırcıklık virüsü",
+   "saglikli": false,
+   "karar": "Domateste sarı yaprak kıvırcıklık virüsü belirtisi var.",
+   "onem": "yuksek",
+   "bakim": [
+    "Virüsün tedavisi yok, hasta bitkiyi sök ve komposta atma.",
+    "Ellerini ve aletlerini temizle, yabani otları uzak tut."
+   ],
+   "bakim_kaynak": "umn_virus",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Tomato___Tomato_mosaic_virus",
+   "bitki": "Tomato",
+   "durum": "Mozaik virüsü",
+   "saglikli": false,
+   "karar": "Domateste mozaik virüsü belirtisi var.",
+   "onem": "yuksek",
+   "bakim": [
+    "Virüsün tedavisi yok, hasta bitkiyi sök ve komposta atma.",
+    "Ellerini ve aletlerini temizle, yabani otları uzak tut."
+   ],
+   "bakim_kaynak": "umn_virus",
+   "yeme": "Hasta bitkinin ürünü genelde yenebilir, ama tadı ve dokusu bozulabilir. Küflü ya da çürük ürünü yeme. Bağışıklığın zayıfsa hastalıklı üründen uzak dur.",
+   "yeme_kaynak": "iastate"
+  },
+  {
+   "sinif": "Tomato___healthy",
+   "bitki": "Tomato",
+   "durum": "Hastalık belirtisi görmedim",
+   "saglikli": true,
+   "karar": "Tanıdığım hastalıkların belirtisini görmedim.",
+   "onem": "yok",
+   "bakim": [
+    "Haftada bir yaprakların altına da bak.",
+    "Yaprağı değil toprağı sula."
+   ],
+   "bakim_kaynak": "umn_home",
+   "yeme": "Yaprağın temiz görünmesi ürünün yenebilir olduğunu göstermez. Yıkamadan yeme, küflü ya da çürükse at.",
+   "yeme_kaynak": "iastate"
+  }
+ ]
+}

@@ -1,0 +1,8506 @@
+[
+{
+"l": "Betula lenta",
+"e": "Sweet birch"
+},
+{
+"l": "Urtica dioica",
+"e": "Stinging nettle",
+"t": "Isırgan otu",
+"h": "Yakıcı tüyleri olan çok yıllık bitki. Çıplak elle dokunma."
+},
+{
+"l": "Amorpha fruticosa",
+"e": "False Indigo"
+},
+{
+"l": "Ricinus communis",
+"e": "Castor Oil Plant",
+"t": "Hint yağı bitkisi",
+"h": "İri, parmaklı yapraklı bitki.",
+"y": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+"yk": "poison"
+},
+{
+"l": "Penstemon digitalis",
+"e": "Foxglove Beardtongue"
+},
+{
+"l": "Metrosideros excelsa",
+"e": "Pohutukawa"
+},
+{
+"l": "Asplenium bulbiferum",
+"e": "Hen and Chicks Fern"
+},
+{
+"l": "Hydrocotyle bonariensis",
+"e": "Dollar Weed"
+},
+{
+"l": "Castanea dentata",
+"e": "American Chestnut"
+},
+{
+"l": "Callicarpa americana",
+"e": "American Beautyberry"
+},
+{
+"l": "Eichhornia crassipes",
+"e": "Common Water Hyacinth"
+},
+{
+"l": "Calochortus tiburonensis",
+"e": "Tiburon mariposa lily"
+},
+{
+"l": "Drosera spatulata",
+"e": ""
+},
+{
+"l": "Fagus grandifolia",
+"e": "American beech"
+},
+{
+"l": "Daphne laureola",
+"e": "Spurge-laurel"
+},
+{
+"l": "Erysimum franciscanum",
+"e": "San Francisco wallflower"
+},
+{
+"l": "Schinus molle",
+"e": "Peruvian Peppertree"
+},
+{
+"l": "Larix laricina",
+"e": "Tamarack"
+},
+{
+"l": "Eupatorium capillifolium",
+"e": "Dogfennel"
+},
+{
+"l": "Stenocereus thurberi",
+"e": "Organ Pipe Cactus"
+},
+{
+"l": "Hymenopappus scabiosaeus",
+"e": "Wooly White"
+},
+{
+"l": "Helianthus tuberosus",
+"e": "Jerusalem Artichoke"
+},
+{
+"l": "Claytonia virginica",
+"e": "Virginia Spring Beauty"
+},
+{
+"l": "Geum triflorum",
+"e": "Prairie Smoke"
+},
+{
+"l": "Cenchrus ciliaris",
+"e": "Buffel Grass"
+},
+{
+"l": "Lobelia siphilitica",
+"e": "Great Blue Lobelia"
+},
+{
+"l": "Podophyllum peltatum",
+"e": "Mayapple"
+},
+{
+"l": "Calystegia sepium",
+"e": "Hedge Bindweed"
+},
+{
+"l": "Verbesina alternifolia",
+"e": "Wingstem"
+},
+{
+"l": "Cypripedium parviflorum pubescens",
+"e": "Large Yellow Lady's-slipper"
+},
+{
+"l": "Tinantia anomala",
+"e": "False dayflower"
+},
+{
+"l": "Mesembryanthemum crystallinum",
+"e": "Crystalline Ice Plant"
+},
+{
+"l": "Viscum album",
+"e": "European mistletoe"
+},
+{
+"l": "Panax trifolius",
+"e": "Dwarf ginseng"
+},
+{
+"l": "Carpobrotus edulis",
+"e": "Sea-Fig"
+},
+{
+"l": "Fouquieria splendens",
+"e": "Ocotillo"
+},
+{
+"l": "Atrichoseris platyphylla",
+"e": "Gravel Ghost"
+},
+{
+"l": "Persicaria perfoliata",
+"e": "Mile-a-minute-weed"
+},
+{
+"l": "Rhinanthus minor",
+"e": "Yellow Rattle"
+},
+{
+"l": "Encelia farinosa",
+"e": "Brittlebush"
+},
+{
+"l": "Ibervillea lindheimeri",
+"e": "Snake apple"
+},
+{
+"l": "Rubus allegheniensis",
+"e": "American Blackberry"
+},
+{
+"l": "Earina autumnalis",
+"e": "Easter Orchid"
+},
+{
+"l": "Castilleja purpurea",
+"e": "Purple paintbrush"
+},
+{
+"l": "Phacelia crenulata",
+"e": "Notch-leaf Scorpion-weed"
+},
+{
+"l": "Cylindropuntia bigelovii",
+"e": "Teddy-bear cholla"
+},
+{
+"l": "Cylindropuntia echinocarpa",
+"e": "Silver Cholla"
+},
+{
+"l": "Ficaria verna",
+"e": "Lesser Celandine"
+},
+{
+"l": "Amphiachyris dracunculoides",
+"e": "Prairie Broomweed"
+},
+{
+"l": "Cynara cardunculus",
+"e": "Artichoke Thistle"
+},
+{
+"l": "Leucophyllum frutescens",
+"e": "Cenizo"
+},
+{
+"l": "Pinus echinata",
+"e": "Shortleaf Pine"
+},
+{
+"l": "Kalmia latifolia",
+"e": "Mountain Laurel"
+},
+{
+"l": "Pellaea andromedifolia",
+"e": "Coffee Fern"
+},
+{
+"l": "Potentilla anserina",
+"e": "Common Silverweed"
+},
+{
+"l": "Sonchus oleraceus",
+"e": "Common Sowthistle"
+},
+{
+"l": "Dactylorhiza fuchsii",
+"e": "Common Spotted Orchid"
+},
+{
+"l": "Viola bicolor",
+"e": "Field Pansy"
+},
+{
+"l": "Corallorhiza mertensiana",
+"e": "Pacific Coralroot"
+},
+{
+"l": "Cicuta maculata",
+"e": "Spotted Water Hemlock"
+},
+{
+"l": "Aplectrum hyemale",
+"e": "Putty Root"
+},
+{
+"l": "Cirsium scariosum",
+"e": "Elk Thistle"
+},
+{
+"l": "Corallorhiza maculata",
+"e": "Spotted Coralroot"
+},
+{
+"l": "Monotropa uniflora",
+"e": "Indian Pipe"
+},
+{
+"l": "Viburnum dentatum",
+"e": "Arrowwood"
+},
+{
+"l": "Stenosiphon linifolius",
+"e": "False Gaura"
+},
+{
+"l": "Melilotus officinalis",
+"e": "Yellow Sweet Clover"
+},
+{
+"l": "Echinocereus triglochidiatus",
+"e": "Claret Cup"
+},
+{
+"l": "Echium candicans",
+"e": "Pride of Madeira"
+},
+{
+"l": "Calypso bulbosa occidentalis",
+"e": "Western Fairy-slipper"
+},
+{
+"l": "Quercus agrifolia",
+"e": "Coast live oak"
+},
+{
+"l": "Rosa palustris",
+"e": "Swamp rose"
+},
+{
+"l": "Osmunda regalis",
+"e": "Royal fern"
+},
+{
+"l": "Iris missouriensis",
+"e": "Western Blue Flag"
+},
+{
+"l": "Carex lupulina",
+"e": "Hop Sedge"
+},
+{
+"l": "Polypogon monspeliensis",
+"e": "Annual Beard Grass"
+},
+{
+"l": "Chelone glabra",
+"e": "White Turtlehead"
+},
+{
+"l": "Hibiscus moscheutos",
+"e": "Swamp Rose Mallow"
+},
+{
+"l": "Clitoria mariana",
+"e": "Pigeonwings"
+},
+{
+"l": "Herbertia lahue",
+"e": "Prairie Nymph"
+},
+{
+"l": "Lupinus texensis",
+"e": "Texas Bluebonnet"
+},
+{
+"l": "Tillandsia usneoides",
+"e": "Spanish moss"
+},
+{
+"l": "Allotropa virgata",
+"e": "Sugarstick"
+},
+{
+"l": "Lonicera maackii",
+"e": "Amur Honeysuckle"
+},
+{
+"l": "Polystichum munitum",
+"e": "Western Sword Fern"
+},
+{
+"l": "Pluchea odorata",
+"e": "Salt Marsh Fleabane"
+},
+{
+"l": "Asplenium flaccidum",
+"e": "Drooping spleenwort"
+},
+{
+"l": "Rubus cissoides",
+"e": "Bush Lawyer"
+},
+{
+"l": "Coprosma foetidissima",
+"e": "Hupiro"
+},
+{
+"l": "Coprosma lucida",
+"e": "Shining Karamu"
+},
+{
+"l": "Gilia capitata",
+"e": "Bluehead gilia"
+},
+{
+"l": "Astelia fragrans",
+"e": "Bush Flax"
+},
+{
+"l": "Melicytus ramiflorus",
+"e": "Mahoe"
+},
+{
+"l": "Oxalis articulata",
+"e": "Pink-sorrel"
+},
+{
+"l": "Olearia paniculata",
+"e": "Akiraho"
+},
+{
+"l": "Ilex verticillata",
+"e": "Winterberry Holly"
+},
+{
+"l": "Viola adunca",
+"e": "Hookedspur violet"
+},
+{
+"l": "Sambucus racemosa racemosa",
+"e": "Red elderberry"
+},
+{
+"l": "Melothria pendula",
+"e": "Creeping cucumber"
+},
+{
+"l": "Huperzia lucidula",
+"e": "Shining Clubmoss"
+},
+{
+"l": "Pedicularis densiflora",
+"e": "Indian Warrior"
+},
+{
+"l": "Alliaria petiolata",
+"e": "Garlic Mustard"
+},
+{
+"l": "Toxicoscordion fremontii",
+"e": "Fremont's Deathcamas"
+},
+{
+"l": "Athyrium filix-femina",
+"e": "Lady Fern"
+},
+{
+"l": "Nuphar lutea",
+"e": "Yellow Water-lily"
+},
+{
+"l": "Sorbus aucuparia",
+"e": "Rowan"
+},
+{
+"l": "Fumaria capreolata",
+"e": "White ramping-fumitory"
+},
+{
+"l": "Platanus occidentalis",
+"e": "American sycamore"
+},
+{
+"l": "Sophora secundiflora",
+"e": "Texas Mountain Laurel"
+},
+{
+"l": "Brachyglottis repanda",
+"e": "Rangiora"
+},
+{
+"l": "Taxodium mucronatum",
+"e": "Montezuma Cypress"
+},
+{
+"l": "Veronica anagallis-aquatica",
+"e": "Blue Water-speedwell"
+},
+{
+"l": "Apocynum cannabinum",
+"e": "Hemp Dogbane"
+},
+{
+"l": "Phoradendron leucarpum",
+"e": "Oak Mistletoe"
+},
+{
+"l": "Opuntia basilaris",
+"e": "Beavertail Cactus"
+},
+{
+"l": "Mimulus bigelovii",
+"e": "Bigelow's Monkeyflower"
+},
+{
+"l": "Marah fabacea",
+"e": "California Manroot"
+},
+{
+"l": "Bouvardia ternifolia",
+"e": "Firecrackerbush"
+},
+{
+"l": "Gymnadenia conopsea",
+"e": "Fragrant Orchid"
+},
+{
+"l": "Ficinia spiralis",
+"e": "Pingao"
+},
+{
+"l": "Juniperus californica",
+"e": "California Juniper"
+},
+{
+"l": "Melampodium leucanthum",
+"e": "Blackfoot daisy"
+},
+{
+"l": "Salvia farinacea",
+"e": "Mealy Sage"
+},
+{
+"l": "Salsola tragus",
+"e": "Prickly Russian Thistle"
+},
+{
+"l": "Plumeria rubra",
+"e": "Mexican Plumeria"
+},
+{
+"l": "Clematis pitcheri",
+"e": "Leatherflower"
+},
+{
+"l": "Baccharis salicifolia",
+"e": "Mule Fat"
+},
+{
+"l": "Xanthium strumarium",
+"e": "Rough cocklebur"
+},
+{
+"l": "Scutellaria drummondii",
+"e": "Drummond's skullcap"
+},
+{
+"l": "Centaurea melitensis",
+"e": "Maltese Star-thistle"
+},
+{
+"l": "Desmodium paniculatum",
+"e": "Panicled Ticktrefoil"
+},
+{
+"l": "Nuphar advena",
+"e": "Spatterdock"
+},
+{
+"l": "Paraserianthes lophantha",
+"e": "Plume Albizia"
+},
+{
+"l": "Ericameria nauseosa",
+"e": "Rubber Rabbitbrush"
+},
+{
+"l": "Hypericum perforatum",
+"e": "Common St John's Wort"
+},
+{
+"l": "Pyrola elliptica",
+"e": "Shinleaf"
+},
+{
+"l": "Cyathea dealbata",
+"e": "Silver fern"
+},
+{
+"l": "Sabal palmetto",
+"e": "Cabbage Palmetto"
+},
+{
+"l": "Hymenophyllum dilatatum",
+"e": ""
+},
+{
+"l": "Ericameria linearifolia",
+"e": "Narrowleaf Goldenbush"
+},
+{
+"l": "Botrychium dissectum",
+"e": "Cut-leaved Grape-fern"
+},
+{
+"l": "Asplenium rhizophyllum",
+"e": "Walking Fern"
+},
+{
+"l": "Cystopteris bulbifera",
+"e": "Bulblet Fern"
+},
+{
+"l": "Dryopteris carthusiana",
+"e": "Spinulose Wood Fern"
+},
+{
+"l": "Dryopteris intermedia",
+"e": "Intermediate Wood Fern"
+},
+{
+"l": "Thelypteris palustris",
+"e": "Marsh fern"
+},
+{
+"l": "Gymnocarpium dryopteris",
+"e": "Northern oak fern"
+},
+{
+"l": "Matteuccia struthiopteris",
+"e": "Ostrich Fern"
+},
+{
+"l": "Artemisia californica",
+"e": "California Sagebrush"
+},
+{
+"l": "Onoclea sensibilis",
+"e": "Sensitive fern"
+},
+{
+"l": "Calopogon tuberosus",
+"e": "Tuberous Grasspink"
+},
+{
+"l": "Lysimachia quadrifolia",
+"e": "Whorled Loosestrife"
+},
+{
+"l": "Sarracenia alata",
+"e": "Pale Pitcher Plant"
+},
+{
+"l": "Lepidospartum squamatum",
+"e": "California Broomsage"
+},
+{
+"l": "Baccharis pilularis",
+"e": "Coyote Brush"
+},
+{
+"l": "Rhododendron periclymenoides",
+"e": "Pinkster Flower"
+},
+{
+"l": "Cornus racemosa",
+"e": "Gray Dogwood"
+},
+{
+"l": "Stachys palustris",
+"e": "Marsh Woundwort"
+},
+{
+"l": "Pistacia lentiscus",
+"e": "Mastic"
+},
+{
+"l": "Malacothrix glabrata",
+"e": "Desert Dandelion"
+},
+{
+"l": "Angelica hendersonii",
+"e": "Henderson's angelica"
+},
+{
+"l": "Heliotropium curassavicum",
+"e": "Seaside Heliotrope"
+},
+{
+"l": "Calypso bulbosa",
+"e": "Fairy-slipper"
+},
+{
+"l": "Actaea rubra",
+"e": "Red baneberry"
+},
+{
+"l": "Houstonia caerulea",
+"e": "Azure bluet"
+},
+{
+"l": "Clematis lasiantha",
+"e": "Pipestem Clematis"
+},
+{
+"l": "Lespedeza cuneata",
+"e": "Chinese Bushclover"
+},
+{
+"l": "Descurainia pinnata",
+"e": "Western Tansy Mustard"
+},
+{
+"l": "Betula alleghaniensis",
+"e": "Yellow Birch"
+},
+{
+"l": "Heterotheca grandiflora",
+"e": "Telegraphweed"
+},
+{
+"l": "Betula populifolia",
+"e": "Gray Birch"
+},
+{
+"l": "Triodanis perfoliata",
+"e": "Clasping Venus's Looking Glass"
+},
+{
+"l": "Sisymbrium irio",
+"e": "London Rocket"
+},
+{
+"l": "Stanleya pinnata",
+"e": "Prince's Plume"
+},
+{
+"l": "Thysanocarpus curvipes",
+"e": "Sand fringepod"
+},
+{
+"l": "Chamaecyparis thyoides",
+"e": "Atlantic White Cedar"
+},
+{
+"l": "Lamium galeobdolon",
+"e": "Yellow archangel"
+},
+{
+"l": "Trillium cuneatum",
+"e": "Sweet betsy"
+},
+{
+"l": "Malva arborea",
+"e": "Tree Mallow"
+},
+{
+"l": "Trientalis borealis",
+"e": "Starflower"
+},
+{
+"l": "Sisyrinchium angustifolium",
+"e": "Narrow-leaved Blue-eyed Grass"
+},
+{
+"l": "Sisyrinchium bellum",
+"e": "Western Blue-eyed Grass"
+},
+{
+"l": "Quercus kelloggii",
+"e": "California Black Oak"
+},
+{
+"l": "Halosaccion glandiforme",
+"e": "Sea Sacks"
+},
+{
+"l": "Atriplex lentiformis",
+"e": "Big Saltbush"
+},
+{
+"l": "Chenopodium album",
+"e": "Lamb's Quarters"
+},
+{
+"l": "Paris quadrifolia",
+"e": "Herb Paris"
+},
+{
+"l": "Dudleya lanceolata",
+"e": "Lanceleaf Liveforever"
+},
+{
+"l": "Cucurbita foetidissima",
+"e": "Buffalo Gourd"
+},
+{
+"l": "Solanum chenopodioides",
+"e": "Tall Nightshade"
+},
+{
+"l": "Solanum americanum",
+"e": "American Nightshade"
+},
+{
+"l": "Prosopis glandulosa",
+"e": "Honey Mesquite"
+},
+{
+"l": "Frankenia salina",
+"e": "Alkali Heath"
+},
+{
+"l": "Cornus sericea",
+"e": "Red Osier Dogwood"
+},
+{
+"l": "Mentha arvensis",
+"e": "Corn Mint",
+"t": "Yabani nane",
+"h": "Nemli yerlerde yetişen kokulu bitki."
+},
+{
+"l": "Salvia leucophylla",
+"e": "Purple sage"
+},
+{
+"l": "Malva parviflora",
+"e": "Cheeseweed Mallow"
+},
+{
+"l": "Tetragonia tetragonoides",
+"e": "New Zealand Spinach"
+},
+{
+"l": "Pittosporum crassifolium",
+"e": "Karo"
+},
+{
+"l": "Forestiera pubescens",
+"e": "Stretchberry"
+},
+{
+"l": "Argemone munita",
+"e": "Flatbud Prickly Poppy"
+},
+{
+"l": "Paeonia californica",
+"e": "California peony"
+},
+{
+"l": "Dendromecon rigida",
+"e": "Bush Poppy"
+},
+{
+"l": "Platanus racemosa",
+"e": "Western Sycamore"
+},
+{
+"l": "Castilleja affinis",
+"e": "Coast Indian Paintbrush"
+},
+{
+"l": "Iris cristata",
+"e": "Dwarf crested iris"
+},
+{
+"l": "Aralia spinosa",
+"e": "Devil's Walkingstick"
+},
+{
+"l": "Pittosporum tenuifolium",
+"e": "Kohuhu"
+},
+{
+"l": "Viola sororia",
+"e": "Woolly Blue Violet"
+},
+{
+"l": "Viola pubescens",
+"e": "Downy Yellow Violet"
+},
+{
+"l": "Valerianella radiata",
+"e": "Beaked cornsalad"
+},
+{
+"l": "Quercus robur",
+"e": "English Oak"
+},
+{
+"l": "Lophophora williamsii",
+"e": "Peyote"
+},
+{
+"l": "Prunus virginiana",
+"e": "Choke Cherry"
+},
+{
+"l": "Phormium tenax",
+"e": "New Zealand flax"
+},
+{
+"l": "Euphorbia albomarginata",
+"e": "Whitemargin Sandmat"
+},
+{
+"l": "Ornithogalum umbellatum",
+"e": "Common Star-of-Bethlehem"
+},
+{
+"l": "Punica granatum",
+"e": "Pomegranate"
+},
+{
+"l": "Olea europaea",
+"e": "Olive",
+"t": "Zeytin",
+"h": "Uzun ömürlü, kurağa dayanıklı Akdeniz ağacı."
+},
+{
+"l": "Ruscus aculeatus",
+"e": "Butcher's-broom"
+},
+{
+"l": "Datura wrightii",
+"e": "Sacred Datura"
+},
+{
+"l": "Justicia californica",
+"e": "Chuparosa"
+},
+{
+"l": "Anemopsis californica",
+"e": "Yerba Mansa"
+},
+{
+"l": "Sphaeralcea ambigua",
+"e": "Desert Globemallow"
+},
+{
+"l": "Hedycarya arborea",
+"e": "Pigeonwood"
+},
+{
+"l": "Abronia villosa",
+"e": "Desert sand verbena"
+},
+{
+"l": "Bloomeria crocea",
+"e": "Goldenstar"
+},
+{
+"l": "Haloragis erecta",
+"e": "Shrubby Haloragis"
+},
+{
+"l": "Calochortus splendens",
+"e": "Splendid Mariposa Lily"
+},
+{
+"l": "Hesperoyucca whipplei",
+"e": "Chaparral Yucca"
+},
+{
+"l": "Quercus muehlenbergii",
+"e": "Chinkapin Oak"
+},
+{
+"l": "Hyptis emoryi",
+"e": "Desert lavender"
+},
+{
+"l": "Ludwigia octovalvis",
+"e": "Mexican Primrose-willow"
+},
+{
+"l": "Bromus tectorum",
+"e": "Cheat Grass"
+},
+{
+"l": "Distichlis spicata",
+"e": "Seashore Saltgrass"
+},
+{
+"l": "Argemone ochroleuca",
+"e": "Mexican Poppy"
+},
+{
+"l": "Opuntia engelmannii lindheimeri",
+"e": "Texas prickly pear"
+},
+{
+"l": "Sorghum halepense",
+"e": "Johnson Grass"
+},
+{
+"l": "Bidens pilosa",
+"e": "Black-jack"
+},
+{
+"l": "Saponaria officinalis",
+"e": "Common Soapwort"
+},
+{
+"l": "Rhus virens",
+"e": "Evergreen Sumac"
+},
+{
+"l": "Castilleja indivisa",
+"e": "Texas Paintbrush"
+},
+{
+"l": "Coreopsis tripteris",
+"e": "Tall Coreopsis"
+},
+{
+"l": "Arbutus unedo",
+"e": "Strawberry Tree"
+},
+{
+"l": "Dalea candida",
+"e": "White Prairie Clover"
+},
+{
+"l": "Chondracanthus exasperatus",
+"e": "Turkish Towel"
+},
+{
+"l": "Oxalis acetosella",
+"e": "Wood Sorrel"
+},
+{
+"l": "Pilosella officinarum",
+"e": "Mouse-ear Hawkweed"
+},
+{
+"l": "Euphorbia maculata",
+"e": "Spotted Spurge"
+},
+{
+"l": "Silphium perfoliatum",
+"e": "Cup Plant"
+},
+{
+"l": "Parthenocissus quinquefolia",
+"e": "Virginia creeper"
+},
+{
+"l": "Earina mucronata",
+"e": "New Zealand Bamboo Orchid"
+},
+{
+"l": "Rhododendron maximum",
+"e": "Great rhododendron"
+},
+{
+"l": "Castilleja coccinea",
+"e": "Scarlet Indian-paintbrush"
+},
+{
+"l": "Lygodium japonicum",
+"e": "Japanese Climbing Fern"
+},
+{
+"l": "Fragaria vesca",
+"e": "Woodland Strawberry"
+},
+{
+"l": "Galinsoga quadriradiata",
+"e": "Shaggy Soldier"
+},
+{
+"l": "Gelsemium sempervirens",
+"e": "Yellow Jessamine"
+},
+{
+"l": "Syringa vulgaris",
+"e": "Common Lilac"
+},
+{
+"l": "Magnolia grandiflora",
+"e": "Southern Magnolia"
+},
+{
+"l": "Aquilegia caerulea",
+"e": "Colorado Columbine"
+},
+{
+"l": "Calochortus nuttallii",
+"e": "Sego Lily"
+},
+{
+"l": "Phlegmariurus varius",
+"e": "Hanging clubmoss"
+},
+{
+"l": "Fraxinus nigra",
+"e": "Black Ash"
+},
+{
+"l": "Lathyrus vestitus",
+"e": "Pacific pea"
+},
+{
+"l": "Serenoa repens",
+"e": "Saw Palmetto"
+},
+{
+"l": "Agave lechuguilla",
+"e": "Lechuguilla"
+},
+{
+"l": "Actaea racemosa",
+"e": "Black Cohosh"
+},
+{
+"l": "Euonymus americanus",
+"e": "Strawberry Bush"
+},
+{
+"l": "Zizia aurea",
+"e": "Golden Alexander"
+},
+{
+"l": "Cirsium muticum",
+"e": "Swamp Thistle"
+},
+{
+"l": "Crocosmia \\xd7 crocosmiiflora",
+"e": "Montbretia"
+},
+{
+"l": "Mammillaria heyderi",
+"e": "Little Nipple Cactus"
+},
+{
+"l": "Sambucus nigra",
+"e": "Black Elderberry"
+},
+{
+"l": "Marshallia caespitosa",
+"e": "Puffballs"
+},
+{
+"l": "Bouteloua dactyloides",
+"e": "Buffalo Grass"
+},
+{
+"l": "Pelargonium \\xd7 hortorum",
+"e": "Garden geranium",
+"t": "Sardunya",
+"h": "Balkonların klasik çiçeği. Güneş ister, fazla suyu sevmez."
+},
+{
+"l": "Fuscospora cliffortioides",
+"e": "Mountain Beech"
+},
+{
+"l": "Stachys bullata",
+"e": "California Hedge Nettle"
+},
+{
+"l": "Centaurea stoebe micranthos",
+"e": "Spotted Knapweed"
+},
+{
+"l": "Matelea biflora",
+"e": "Star Milkvine"
+},
+{
+"l": "Baccharis sarothroides",
+"e": "Desert Broom"
+},
+{
+"l": "Spiranthes romanzoffiana",
+"e": "Hooded Ladies' Tresses"
+},
+{
+"l": "Matelea reticulata",
+"e": "Pearl Milkweed"
+},
+{
+"l": "Ileostylus micranthus",
+"e": "Green mistletoe"
+},
+{
+"l": "Medicago sativa",
+"e": "Alfalfa"
+},
+{
+"l": "Pinus sylvestris",
+"e": "Scots pine"
+},
+{
+"l": "Hoheria populnea",
+"e": "North Island lacebark"
+},
+{
+"l": "Pinus banksiana",
+"e": "Jack Pine"
+},
+{
+"l": "Juniperus communis",
+"e": "Common Juniper"
+},
+{
+"l": "Berberis thunbergii",
+"e": "Japanese barberry"
+},
+{
+"l": "Toxicodendron rydbergii",
+"e": "Western Poison Ivy"
+},
+{
+"l": "Thunbergia alata",
+"e": "Black-eyed Susan Vine"
+},
+{
+"l": "Toxicodendron radicans",
+"e": "Poison ivy"
+},
+{
+"l": "Lycium ferocissimum",
+"e": "African Boxthorn"
+},
+{
+"l": "Rhus aromatica",
+"e": "Fragrant Sumac"
+},
+{
+"l": "Cornus amomum",
+"e": "Silky Dogwood"
+},
+{
+"l": "Cystopteris fragilis",
+"e": "Brittle bladderfern"
+},
+{
+"l": "Selaginella bigelovii",
+"e": "Bigelow's spike moss"
+},
+{
+"l": "Pinus sabiniana",
+"e": "Gray Pine"
+},
+{
+"l": "Elaeagnus umbellata",
+"e": "Autumn Olive"
+},
+{
+"l": "Parnassia palustris",
+"e": "Marsh Grass-of-Parnassus"
+},
+{
+"l": "Rosa multiflora",
+"e": "Multiflora Rose",
+"t": "Yabani gül",
+"h": "Küçük, salkım çiçekli gül."
+},
+{
+"l": "Asclepias eriocarpa",
+"e": "Woollypod Milkweed"
+},
+{
+"l": "Brickellia californica",
+"e": "California brickellbush"
+},
+{
+"l": "Lupinus nanus",
+"e": "Sky Lupine"
+},
+{
+"l": "Tussilago farfara",
+"e": "Coltsfoot"
+},
+{
+"l": "Lupinus bicolor",
+"e": "Miniature Lupine"
+},
+{
+"l": "Mirabilis jalapa",
+"e": "Marvel of Peru"
+},
+{
+"l": "Fritillaria affinis",
+"e": "Checker lily"
+},
+{
+"l": "Cotula coronopifolia",
+"e": "Brass Buttons"
+},
+{
+"l": "Ptelea trifoliata",
+"e": "Common Hoptree"
+},
+{
+"l": "Cooperia drummondii",
+"e": "Evening Rainlily"
+},
+{
+"l": "Deinandra fasciculata",
+"e": "Clustered Tarweed"
+},
+{
+"l": "Erysimum capitatum",
+"e": "Western Wallflower"
+},
+{
+"l": "Juniperus virginiana",
+"e": "Eastern Red Cedar"
+},
+{
+"l": "Actaea pachypoda",
+"e": "White Baneberry"
+},
+{
+"l": "Solanum umbelliferum",
+"e": "Bluewitch Nightshade"
+},
+{
+"l": "Delphinium nudicaule",
+"e": "Red larkspur"
+},
+{
+"l": "Salvia mellifera",
+"e": "Black Sage"
+},
+{
+"l": "Calystegia soldanella",
+"e": "Beach Morning-Glory"
+},
+{
+"l": "Nemophila menziesii",
+"e": "Baby-blue-eyes"
+},
+{
+"l": "Dichelostemma capitatum",
+"e": "Blue Dicks"
+},
+{
+"l": "Diospyros virginiana",
+"e": "American Persimmon"
+},
+{
+"l": "Abronia maritima",
+"e": "Red sand-verbena"
+},
+{
+"l": "Clematis vitalba",
+"e": "Old Man's Beard"
+},
+{
+"l": "Dracopis amplexicaulis",
+"e": "Clasping Coneflower"
+},
+{
+"l": "Achlys triphylla",
+"e": "Vanilla leaf"
+},
+{
+"l": "Decodon verticillatus",
+"e": "Swamp Loosestrife"
+},
+{
+"l": "Sedum spathulifolium",
+"e": "Broad-leaved Stonecrop"
+},
+{
+"l": "Arctostaphylos pungens",
+"e": "Pointleaf Manzanita"
+},
+{
+"l": "Orchis mascula",
+"e": "Early Purple Orchid"
+},
+{
+"l": "Corallorhiza striata",
+"e": "Striped Coralroot"
+},
+{
+"l": "Lupinus hirsutissimus",
+"e": "Stinging Lupine"
+},
+{
+"l": "Melilotus albus",
+"e": "White Sweet Clover"
+},
+{
+"l": "Epipactis helleborine",
+"e": "Broad-leaved Helleborine"
+},
+{
+"l": "Goodyera oblongifolia",
+"e": "Western Rattlesnake Plantain"
+},
+{
+"l": "Heliotropium indicum",
+"e": "Indian Heliotrope"
+},
+{
+"l": "Geranium carolinianum",
+"e": "Carolina Cranesbill"
+},
+{
+"l": "Allionia incarnata",
+"e": "Trailing Windmills"
+},
+{
+"l": "Rhynchospora colorata",
+"e": "White-topped Sedge"
+},
+{
+"l": "Plantago coronopus",
+"e": "Buckhorn Plantain"
+},
+{
+"l": "Plantago major",
+"e": "Common Plantain",
+"t": "Sinir otu",
+"h": "Yol kenarlarında yaygın, geniş yapraklı bitki."
+},
+{
+"l": "Dryas octopetala",
+"e": "Mountain Avens"
+},
+{
+"l": "Viburnum prunifolium",
+"e": "Blackhaw"
+},
+{
+"l": "Ozothamnus leptophyllus",
+"e": "Tauhinu"
+},
+{
+"l": "Linaria vulgaris",
+"e": "Common Toadflax"
+},
+{
+"l": "Triphysaria eriantha",
+"e": "Johnnytuck"
+},
+{
+"l": "Allium validum",
+"e": "Swamp Onion"
+},
+{
+"l": "Allium vineale",
+"e": "Wild Garlic"
+},
+{
+"l": "Alnus incana",
+"e": "Speckled Alder"
+},
+{
+"l": "Trillium sessile",
+"e": "Toadshade"
+},
+{
+"l": "Uropappus lindleyi",
+"e": "Silverpuffs"
+},
+{
+"l": "Packera aurea",
+"e": "Golden ragwort"
+},
+{
+"l": "Scrophularia californica",
+"e": "California Bee Plant"
+},
+{
+"l": "Dodecatheon meadia",
+"e": "Eastern Shooting Star"
+},
+{
+"l": "Collinsia parviflora",
+"e": "Maiden blue eyed Mary"
+},
+{
+"l": "Trillium chloropetalum",
+"e": "Giant Wakerobin"
+},
+{
+"l": "Viola pedunculata",
+"e": "California Golden Violet"
+},
+{
+"l": "Allium cernuum",
+"e": "Nodding Onion"
+},
+{
+"l": "Gilia tricolor",
+"e": "Bird's-eye gilia"
+},
+{
+"l": "Verbascum blattaria",
+"e": "Moth Mullein"
+},
+{
+"l": "Ambrosia salsola",
+"e": "Cheesebush"
+},
+{
+"l": "Amelanchier alnifolia",
+"e": "Saskatoon"
+},
+{
+"l": "Calochortus tolmiei",
+"e": "Pussy-ears"
+},
+{
+"l": "Quercus gambelii",
+"e": "Gambel Oak"
+},
+{
+"l": "Sparaxis tricolor",
+"e": "Harlequin Flower"
+},
+{
+"l": "Chamaedaphne calyculata",
+"e": "Leatherleaf"
+},
+{
+"l": "Phyla nodiflora",
+"e": "Round-leaved Frogfruit"
+},
+{
+"l": "Phyla lanceolata",
+"e": "Lance-leaved Fogfruit"
+},
+{
+"l": "Cerastium arvense",
+"e": "Field Chickweed"
+},
+{
+"l": "Microtis unifolia",
+"e": "Onion Orchid"
+},
+{
+"l": "Trillium erectum",
+"e": "Red trillium"
+},
+{
+"l": "Andropogon glomeratus",
+"e": "Bushy Bluestem"
+},
+{
+"l": "Phacelia cicutaria",
+"e": "Caterpillar Phacelia"
+},
+{
+"l": "Phacelia congesta",
+"e": "Blue Curls"
+},
+{
+"l": "Centaurea jacea",
+"e": "Brown knapweed"
+},
+{
+"l": "Layia platyglossa",
+"e": "Tidy Tips"
+},
+{
+"l": "Erigeron glaucus",
+"e": "Seaside Daisy"
+},
+{
+"l": "Anoda cristata",
+"e": "Violettas"
+},
+{
+"l": "Rosa rugosa",
+"e": "Rugosa Rose"
+},
+{
+"l": "Asimina triloba",
+"e": "Common Pawpaw"
+},
+{
+"l": "Anthoxanthum odoratum",
+"e": "Sweet vernal grass"
+},
+{
+"l": "Alternanthera philoxeroides",
+"e": "Alligator weed"
+},
+{
+"l": "Cirsium horridulum",
+"e": "Yellow thistle"
+},
+{
+"l": "Aptenia cordifolia",
+"e": "Baby Sun-rose"
+},
+{
+"l": "Potamogeton nodosus",
+"e": "Longleaf Pondweed"
+},
+{
+"l": "Nuttallanthus canadensis",
+"e": "Canada Toadflax"
+},
+{
+"l": "Echinocereus engelmannii",
+"e": "Engelmann's Hedgehog Cactus"
+},
+{
+"l": "Triteleia hyacinthina",
+"e": "White brodiaea"
+},
+{
+"l": "Salix exigua",
+"e": "Narrowleaf Willow"
+},
+{
+"l": "Nassella pulchra",
+"e": "Purple needlegrass"
+},
+{
+"l": "Verbesina encelioides",
+"e": "Cowpen Daisy"
+},
+{
+"l": "Picea pungens",
+"e": "Blue spruce"
+},
+{
+"l": "Mirabilis laevis",
+"e": "Wishbone Bush"
+},
+{
+"l": "Platanthera dilatata",
+"e": "White Bog-orchid"
+},
+{
+"l": "Silene coronaria",
+"e": "Rose Campion"
+},
+{
+"l": "Salvia coccinea",
+"e": "Tropical sage"
+},
+{
+"l": "Acer rubrum",
+"e": "Red maple"
+},
+{
+"l": "Artemisia tridentata",
+"e": "Common Sagebrush"
+},
+{
+"l": "Aruncus dioicus",
+"e": "Goatsbeard"
+},
+{
+"l": "Asclepias curassavica",
+"e": "Tropical Milkweed"
+},
+{
+"l": "Mitchella repens",
+"e": "Partridgeberry"
+},
+{
+"l": "Asplenium trichomanes",
+"e": "Maidenhair spleenwort"
+},
+{
+"l": "Sanguinaria canadensis",
+"e": "Bloodroot"
+},
+{
+"l": "Arbutus menziesii",
+"e": "Pacific Madrone"
+},
+{
+"l": "Dicentra formosa",
+"e": "Pacific Bleeding Heart"
+},
+{
+"l": "Dicentra cucullaria",
+"e": "Dutchman's Breeches"
+},
+{
+"l": "Filipendula ulmaria",
+"e": "Meadowsweet"
+},
+{
+"l": "Maianthemum racemosum",
+"e": "False Solomon's Seal"
+},
+{
+"l": "Sarcodes sanguinea",
+"e": "Snowplant"
+},
+{
+"l": "Calochortus luteus",
+"e": "Yellow Mariposa Lily"
+},
+{
+"l": "Toxicodendron diversilobum",
+"e": "Pacific Poison Oak"
+},
+{
+"l": "Quincula lobata",
+"e": "Chinese Lantern"
+},
+{
+"l": "Triteleia laxa",
+"e": "Ithuriel's Spear"
+},
+{
+"l": "Clarkia purpurea",
+"e": "Winecup Clarkia"
+},
+{
+"l": "Quercus wislizeni",
+"e": "Interior Live Oak"
+},
+{
+"l": "Quercus chrysolepis",
+"e": "Canyon Live Oak"
+},
+{
+"l": "Malva moschata",
+"e": "Musk mallow"
+},
+{
+"l": "Hosackia gracilis",
+"e": "Witch's-teeth"
+},
+{
+"l": "Arum italicum",
+"e": "Italian arum"
+},
+{
+"l": "Microsorum pustulatum pustulatum",
+"e": "Hound's Tongue Fern"
+},
+{
+"l": "Ranunculus sceleratus",
+"e": "Cursed Crowfoot"
+},
+{
+"l": "Tillandsia fasciculata",
+"e": "Cardinal Airplant"
+},
+{
+"l": "Penthorum sedoides",
+"e": "Ditch Stonecrop"
+},
+{
+"l": "Nymphaea odorata",
+"e": "American White Waterlily"
+},
+{
+"l": "Lithophragma affine",
+"e": "San Francisco woodland-star"
+},
+{
+"l": "Parthenium integrifolium",
+"e": "Wild Quinine"
+},
+{
+"l": "Anacamptis morio",
+"e": "Green-winged Orchid"
+},
+{
+"l": "Orchis purpurea",
+"e": "Lady Orchid"
+},
+{
+"l": "Atriplex hymenelytra",
+"e": "Desert Holly"
+},
+{
+"l": "Oenothera triloba",
+"e": "Stemless Evening Primrose"
+},
+{
+"l": "Baptisia australis",
+"e": "Blue Wild Indigo"
+},
+{
+"l": "Polemonium reptans",
+"e": "Jacob's Ladder"
+},
+{
+"l": "Polemonium californicum",
+"e": "California Jacob's ladder"
+},
+{
+"l": "Oplopanax horridus",
+"e": "Devil's club"
+},
+{
+"l": "Cnidoscolus texanus",
+"e": "Texas Bull Nettle"
+},
+{
+"l": "Bacopa monnieri",
+"e": "Herb-of-Grace"
+},
+{
+"l": "Cornus sanguinea",
+"e": "Common Dogwood"
+},
+{
+"l": "Codium fragile",
+"e": "Dead Man's Fingers"
+},
+{
+"l": "Iris douglasiana",
+"e": "Douglas iris"
+},
+{
+"l": "Berberis nervosa",
+"e": "Cascade Oregon-grape"
+},
+{
+"l": "Prumnopitys taxifolia",
+"e": "Matai"
+},
+{
+"l": "Berberis vulgaris",
+"e": "European barberry"
+},
+{
+"l": "Berteroa incana",
+"e": "Hoary Alyssum"
+},
+{
+"l": "Ambrosia artemisiifolia",
+"e": "Common Ragweed"
+},
+{
+"l": "Bidens cernua",
+"e": "Nodding Bur-marigold"
+},
+{
+"l": "Rudbeckia laciniata",
+"e": "Green-headed Coneflower"
+},
+{
+"l": "Oxyria digyna",
+"e": "Alpine sorrel"
+},
+{
+"l": "Carya illinoinensis",
+"e": "Pecan"
+},
+{
+"l": "Betula pendula",
+"e": "Silver birch"
+},
+{
+"l": "Cyperus eragrostis",
+"e": "Tall Flatsedge"
+},
+{
+"l": "Trifolium willdenovii",
+"e": "Tomcat clover"
+},
+{
+"l": "Ulmus crassifolia",
+"e": "Cedar elm"
+},
+{
+"l": "Carex pensylvanica",
+"e": "Pennsylvania Sedge"
+},
+{
+"l": "Pleopeltis polypodioides",
+"e": "Resurrection fern"
+},
+{
+"l": "Portulaca oleracea",
+"e": "Common Purslane"
+},
+{
+"l": "Lobelia angulata",
+"e": "Panakeake"
+},
+{
+"l": "Eremalche rotundifolia",
+"e": "Desert Five-spot"
+},
+{
+"l": "Perilla frutescens",
+"e": "Beefsteak Plant"
+},
+{
+"l": "Bothriochloa ischaemum",
+"e": "King ranch bluestem"
+},
+{
+"l": "Eriogonum inflatum",
+"e": "Desert Trumpet"
+},
+{
+"l": "Empetrum nigrum",
+"e": "Black crowberry"
+},
+{
+"l": "Heuchera micrantha",
+"e": "Crevice Alumroot"
+},
+{
+"l": "Botrypus virginianus",
+"e": "Rattlesnake Fern"
+},
+{
+"l": "Anemone virginiana",
+"e": "Tall Thimbleweed"
+},
+{
+"l": "Bouteloua curtipendula",
+"e": "Sideoats Grama"
+},
+{
+"l": "Bellardia trixago",
+"e": "Mediterranean lineseed"
+},
+{
+"l": "Platystemon californicus",
+"e": "Creamcups"
+},
+{
+"l": "Brasenia schreberi",
+"e": "Watershield"
+},
+{
+"l": "Carpodetus serratus",
+"e": "Marble Leaf"
+},
+{
+"l": "Vaccinium parvifolium",
+"e": "Red Huckleberry"
+},
+{
+"l": "Oxalis montana",
+"e": "Mountain Wood-sorrel"
+},
+{
+"l": "Bidens alba",
+"e": "Beggar's Tick"
+},
+{
+"l": "Darmera peltata",
+"e": "Indian Rhubarb"
+},
+{
+"l": "Calochortus albus",
+"e": "White Globe Lily"
+},
+{
+"l": "Fuchsia excorticata",
+"e": "Kotukutuku"
+},
+{
+"l": "Mikania scandens",
+"e": "Climbing hempvine"
+},
+{
+"l": "Erythronium oregonum",
+"e": "Giant white fawn lily"
+},
+{
+"l": "Capparis spinosa",
+"e": "Caper Bush"
+},
+{
+"l": "Xerophyllum tenax",
+"e": "Common beargrass"
+},
+{
+"l": "Buddleja davidii",
+"e": "Butterfly bush"
+},
+{
+"l": "Calendula officinalis",
+"e": "Pot Marigold"
+},
+{
+"l": "Lupinus polyphyllus",
+"e": "Garden lupine"
+},
+{
+"l": "Maianthemum canadense",
+"e": "Wild Lily-of-the-Valley"
+},
+{
+"l": "Calochortus plummerae",
+"e": "Plummer's Mariposa Lily"
+},
+{
+"l": "Houstonia pusilla",
+"e": "Tiny Bluet"
+},
+{
+"l": "Portulaca pilosa",
+"e": "Shaggy Portulaca"
+},
+{
+"l": "Arctium minus",
+"e": "Lesser Burdock"
+},
+{
+"l": "Calyptridium monospermum",
+"e": "One-seeded Pussypaws"
+},
+{
+"l": "Quercus ilicifolia",
+"e": "Bear Oak"
+},
+{
+"l": "Uvularia sessilifolia",
+"e": "Sessile bellwort"
+},
+{
+"l": "Claytonia caroliniana",
+"e": "Carolina spring-beauty"
+},
+{
+"l": "Nelumbo lutea",
+"e": "American Lotus"
+},
+{
+"l": "Morella pensylvanica",
+"e": "Bayberry"
+},
+{
+"l": "Thalictrum pubescens",
+"e": "Tall Meadow-rue"
+},
+{
+"l": "Camissoniopsis cheiranthifolia",
+"e": "Beach Suncup"
+},
+{
+"l": "Aesculus glabra",
+"e": "Ohio Buckeye"
+},
+{
+"l": "Camassia scilloides",
+"e": "Atlantic Camas"
+},
+{
+"l": "Purshia tridentata",
+"e": "Antelope Brush"
+},
+{
+"l": "Solidago canadensis",
+"e": "Canada Goldenrod"
+},
+{
+"l": "Hylocomium splendens",
+"e": "Glittering Wood-moss"
+},
+{
+"l": "Carduus nutans",
+"e": "Musk Thistle"
+},
+{
+"l": "Galearis spectabilis",
+"e": "Showy Orchis"
+},
+{
+"l": "Oxydendrum arboreum",
+"e": "Sourwood"
+},
+{
+"l": "Trillium undulatum",
+"e": "Painted trillium"
+},
+{
+"l": "Erigeron philadelphicus",
+"e": "Philadelphia Fleabane"
+},
+{
+"l": "Passiflora foetida",
+"e": "Stinking Passionflower"
+},
+{
+"l": "Passiflora lutea",
+"e": "Yellow Passionflower"
+},
+{
+"l": "Passiflora incarnata",
+"e": "Purple passionflower"
+},
+{
+"l": "Lespedeza capitata",
+"e": "Round-headed Bush Clover"
+},
+{
+"l": "Rubus phoenicolasius",
+"e": "Wineberry"
+},
+{
+"l": "Vitex lucens",
+"e": "Puriri"
+},
+{
+"l": "Euphorbia antisyphilitica",
+"e": "Candelilla"
+},
+{
+"l": "Clinopodium vulgare",
+"e": "Wild Basil"
+},
+{
+"l": "Gaillardia aestivalis",
+"e": "Lanceleaf blanketflower"
+},
+{
+"l": "Leonotis nepetifolia",
+"e": "Klip dagga"
+},
+{
+"l": "Ulmus alata",
+"e": "Winged Elm"
+},
+{
+"l": "Sisyrinchium montanum",
+"e": "Strict Blue-eyed Grass"
+},
+{
+"l": "Aesculus hippocastanum",
+"e": "Horse Chestnut"
+},
+{
+"l": "Echinocactus platyacanthus",
+"e": ""
+},
+{
+"l": "Jatropha dioica",
+"e": "Leatherstem"
+},
+{
+"l": "Galium verum",
+"e": "Lady's Bedstraw"
+},
+{
+"l": "Caulophyllum thalictroides",
+"e": "Blue Cohosh"
+},
+{
+"l": "Castilleja miniata",
+"e": "Giant Red Indian Paintbrush"
+},
+{
+"l": "Mertensia virginica",
+"e": "Virginia Bluebells"
+},
+{
+"l": "Lonicera morrowii",
+"e": "Morrow's Honeysuckle"
+},
+{
+"l": "Pastinaca sativa",
+"e": "Wild Parsnip"
+},
+{
+"l": "Plantago media",
+"e": "Hoary Plantain"
+},
+{
+"l": "Pedicularis groenlandica",
+"e": "Elephant's Head"
+},
+{
+"l": "Terminalia catappa",
+"e": "Country Almond"
+},
+{
+"l": "Chasmanthium latifolium",
+"e": "Inland Sea Oats"
+},
+{
+"l": "Diervilla lonicera",
+"e": "Northern Bush Honeysuckle"
+},
+{
+"l": "Galanthus nivalis",
+"e": "Common Snowdrop"
+},
+{
+"l": "Schefflera digitata",
+"e": "Pat\\u0113"
+},
+{
+"l": "Veronica chamaedrys",
+"e": "Germander Speedwell"
+},
+{
+"l": "Metrosideros umbellata",
+"e": "Southern Rata"
+},
+{
+"l": "Solanum laciniatum",
+"e": "Poroporo"
+},
+{
+"l": "Centaurea stoebe",
+"e": "Spotted Knapweed"
+},
+{
+"l": "Lilium michiganense",
+"e": "Michigan Lily"
+},
+{
+"l": "Tiarella trifoliata",
+"e": "Threeleaf foamflower"
+},
+{
+"l": "Asplenium polyodon",
+"e": "Mare's Tail Fern"
+},
+{
+"l": "Rubus parviflorus",
+"e": "Thimbleberry"
+},
+{
+"l": "Clintonia andrewsiana",
+"e": "Andrews' Clintonia"
+},
+{
+"l": "Hieracium venosum",
+"e": "Rattlesnake Hawkweed"
+},
+{
+"l": "Asclepias verticillata",
+"e": "Whorled Milkweed"
+},
+{
+"l": "Asclepias incarnata",
+"e": "Swamp Milkweed"
+},
+{
+"l": "Veronicastrum virginicum",
+"e": "Culver's Root"
+},
+{
+"l": "Asclepias exaltata",
+"e": "Poke Milkweed"
+},
+{
+"l": "Arctostaphylos uva-ursi",
+"e": "Kinnikinnick"
+},
+{
+"l": "Rhodiola rosea",
+"e": "Roseroot"
+},
+{
+"l": "Malus \\xd7domestica",
+"e": "Apple"
+},
+{
+"l": "Dysoxylum spectabile",
+"e": "Kohekohe"
+},
+{
+"l": "Chamerion latifolium",
+"e": "Dwarf Fireweed"
+},
+{
+"l": "Lupinus albifrons",
+"e": "Silver Lupine"
+},
+{
+"l": "Pinus monticola",
+"e": "Western White Pine"
+},
+{
+"l": "Abies concolor",
+"e": "White Fir"
+},
+{
+"l": "Woodwardia areolata",
+"e": "Netted chain fern"
+},
+{
+"l": "Oenothera suffrutescens",
+"e": "Scarlet beeblossom"
+},
+{
+"l": "Glebionis coronaria",
+"e": "Garland Daisy"
+},
+{
+"l": "Typha domingensis",
+"e": "Southern Cattail"
+},
+{
+"l": "Yucca rupicola",
+"e": "Twisted-Leaf Yucca"
+},
+{
+"l": "Baptisia bracteata",
+"e": "Longbract Wild Indigo"
+},
+{
+"l": "Lithospermum incisum",
+"e": "Fringed Puccoon"
+},
+{
+"l": "Nothoscordum bivalve",
+"e": "Crowpoison"
+},
+{
+"l": "Clarkia unguiculata",
+"e": "Elegant Clarkia"
+},
+{
+"l": "Impatiens parviflora",
+"e": "Small Balsam"
+},
+{
+"l": "Solanum lycopersicum",
+"e": "Tomato",
+"t": "Domates",
+"h": "Patlıcangillerden, bol güneş ve düzenli sulama isteyen sebze. Desteğe bağlanması yaprakları kuru tutar."
+},
+{
+"l": "Aegopodium podagraria",
+"e": "Goutweed"
+},
+{
+"l": "Epilobium hirsutum",
+"e": "Great Willowherb"
+},
+{
+"l": "Pachycereus pringlei",
+"e": "Mexican Giant Cactus"
+},
+{
+"l": "Ulex europaeus",
+"e": "Gorse"
+},
+{
+"l": "Brodiaea elegans",
+"e": "Harvest brodiaea"
+},
+{
+"l": "Ribes speciosum",
+"e": "Fuchsiaflower Gooseberry"
+},
+{
+"l": "Rubus occidentalis",
+"e": "Black raspberry"
+},
+{
+"l": "Euphorbia bicolor",
+"e": "Snow-on-the-Prairie"
+},
+{
+"l": "Gaillardia pulchella",
+"e": "Indian Blanket"
+},
+{
+"l": "Vaccinium angustifolium",
+"e": "Lowbush Blueberry"
+},
+{
+"l": "Cirsium undulatum",
+"e": "Wavyleaf thistle"
+},
+{
+"l": "Picea glauca",
+"e": "White Spruce"
+},
+{
+"l": "Conopholis alpina",
+"e": "Alpine Cancer-root"
+},
+{
+"l": "Monotropa hypopitys",
+"e": "Pinesap"
+},
+{
+"l": "Acer macrophyllum",
+"e": "Bigleaf Maple"
+},
+{
+"l": "Taraxia ovata",
+"e": "Sun Cup"
+},
+{
+"l": "Comandra umbellata",
+"e": "Bastard Toadflax"
+},
+{
+"l": "Bursera simaruba",
+"e": "Gumbo Limbo"
+},
+{
+"l": "Echinocereus mojavensis",
+"e": "Mojave Mound Cactus"
+},
+{
+"l": "Aquilegia vulgaris",
+"e": "Common Columbine"
+},
+{
+"l": "Lysimachia nummularia",
+"e": "Creeping-Jenny"
+},
+{
+"l": "Salvia engelmannii",
+"e": "Engelmann's sage"
+},
+{
+"l": "Oenothera elata",
+"e": "Hooker's evening primrose"
+},
+{
+"l": "Arctostaphylos patula",
+"e": "Greenleaf Manzanita"
+},
+{
+"l": "Larrea tridentata",
+"e": "Creosote bush"
+},
+{
+"l": "Opuntia polyacantha",
+"e": "Starvation Prickly-pear"
+},
+{
+"l": "Clintonia uniflora",
+"e": "Bride's Bonnet"
+},
+{
+"l": "Trillium ovatum",
+"e": "Pacific trillium"
+},
+{
+"l": "Circaea lutetiana",
+"e": "Enchanter's-Nightshade"
+},
+{
+"l": "Clarkia concinna",
+"e": "Red Ribbons"
+},
+{
+"l": "Pittocaulon praecox",
+"e": ""
+},
+{
+"l": "Coprosma repens",
+"e": "Taupata"
+},
+{
+"l": "Nemastylis geminiflora",
+"e": "Prairie Pleatleaf"
+},
+{
+"l": "Coreopsis lanceolata",
+"e": "Lance-leaved Coreopsis"
+},
+{
+"l": "Coreopsis tinctoria",
+"e": "Plains Coreopsis"
+},
+{
+"l": "Cornus nuttallii",
+"e": "Pacific Dogwood"
+},
+{
+"l": "Erythronium americanum",
+"e": "Yellow Trout Lily"
+},
+{
+"l": "Trifolium pratense",
+"e": "Red Clover",
+"t": "Çayır üçgülü",
+"h": "Pembe çiçekli baklagil."
+},
+{
+"l": "Achnatherum hymenoides",
+"e": "Indian ricegrass"
+},
+{
+"l": "Dudleya farinosa",
+"e": "Bluff Lettuce"
+},
+{
+"l": "Betula nigra",
+"e": "River birch"
+},
+{
+"l": "Euonymus alatus",
+"e": "Winged Euonymus"
+},
+{
+"l": "Sabatia angularis",
+"e": "Rosepink"
+},
+{
+"l": "Sicyos angulatus",
+"e": "Bur-cucumber"
+},
+{
+"l": "Sabatia campestris",
+"e": "Meadow Pink"
+},
+{
+"l": "Polytrichum juniperinum",
+"e": "Juniper polytrichum moss"
+},
+{
+"l": "Liatris spicata",
+"e": "Dense blazing star"
+},
+{
+"l": "Eutrochium maculatum",
+"e": "Spotted Joe-Pye weed"
+},
+{
+"l": "Symphyotrichum novae-angliae",
+"e": "New England Aster"
+},
+{
+"l": "Croton californicus",
+"e": "California Croton"
+},
+{
+"l": "Packera glabella",
+"e": "Butterweed"
+},
+{
+"l": "Phacelia minor",
+"e": "California Bluebell"
+},
+{
+"l": "Mimosa pudica",
+"e": "Sensitive Plant"
+},
+{
+"l": "Ambrosia psilostachya",
+"e": "Western Ragweed"
+},
+{
+"l": "Cirsium arvense",
+"e": "Creeping Thistle"
+},
+{
+"l": "Glandularia bipinnatifida",
+"e": "Prairie Verbena"
+},
+{
+"l": "Lepidium latifolium",
+"e": "Broadleaved pepperweed"
+},
+{
+"l": "Arundina graminifolia",
+"e": "Bamboo Orchid"
+},
+{
+"l": "Hamamelis virginiana",
+"e": "Witchhazel"
+},
+{
+"l": "Amorpha canescens",
+"e": "Leadplant"
+},
+{
+"l": "Atriplex prostrata",
+"e": "Fat-hen"
+},
+{
+"l": "Indigofera miniata",
+"e": "Coastal Indigo"
+},
+{
+"l": "Cylindropuntia prolifera",
+"e": "Coast Cholla"
+},
+{
+"l": "Solidago rigida",
+"e": "Stiff-leaved Goldenrod"
+},
+{
+"l": "Panicum virgatum",
+"e": "Switchgrass"
+},
+{
+"l": "Cyperus esculentus",
+"e": "Yellow Nutsedge"
+},
+{
+"l": "Lycopus americanus",
+"e": "American Bugleweed"
+},
+{
+"l": "Yucca schidigera",
+"e": "Mojave Yucca"
+},
+{
+"l": "Abutilon theophrasti",
+"e": "Velvetleaf"
+},
+{
+"l": "Rhus trilobata",
+"e": "Skunk Bush"
+},
+{
+"l": "Ficus carica",
+"e": "Common Fig",
+"t": "İncir",
+"h": "İri loblu yapraklı meyve ağacı."
+},
+{
+"l": "Ludwigia peploides",
+"e": "Floating Primrose-willow"
+},
+{
+"l": "Dasiphora fruticosa",
+"e": "Shrubby Cinquefoil"
+},
+{
+"l": "Inula helenium",
+"e": "Elecampane"
+},
+{
+"l": "Cylindropuntia ramosissima",
+"e": "Branched Pencil Cholla"
+},
+{
+"l": "Sambucus racemosa",
+"e": "Red Elderberry"
+},
+{
+"l": "Daucus carota",
+"e": "Queen Anne's Lace"
+},
+{
+"l": "Baccharis halimifolia",
+"e": "Groundsel Tree"
+},
+{
+"l": "Delphinium cardinale",
+"e": "Scarlet Larkspur"
+},
+{
+"l": "Delphinium glaucum",
+"e": "Mountain larkspur"
+},
+{
+"l": "Delphinium nuttallianum",
+"e": "Nuttall's larkspur"
+},
+{
+"l": "Arbutus xalapensis",
+"e": "Texas Madrone"
+},
+{
+"l": "Verbena hastata",
+"e": "Blue Vervain"
+},
+{
+"l": "Alisma plantago-aquatica",
+"e": "European Water-plantain"
+},
+{
+"l": "Helianthus maximiliani",
+"e": "Maximilian sunflower"
+},
+{
+"l": "Ipomoea imperati",
+"e": "Beach Morning Glory"
+},
+{
+"l": "Asparagus officinalis",
+"e": "Asparagus"
+},
+{
+"l": "Quercus michauxii",
+"e": "Swamp Chestnut Oak"
+},
+{
+"l": "Echinochloa crus-galli",
+"e": "Barnyardgrass"
+},
+{
+"l": "Hordeum jubatum",
+"e": "Foxtail Barley"
+},
+{
+"l": "Dodecatheon pulchellum",
+"e": "Darkthroat Shooting Star"
+},
+{
+"l": "Paspalum dilatatum",
+"e": "Dallis grass"
+},
+{
+"l": "Streptanthus tortuosus",
+"e": "Mountain Jewelflower"
+},
+{
+"l": "Pterospora andromedea",
+"e": "Woodland Pinedrops"
+},
+{
+"l": "Populus deltoides",
+"e": "Eastern Cottonwood"
+},
+{
+"l": "Populus fremontii",
+"e": "Fremont Cottonwood"
+},
+{
+"l": "Typha angustifolia",
+"e": "Narrow-leaved Cattail"
+},
+{
+"l": "Phyllodoce breweri",
+"e": "Purple Mountainheath"
+},
+{
+"l": "Lagurus ovatus",
+"e": "Hare's Tail Grass"
+},
+{
+"l": "Ipomopsis aggregata",
+"e": "Scarlet Gilia"
+},
+{
+"l": "Drymocallis glandulosa",
+"e": "Sticky cinquefoil"
+},
+{
+"l": "Rhizophora mangle",
+"e": "Red Mangrove"
+},
+{
+"l": "Dryopteris filix-mas",
+"e": "Male fern"
+},
+{
+"l": "Penstemon newberryi",
+"e": "Mountain Pride"
+},
+{
+"l": "Cardamine californica",
+"e": "Milkmaids"
+},
+{
+"l": "Triteleia ixioides",
+"e": "Prettyface"
+},
+{
+"l": "Baileya multiradiata",
+"e": "Desert Marigold"
+},
+{
+"l": "Plantago maritima",
+"e": "Sea Plantain"
+},
+{
+"l": "Dudleya pulverulenta",
+"e": "Chalk Dudleya"
+},
+{
+"l": "Cakile edentula",
+"e": "American Searocket"
+},
+{
+"l": "Ranunculus californicus",
+"e": "California buttercup"
+},
+{
+"l": "Cardamine douglassii",
+"e": "Purple cress"
+},
+{
+"l": "Cosmos bipinnatus",
+"e": "Garden cosmos"
+},
+{
+"l": "Monardella villosa",
+"e": "Coyote Mint"
+},
+{
+"l": "Moneses uniflora",
+"e": "One-flowered Wintergreen"
+},
+{
+"l": "Scaevola taccada",
+"e": "Beach Naupaka"
+},
+{
+"l": "Asplenium ruta-muraria",
+"e": "Wall-rue"
+},
+{
+"l": "Liquidambar styraciflua",
+"e": "American Sweetgum"
+},
+{
+"l": "Dendroalsia abietina",
+"e": ""
+},
+{
+"l": "Convolvulus arvensis",
+"e": "Field Bindweed"
+},
+{
+"l": "Dicksonia squarrosa",
+"e": "Rough tree fern"
+},
+{
+"l": "Cupressus macrocarpa",
+"e": "Monterey Cypress"
+},
+{
+"l": "Paesia scaberula",
+"e": "Hard fern"
+},
+{
+"l": "Asphodelus fistulosus",
+"e": "Onion-Leafed Asphodel"
+},
+{
+"l": "Lepechinia calycina",
+"e": "California Pitcher Sage"
+},
+{
+"l": "Erythranthe moschata",
+"e": "Muskflower"
+},
+{
+"l": "Taxodium distichum",
+"e": "Bald Cypress"
+},
+{
+"l": "Cladophora columbiana",
+"e": "Green pin-cushion alga"
+},
+{
+"l": "Lilium superbum",
+"e": "Turk's-Cap lily"
+},
+{
+"l": "Smilax tamnoides",
+"e": "Bristly Greenbrier"
+},
+{
+"l": "Cardamine concatenata",
+"e": "Cutleaf Toothwort"
+},
+{
+"l": "Caesalpinia pulcherrima",
+"e": "Red Bird of Paradise"
+},
+{
+"l": "Quercus garryana",
+"e": "Oregon Oak"
+},
+{
+"l": "Sidalcea oregana",
+"e": "Oregon Checker-mallow"
+},
+{
+"l": "Metrosideros polymorpha",
+"e": "'ohi'a lehua"
+},
+{
+"l": "Asclepias oenotheroides",
+"e": "Zizotes Milkweed"
+},
+{
+"l": "Lilium martagon",
+"e": "Martagon Lily"
+},
+{
+"l": "Asclepias viridiflora",
+"e": "Green Comet Milkweed"
+},
+{
+"l": "Calla palustris",
+"e": "Bog Arum"
+},
+{
+"l": "Butomus umbellatus",
+"e": "Flowering-rush"
+},
+{
+"l": "Arctostaphylos glauca",
+"e": "Big Berry Manzanita"
+},
+{
+"l": "Rhododendron groenlandicum",
+"e": "Labrador Tea"
+},
+{
+"l": "Ceanothus cuneatus",
+"e": "Buckbrush"
+},
+{
+"l": "Ulva lactuca",
+"e": "Sea Lettuce"
+},
+{
+"l": "Borago officinalis",
+"e": "Borage"
+},
+{
+"l": "Elaeagnus angustifolia",
+"e": "Russian Olive"
+},
+{
+"l": "Linum lewisii",
+"e": "Lewis flax"
+},
+{
+"l": "Erythronium grandiflorum",
+"e": "Glacier lily"
+},
+{
+"l": "Colchicum autumnale",
+"e": "Autumn Crocus"
+},
+{
+"l": "Veratrum californicum",
+"e": "California False Hellebore"
+},
+{
+"l": "Podocarpus nivalis",
+"e": "Snow Totara"
+},
+{
+"l": "Polypodium scouleri",
+"e": "Leathery Polypody"
+},
+{
+"l": "Castilleja nana",
+"e": "Dwarf alpine Indian paintbrush"
+},
+{
+"l": "Platanthera ciliaris",
+"e": "Orange Fringed Orchid"
+},
+{
+"l": "Aconitum columbianum",
+"e": "Columbian Monkshood"
+},
+{
+"l": "Erigeron canadensis",
+"e": "Horseweed"
+},
+{
+"l": "Mimulus lewisii",
+"e": "Lewis's monkeyflower"
+},
+{
+"l": "Rhododendron occidentale",
+"e": "Western azalea"
+},
+{
+"l": "Microsorum scandens",
+"e": "Fragrant Fern"
+},
+{
+"l": "Cassiope mertensiana",
+"e": "Western Moss Heather"
+},
+{
+"l": "Humulus lupulus",
+"e": "Common Hop"
+},
+{
+"l": "Pedicularis attollens",
+"e": "Little Elephant's Head"
+},
+{
+"l": "Phalaris arundinacea",
+"e": "Reed Canarygrass"
+},
+{
+"l": "Ipomoea purpurea",
+"e": "Common Morning-Glory"
+},
+{
+"l": "Erigeron karvinskianus",
+"e": "Santa Barbara daisy"
+},
+{
+"l": "Prunus pensylvanica",
+"e": "Fire cherry"
+},
+{
+"l": "Capnoides sempervirens",
+"e": "Rock harlequin"
+},
+{
+"l": "Erigeron strigosus",
+"e": "Daisy Fleabane"
+},
+{
+"l": "Eriobotrya japonica",
+"e": "Loquat"
+},
+{
+"l": "Eriodictyon crassifolium",
+"e": "Thick-leaved Yerba Santa"
+},
+{
+"l": "Dacrydium cupressinum",
+"e": "Rimu"
+},
+{
+"l": "Pinus resinosa",
+"e": "Red Pine"
+},
+{
+"l": "Dacrycarpus dacrydioides",
+"e": "Kahikatea"
+},
+{
+"l": "Pinus strobus",
+"e": "Eastern white pine"
+},
+{
+"l": "Passiflora tetrandra",
+"e": "New Zealand Passion Flower"
+},
+{
+"l": "Petrorhagia dubia",
+"e": "Hairypink"
+},
+{
+"l": "Cylindropuntia imbricata",
+"e": "Cane cholla"
+},
+{
+"l": "Metrosideros diffusa",
+"e": "White climbing rata"
+},
+{
+"l": "Pinus monophylla",
+"e": "Singleleaf Pinyon Pine"
+},
+{
+"l": "Eriogonum parvifolium",
+"e": "Seacliff Wild Buckwheat"
+},
+{
+"l": "Pseudopanax arboreus",
+"e": "Five finger"
+},
+{
+"l": "Muscari neglectum",
+"e": "Grape Hyacinth"
+},
+{
+"l": "Vicia cracca",
+"e": "Tufted vetch"
+},
+{
+"l": "Eriophyllum lanatum",
+"e": "Common woolly sunflower"
+},
+{
+"l": "Prosartes hookeri",
+"e": "Hooker's fairybells"
+},
+{
+"l": "Eriophyllum wallacei",
+"e": "Wallace's Woolly Daisy"
+},
+{
+"l": "Polygala alba",
+"e": "White Milkwort"
+},
+{
+"l": "Dicranopteris linearis",
+"e": "False staghorn fern"
+},
+{
+"l": "Hedychium gardnerianum",
+"e": "Kahili Ginger"
+},
+{
+"l": "Silene acaulis",
+"e": "Moss Campion"
+},
+{
+"l": "Staphylea trifolia",
+"e": "American Bladdernut"
+},
+{
+"l": "Prumnopitys ferruginea",
+"e": "Miro"
+},
+{
+"l": "Rhopalostylis sapida",
+"e": "Nikau palm"
+},
+{
+"l": "Podocarpus totara",
+"e": "Totara"
+},
+{
+"l": "Romulea rosea",
+"e": "Rosy sandcrocus"
+},
+{
+"l": "Coptis trifolia",
+"e": "Threeleaf Goldthread"
+},
+{
+"l": "Euphorbia dentata",
+"e": "Green Poinsettia"
+},
+{
+"l": "Euphorbia lathyris",
+"e": "Caper spurge"
+},
+{
+"l": "Polygonum paronychia",
+"e": "Beach knotweed"
+},
+{
+"l": "Acer saccharum",
+"e": "Sugar Maple"
+},
+{
+"l": "Physostegia virginiana",
+"e": "Obedient Plant"
+},
+{
+"l": "Acer grandidentatum",
+"e": "Bigtooth Maple"
+},
+{
+"l": "Saururus cernuus",
+"e": "Lizard's Tail"
+},
+{
+"l": "Phegopteris hexagonoptera",
+"e": "Broad beech fern"
+},
+{
+"l": "Avicennia germinans",
+"e": "Black Mangrove"
+},
+{
+"l": "Eclipta prostrata",
+"e": "False Daisy"
+},
+{
+"l": "Fallugia paradoxa",
+"e": "Apache plume"
+},
+{
+"l": "Geum canadense",
+"e": "White Avens"
+},
+{
+"l": "Polygonatum biflorum",
+"e": "Solomon's seal"
+},
+{
+"l": "Nymphaea alba",
+"e": "White Waterlily"
+},
+{
+"l": "Salvia pratensis",
+"e": "Meadow Sage"
+},
+{
+"l": "Uniola paniculata",
+"e": "Sea Oats"
+},
+{
+"l": "Hamelia patens",
+"e": "Firebush"
+},
+{
+"l": "Fragaria virginiana",
+"e": "Virginia Strawberry"
+},
+{
+"l": "Frangula purshiana",
+"e": "Cascara"
+},
+{
+"l": "Maurandya antirrhiniflora",
+"e": "Snapdragon vine"
+},
+{
+"l": "Rhexia mariana",
+"e": "Meadow beauty"
+},
+{
+"l": "Euphorbia nutans",
+"e": "Nodding Spurge"
+},
+{
+"l": "Euphorbia prostrata",
+"e": "Prostrate Sandmat"
+},
+{
+"l": "Euphorbia serpens",
+"e": "Matted Sandmat"
+},
+{
+"l": "Pontederia cordata",
+"e": "Pickerelweed"
+},
+{
+"l": "Ceanothus velutinus",
+"e": "Snowbrush Ceanothus"
+},
+{
+"l": "Trillium recurvatum",
+"e": "Prairie Trillium"
+},
+{
+"l": "Eutrochium purpureum",
+"e": "Sweet Joe-Pye Weed"
+},
+{
+"l": "Tecoma stans",
+"e": "Yellow Trumpet Flower"
+},
+{
+"l": "Galium boreale",
+"e": "Northern bedstraw"
+},
+{
+"l": "Aristolochia californica",
+"e": "California Dutchman's Pipe"
+},
+{
+"l": "Zostera marina",
+"e": "Eelgrass"
+},
+{
+"l": "Abronia latifolia",
+"e": "Yellow Sand Verbena"
+},
+{
+"l": "Smallanthus uvedalia",
+"e": "Bear's Foot"
+},
+{
+"l": "Cirsium occidentale",
+"e": "Cobwebby Thistle"
+},
+{
+"l": "Freycinetia banksii",
+"e": "Kiekie"
+},
+{
+"l": "Cirsium occidentale venustum",
+"e": "Venus Thistle"
+},
+{
+"l": "Eustoma exaltatum",
+"e": "Catchfly Prairie Gentian"
+},
+{
+"l": "Eriogonum umbellatum",
+"e": "Sulphur Buckwheat"
+},
+{
+"l": "Piper excelsum",
+"e": "Kawakawa"
+},
+{
+"l": "Neotinea ustulata",
+"e": "Burnt-tip Orchid"
+},
+{
+"l": "Mazus pumilus",
+"e": "Japanese Mazus"
+},
+{
+"l": "Stylophorum diphyllum",
+"e": "Celandine Poppy"
+},
+{
+"l": "Sarracenia purpurea",
+"e": "Purple Pitcher Plant"
+},
+{
+"l": "Darlingtonia californica",
+"e": "California Pitcher Plant"
+},
+{
+"l": "Drosera anglica",
+"e": "Great Sundew"
+},
+{
+"l": "Drosera rotundifolia",
+"e": "Round-leaved Sundew"
+},
+{
+"l": "Vitis mustangensis",
+"e": "Mustang Grape"
+},
+{
+"l": "Adiantum aleuticum",
+"e": "Western maidenhair fern"
+},
+{
+"l": "Dryopteris arguta",
+"e": "Coastal Woodfern"
+},
+{
+"l": "Geraea canescens",
+"e": "Desert Gold"
+},
+{
+"l": "Equisetum hyemale",
+"e": "Rough horsetail"
+},
+{
+"l": "Pentagramma triangularis",
+"e": "Goldback Fern"
+},
+{
+"l": "Geranium richardsonii",
+"e": "Richardson's geranium"
+},
+{
+"l": "Woodwardia fimbriata",
+"e": "Giant Chain Fern"
+},
+{
+"l": "Ipomoea pes-caprae",
+"e": "Goat's Foot Convolvulus"
+},
+{
+"l": "Sambucus nigra canadensis",
+"e": "Common Elderberry"
+},
+{
+"l": "Lonicera involucrata",
+"e": "Twinberry Honeysuckle"
+},
+{
+"l": "Parthenium hysterophorus",
+"e": "Santa Maria Feverfew"
+},
+{
+"l": "Avena fatua",
+"e": "Wild oat"
+},
+{
+"l": "Bromus diandrus",
+"e": "Ripgut brome"
+},
+{
+"l": "Bromus hordeaceus",
+"e": "Soft brome"
+},
+{
+"l": "Arnoglossum plantagineum",
+"e": "Prairie Indian Plantain"
+},
+{
+"l": "Cortaderia jubata",
+"e": "Purple Pampas Grass"
+},
+{
+"l": "Amphicarpaea bracteata",
+"e": "American hog-peanut"
+},
+{
+"l": "Chamaebatia foliolosa",
+"e": "Mountain Misery"
+},
+{
+"l": "Dactylis glomerata",
+"e": "Orchard Grass"
+},
+{
+"l": "Phryma leptostachya",
+"e": "American Lopseed"
+},
+{
+"l": "Equisetum arvense",
+"e": "Field horsetail"
+},
+{
+"l": "Grindelia squarrosa",
+"e": "Curly-cup Gumweed"
+},
+{
+"l": "Monarda didyma",
+"e": "Scarlet Beebalm"
+},
+{
+"l": "Gutierrezia sarothrae",
+"e": "Broom snakeweed"
+},
+{
+"l": "Dichondra carolinensis",
+"e": "Carolina Ponyfoot"
+},
+{
+"l": "Vaccinium corymbosum",
+"e": "Northern Highbush Blueberry"
+},
+{
+"l": "Erodium texanum",
+"e": "Texas Stork's Bill"
+},
+{
+"l": "Asyneuma prenanthoides",
+"e": "California Harebell"
+},
+{
+"l": "Anemone quinquefolia",
+"e": "Wood Anemone"
+},
+{
+"l": "Eriophyllum staechadifolium",
+"e": "Seaside woolly sunflower"
+},
+{
+"l": "Asclepias viridis",
+"e": "Green Antelopehorns"
+},
+{
+"l": "Calycanthus floridus",
+"e": "Carolina sweetshrub"
+},
+{
+"l": "Ferocactus latispinus",
+"e": ""
+},
+{
+"l": "Cephalanthus occidentalis",
+"e": "Buttonbush"
+},
+{
+"l": "Prunella vulgaris",
+"e": "Common Selfheal"
+},
+{
+"l": "Helenium amarum",
+"e": "Bitterweed"
+},
+{
+"l": "Helenium autumnale",
+"e": "Common Sneezeweed"
+},
+{
+"l": "Hedypnois cretica",
+"e": "Crete weed"
+},
+{
+"l": "Hydrocotyle ranunculoides",
+"e": "Water Pennywort"
+},
+{
+"l": "Viola rostrata",
+"e": "Long-spurred Violet"
+},
+{
+"l": "Cakile maritima",
+"e": "European Searocket"
+},
+{
+"l": "Arabis blepharophylla",
+"e": "Coast Rockcress"
+},
+{
+"l": "Holcus lanatus",
+"e": "Yorkshire fog"
+},
+{
+"l": "Primula clevelandii",
+"e": "Padre's Shooting Star"
+},
+{
+"l": "Hordeum murinum",
+"e": "Wall Barley"
+},
+{
+"l": "Lolium perenne",
+"e": "Perennial Ryegrass"
+},
+{
+"l": "Ceratophyllum demersum",
+"e": "Coontail"
+},
+{
+"l": "Vitis rotundifolia",
+"e": "Muscadine"
+},
+{
+"l": "Carex obnupta",
+"e": "Slough sedge"
+},
+{
+"l": "Pachysandra terminalis",
+"e": "Japanese-spurge"
+},
+{
+"l": "Lathyrus latifolius",
+"e": "Broad-leaved Everlasting-pea"
+},
+{
+"l": "Lupinus arboreus",
+"e": "Yellow Bush Lupine"
+},
+{
+"l": "Medicago arabica",
+"e": "Spotted Medick"
+},
+{
+"l": "Achillea millefolium",
+"e": "Common Yarrow"
+},
+{
+"l": "Anagallis arvensis",
+"e": "Scarlet Pimpernel"
+},
+{
+"l": "Vaccinium oxycoccos",
+"e": "Bog Cranberry"
+},
+{
+"l": "Anaphalis margaritacea",
+"e": "Pearly Everlasting"
+},
+{
+"l": "Tripsacum dactyloides",
+"e": "Eastern Gamagrass"
+},
+{
+"l": "Spathodea campanulata",
+"e": "African Tulip Tree"
+},
+{
+"l": "Dichelostemma congestum",
+"e": "Ookow"
+},
+{
+"l": "Phragmites australis",
+"e": "Common Reed"
+},
+{
+"l": "Morella californica",
+"e": "Pacific Wax myrtle"
+},
+{
+"l": "Hieracium caespitosum",
+"e": "Meadow hawkweed"
+},
+{
+"l": "Viola pedata",
+"e": "Bird's Foot Violet"
+},
+{
+"l": "Prosopis pubescens",
+"e": "Screw Bean"
+},
+{
+"l": "Artemisia douglasiana",
+"e": "California Mugwort"
+},
+{
+"l": "Hemerocallis fulva",
+"e": "Orange Day-Lily"
+},
+{
+"l": "Artemisia vulgaris",
+"e": "Mugwort"
+},
+{
+"l": "Hibiscus syriacus",
+"e": "Rose of Sharon"
+},
+{
+"l": "Asarum caudatum",
+"e": "Western Wild Ginger"
+},
+{
+"l": "Ammophila arenaria",
+"e": "European Beachgrass"
+},
+{
+"l": "Verbena lasiostachys",
+"e": "Western Vervain"
+},
+{
+"l": "Veronica americana",
+"e": "American brooklime"
+},
+{
+"l": "Nama demissa",
+"e": "Purple Mat"
+},
+{
+"l": "Sedum ternatum",
+"e": "Wild Stone Crop"
+},
+{
+"l": "Hydrophyllum tenuipes",
+"e": "Pacific Waterleaf"
+},
+{
+"l": "Solanum carolinense",
+"e": "Carolina Horse-nettle"
+},
+{
+"l": "Hypericum androsaemum",
+"e": "Tutsan"
+},
+{
+"l": "Potentilla anserina pacifica",
+"e": "Pacific silverweed"
+},
+{
+"l": "Polystichum oculatum",
+"e": ""
+},
+{
+"l": "Persicaria amphibia",
+"e": "Water Smartweed"
+},
+{
+"l": "Allium canadense",
+"e": "Wild Garlic"
+},
+{
+"l": "Ipomoea hederacea",
+"e": "Ivy-leaved Morning-glory"
+},
+{
+"l": "Ipomoea indica",
+"e": "Oceanblue Morning Glory"
+},
+{
+"l": "Symphyotrichum ericoides",
+"e": "White Heath Aster"
+},
+{
+"l": "Commelina communis",
+"e": "Asiatic Dayflower"
+},
+{
+"l": "Crataegus monogyna",
+"e": "Common hawthorn"
+},
+{
+"l": "Eupatorium serotinum",
+"e": "Late Boneset"
+},
+{
+"l": "Isocoma menziesii",
+"e": "Coastal Goldenbush"
+},
+{
+"l": "Blechnum procerum",
+"e": ""
+},
+{
+"l": "Corokia cotoneaster",
+"e": "Korokio"
+},
+{
+"l": "Quercus fusiformis",
+"e": "Texas Live Oak"
+},
+{
+"l": "Jacaranda mimosifolia",
+"e": "Jacaranda"
+},
+{
+"l": "Rhus copallinum",
+"e": "Shining sumac"
+},
+{
+"l": "Cerastium glomeratum",
+"e": "Sticky mouse-ear chickweed"
+},
+{
+"l": "Sambucus nigra caerulea",
+"e": "Blue Elderberry"
+},
+{
+"l": "Cirsium vulgare",
+"e": "Bull Thistle"
+},
+{
+"l": "Carduus pycnocephalus",
+"e": "Italian thistle"
+},
+{
+"l": "Matricaria discoidea",
+"e": "Pineapple Weed"
+},
+{
+"l": "Primula hendersonii",
+"e": "Henderson's Shooting Star"
+},
+{
+"l": "Equisetum sylvaticum",
+"e": "Wood Horsetail"
+},
+{
+"l": "Polystichum acrostichoides",
+"e": "Christmas Fern"
+},
+{
+"l": "Polygala californica",
+"e": "California milkwort"
+},
+{
+"l": "Microsteris gracilis",
+"e": "Slender Phlox"
+},
+{
+"l": "Juniperus osteosperma",
+"e": "Utah juniper"
+},
+{
+"l": "Toxicodendron radicans radicans",
+"e": ""
+},
+{
+"l": "Kalmia polifolia",
+"e": "Swamp Laurel"
+},
+{
+"l": "Ambrosia trifida",
+"e": "Giant Ragweed"
+},
+{
+"l": "Castilleja tenuiflora",
+"e": "Santa Catalina Indian Paintbrush"
+},
+{
+"l": "Drosera intermedia",
+"e": "Spoonleaf Sundew"
+},
+{
+"l": "Pogonia ophioglossoides",
+"e": "Rose Pogonia"
+},
+{
+"l": "Kalmia angustifolia",
+"e": "Sheep laurel"
+},
+{
+"l": "Myrtillocactus geometrizans",
+"e": "Blue Myrtle-cactus"
+},
+{
+"l": "Eriogonum nudum",
+"e": "Naked Buckwheat"
+},
+{
+"l": "Epilobium ciliatum",
+"e": "Fringed willowherb"
+},
+{
+"l": "Epilobium canum",
+"e": "California fuchsia"
+},
+{
+"l": "Foeniculum vulgare",
+"e": "Sweet Fennel"
+},
+{
+"l": "Euphorbia cyathophora",
+"e": "Painted Leaf"
+},
+{
+"l": "Galium aparine",
+"e": "Catchweed Bedstraw"
+},
+{
+"l": "Lilium philadelphicum",
+"e": "Wood Lily"
+},
+{
+"l": "Lathyrus japonicus",
+"e": "Seaside Pea"
+},
+{
+"l": "Galium triflorum",
+"e": "Fragrant Bedstraw"
+},
+{
+"l": "Phacelia distans",
+"e": "Distant Phacelia"
+},
+{
+"l": "Viola striata",
+"e": "Cream Violet"
+},
+{
+"l": "Obolaria virginica",
+"e": "Pennywort"
+},
+{
+"l": "Geranium dissectum",
+"e": "Cut-leaved Crane's-bill"
+},
+{
+"l": "Geranium molle",
+"e": "Dove's-foot crane's-bill"
+},
+{
+"l": "Pseudognaphalium californicum",
+"e": "California Cudweed"
+},
+{
+"l": "Gaultheria shallon",
+"e": "Salal"
+},
+{
+"l": "Stellaria pubera",
+"e": "Star chickweed"
+},
+{
+"l": "Helenium puberulum",
+"e": "Rosilla"
+},
+{
+"l": "Heracleum maximum",
+"e": "Common Cowparsnip"
+},
+{
+"l": "Hirschfeldia incana",
+"e": "Shortpod Mustard"
+},
+{
+"l": "Calylophus berlandieri",
+"e": "Berlandier's suncups"
+},
+{
+"l": "Lepidium virginicum",
+"e": "Virginia Pepperweed"
+},
+{
+"l": "Trichostema dichotomum",
+"e": "Blue Curls"
+},
+{
+"l": "Hypochaeris radicata",
+"e": "False Dandelion"
+},
+{
+"l": "Histiopteris incisa",
+"e": "Matata"
+},
+{
+"l": "Lactuca serriola",
+"e": "Prickly Lettuce"
+},
+{
+"l": "Leptosiphon ciliatus",
+"e": "Whiskerbrush"
+},
+{
+"l": "Brassica nigra",
+"e": "Black Mustard"
+},
+{
+"l": "Zea mays",
+"e": "Maize"
+},
+{
+"l": "Rubus armeniacus",
+"e": "Himalayan Blackberry"
+},
+{
+"l": "Arum maculatum",
+"e": "Cuckoo-pint"
+},
+{
+"l": "Lythrum salicaria",
+"e": "Purple Loosestrife"
+},
+{
+"l": "Quercus falcata",
+"e": "Southern red oak"
+},
+{
+"l": "Leptosyne gigantea",
+"e": "Giant coreopsis"
+},
+{
+"l": "Acmispon glaber",
+"e": "Common deerweed"
+},
+{
+"l": "Anisocarpus madioides",
+"e": "Woodland madia"
+},
+{
+"l": "Rhus typhina",
+"e": "Staghorn sumac"
+},
+{
+"l": "Madia sativa",
+"e": "Coast tarweed"
+},
+{
+"l": "Cirsium discolor",
+"e": "Field Thistle"
+},
+{
+"l": "Symplocarpus foetidus",
+"e": "Eastern Skunk Cabbage"
+},
+{
+"l": "Asplenium flabellifolium",
+"e": "Necklace Fern"
+},
+{
+"l": "Mimulus cardinalis",
+"e": "Scarlet monkeyflower"
+},
+{
+"l": "Nemophila heterophylla",
+"e": "Small Baby Blue-eyes"
+},
+{
+"l": "Berberis aquifolium",
+"e": "Oregon-grape"
+},
+{
+"l": "Solidago sempervirens",
+"e": "Seaside Goldenrod"
+},
+{
+"l": "Ligustrum lucidum",
+"e": "Glossy Privet"
+},
+{
+"l": "Sidalcea glaucescens",
+"e": "Waxy Checkerbloom"
+},
+{
+"l": "Osmorhiza berteroi",
+"e": "Mountain sweet cicely"
+},
+{
+"l": "Lilium columbianum",
+"e": "Columbia Lily"
+},
+{
+"l": "Monarda fistulosa",
+"e": "Wild Bergamot"
+},
+{
+"l": "Blechnum chambersii",
+"e": "Rereti"
+},
+{
+"l": "Corethrogyne filaginifolia",
+"e": "California Aster"
+},
+{
+"l": "Campanula rapunculoides",
+"e": "Creeping Bellflower"
+},
+{
+"l": "Plantago lanceolata",
+"e": "English Plantain"
+},
+{
+"l": "Smilax rotundifolia",
+"e": "Common greenbriar"
+},
+{
+"l": "Oxalis stricta",
+"e": "Common Yellow Woodsorrel"
+},
+{
+"l": "Ranunculus occidentalis",
+"e": "Western Buttercup"
+},
+{
+"l": "Callistemon citrinus",
+"e": "Crimson Bottlebrush"
+},
+{
+"l": "Liatris aspera",
+"e": "Rough Blazing Star"
+},
+{
+"l": "Rumex acetosella",
+"e": "Sheep's Sorrel"
+},
+{
+"l": "Rumex crispus",
+"e": "Curly Dock"
+},
+{
+"l": "Ilex opaca",
+"e": "American holly"
+},
+{
+"l": "Salvia columbariae",
+"e": "Chia"
+},
+{
+"l": "Sanicula crassicaulis",
+"e": "Pacific Sanicle"
+},
+{
+"l": "Linaria purpurea",
+"e": "Purple Toadflax"
+},
+{
+"l": "Clinopodium douglasii",
+"e": "Yerba buena"
+},
+{
+"l": "Linnaea borealis",
+"e": "Twinflower"
+},
+{
+"l": "Delairea odorata",
+"e": "Cape ivy"
+},
+{
+"l": "Senecio vulgaris",
+"e": "Common Groundsel"
+},
+{
+"l": "Silene gallica",
+"e": "Common Catchfly"
+},
+{
+"l": "Bistorta bistortoides",
+"e": "American Bistort"
+},
+{
+"l": "Cryptotaenia canadensis",
+"e": "Honewort"
+},
+{
+"l": "Hydrastis canadensis",
+"e": "Goldenseal"
+},
+{
+"l": "Ratibida pinnata",
+"e": "Yellow Coneflower"
+},
+{
+"l": "Monarda punctata",
+"e": "Spotted Horse Mint"
+},
+{
+"l": "Asplenium oblongifolium",
+"e": "Huruhuruwhenua"
+},
+{
+"l": "Lonicera ciliosa",
+"e": "Orange honeysuckle"
+},
+{
+"l": "Lonicera japonica",
+"e": "Japanese Honeysuckle"
+},
+{
+"l": "Lonicera tatarica",
+"e": "Tatarian honeysuckle"
+},
+{
+"l": "Yucca filifera",
+"e": ""
+},
+{
+"l": "Luetkea pectinata",
+"e": "Segmented Luetkea"
+},
+{
+"l": "Maianthemum stellatum",
+"e": "Star-flowered Lily-of-the-valley"
+},
+{
+"l": "Sonchus asper",
+"e": "Spiny Sow Thistle"
+},
+{
+"l": "Brassica rapa",
+"e": "Field Mustard"
+},
+{
+"l": "Campanulastrum americanum",
+"e": "American Bellflower"
+},
+{
+"l": "Tradescantia virginiana",
+"e": "Virginia Spiderwort"
+},
+{
+"l": "Cylindropuntia leptocaulis",
+"e": "Christmas Cholla"
+},
+{
+"l": "Nandina domestica",
+"e": "Heavenly Bamboo"
+},
+{
+"l": "Liatris mucronata",
+"e": "Cusp Blazing Star"
+},
+{
+"l": "Lindheimera texana",
+"e": "Texas Yellow Star"
+},
+{
+"l": "Phlox pilosa",
+"e": "Prairie Phlox"
+},
+{
+"l": "Stellaria media",
+"e": "Common Chickweed"
+},
+{
+"l": "Thalictrum fendleri",
+"e": "Fendler's meadow-rue"
+},
+{
+"l": "Vaccinium myrtillus",
+"e": "Bilberry"
+},
+{
+"l": "Argemone albiflora",
+"e": "White prickly poppy"
+},
+{
+"l": "Pyrrhopappus pauciflorus",
+"e": "False Dandelion"
+},
+{
+"l": "Cerastium fontanum",
+"e": "Common Mouse-ear Chickweed"
+},
+{
+"l": "Buglossoides arvensis",
+"e": "Corn Gromwell"
+},
+{
+"l": "Trifolium dubium",
+"e": "Lesser hop trefoil"
+},
+{
+"l": "Urtica urens",
+"e": "Dwarf Nettle"
+},
+{
+"l": "Lupinus stiversii",
+"e": "Harlequin Lupine"
+},
+{
+"l": "Jaumea carnosa",
+"e": "Marsh Jaumea"
+},
+{
+"l": "Vicia americana",
+"e": "American Vetch"
+},
+{
+"l": "Mimosa quadrivalvis platycarpa",
+"e": "Roemer's sensitive briar"
+},
+{
+"l": "Vicia sativa",
+"e": "Common Vetch"
+},
+{
+"l": "Vinca major",
+"e": "Greater Periwinkle",
+"t": "Cezayir menekşesi",
+"h": "Mor çiçekli yer örtücü."
+},
+{
+"l": "Rubus trivialis",
+"e": "Southern Dewberry"
+},
+{
+"l": "Cardamine bulbosa",
+"e": "Bulbous Cress"
+},
+{
+"l": "Youngia japonica",
+"e": "Oriental false hawksbeard"
+},
+{
+"l": "Pyrrosia eleagnifolia",
+"e": "Leather-leaf Fern"
+},
+{
+"l": "Cardamine impatiens",
+"e": "Narrow-leaved Bittercress"
+},
+{
+"l": "Lysimachia thyrsiflora",
+"e": "Tufted Loosestrife"
+},
+{
+"l": "Ipomoea lacunosa",
+"e": "White Morning-glory"
+},
+{
+"l": "Ipomoea cordatotriloba",
+"e": "Tievine"
+},
+{
+"l": "Aesculus californica",
+"e": "California Buckeye"
+},
+{
+"l": "Chrysolepis chrysophylla",
+"e": "Golden chinquapin"
+},
+{
+"l": "Malacothrix saxatilis",
+"e": "Cliff Aster"
+},
+{
+"l": "Corylus cornuta californica",
+"e": "California hazelnut"
+},
+{
+"l": "Umbellularia californica",
+"e": "California Bay"
+},
+{
+"l": "Osmunda regalis spectabilis",
+"e": "American Royal Fern"
+},
+{
+"l": "Corylus cornuta",
+"e": "Beaked Hazelnut"
+},
+{
+"l": "Marah macrocarpa",
+"e": "Chilicothe"
+},
+{
+"l": "Marah oregana",
+"e": "Coastal manroot"
+},
+{
+"l": "Chrysolepis sempervirens",
+"e": "Bush chinquapin"
+},
+{
+"l": "Griselinia littoralis",
+"e": "Broadleaf"
+},
+{
+"l": "Pittosporum eugenioides",
+"e": "Lemonwood"
+},
+{
+"l": "Acer palmatum",
+"e": "Japanese Maple"
+},
+{
+"l": "Eriophyllum confertiflorum",
+"e": "Golden Yarrow"
+},
+{
+"l": "Eucalyptus globulus",
+"e": "Tasmanian Blue Gum"
+},
+{
+"l": "Garrya elliptica",
+"e": "Coast silk tassel"
+},
+{
+"l": "Genista monspessulana",
+"e": "French Broom"
+},
+{
+"l": "Melinis repens",
+"e": "Natal grass"
+},
+{
+"l": "Holodiscus discolor",
+"e": "Ocean spray"
+},
+{
+"l": "Lonicera hispidula",
+"e": "Pink Honeysuckle"
+},
+{
+"l": "Oemleria cerasiformis",
+"e": "Osoberry"
+},
+{
+"l": "Pinus radiata",
+"e": "Monterey Pine"
+},
+{
+"l": "Frangula californica",
+"e": "Coffeeberry"
+},
+{
+"l": "Polytaenia texana",
+"e": "Texas Prairie Parsley"
+},
+{
+"l": "Ribes sanguineum",
+"e": "Red-flowering Currant"
+},
+{
+"l": "Notholithocarpus densiflorus",
+"e": "Tanoak"
+},
+{
+"l": "Menyanthes trifoliata",
+"e": "Bog-bean"
+},
+{
+"l": "Rosa gymnocarpa",
+"e": "Baldhip Rose"
+},
+{
+"l": "Mertensia ciliata",
+"e": "Mountain bluebells"
+},
+{
+"l": "Asclepias variegata",
+"e": "Redring Milkweed"
+},
+{
+"l": "Rubus ursinus",
+"e": "Trailing blackberry"
+},
+{
+"l": "Micranthes californica",
+"e": ""
+},
+{
+"l": "Aquilegia canadensis",
+"e": "Wild Columbine"
+},
+{
+"l": "Salix lasiolepis",
+"e": "Arroyo Willow"
+},
+{
+"l": "Tillandsia recurvata",
+"e": "Ball Moss"
+},
+{
+"l": "Symphoricarpos mollis",
+"e": "Creeping snowberry"
+},
+{
+"l": "Securigera varia",
+"e": "Purple Crown-vetch"
+},
+{
+"l": "Pinus rigida",
+"e": "Pitch Pine"
+},
+{
+"l": "Anemone americana",
+"e": "Round-lobed hepatica"
+},
+{
+"l": "Lagerstroemia indica",
+"e": "Crapemyrtle"
+},
+{
+"l": "Commelina erecta",
+"e": "Widow's Tears"
+},
+{
+"l": "Weinmannia racemosa",
+"e": "Kamahi"
+},
+{
+"l": "Eupatorium perfoliatum",
+"e": "Common Boneset"
+},
+{
+"l": "Modiola caroliniana",
+"e": "Modiola"
+},
+{
+"l": "Ageratina altissima",
+"e": "White Snakeroot"
+},
+{
+"l": "Mollugo verticillata",
+"e": "Green Carpetweed"
+},
+{
+"l": "Selliera radicans",
+"e": "Selliera"
+},
+{
+"l": "Samolus repens",
+"e": "Sea Primrose"
+},
+{
+"l": "Betula papyrifera",
+"e": "Paper Birch"
+},
+{
+"l": "Borrichia frutescens",
+"e": "Sea Oxeye"
+},
+{
+"l": "Ulmus americana",
+"e": "American Elm"
+},
+{
+"l": "Muehlenbeckia complexa",
+"e": "Scrambling pohuehue"
+},
+{
+"l": "Conoclinium coelestinum",
+"e": "Blue Mistflower"
+},
+{
+"l": "Phoradendron californicum",
+"e": "Desert mistletoe"
+},
+{
+"l": "Gonolobus suberosus",
+"e": "Anglepod"
+},
+{
+"l": "Symphoricarpos albus",
+"e": "Common Snowberry"
+},
+{
+"l": "Wisteria sinensis",
+"e": "Chinese Wisteria"
+},
+{
+"l": "Oenothera macrocarpa",
+"e": "Bigfruit evening primrose"
+},
+{
+"l": "Liriodendron tulipifera",
+"e": "Tulip Tree"
+},
+{
+"l": "Cuscuta gronovii",
+"e": "Common Dodder"
+},
+{
+"l": "Viola ocellata",
+"e": "Western heart's ease"
+},
+{
+"l": "Boerhavia coccinea",
+"e": "Scarlet spiderling"
+},
+{
+"l": "Nasturtium officinale",
+"e": "Watercress"
+},
+{
+"l": "Eupatorium altissimum",
+"e": "Tall Boneset"
+},
+{
+"l": "Spigelia marilandica",
+"e": "Indian Pink"
+},
+{
+"l": "Helenium bigelovii",
+"e": "Bigelow's sneezeweed"
+},
+{
+"l": "Solidago flexicaulis",
+"e": "Broad-leaved Goldenrod"
+},
+{
+"l": "Viola canadensis",
+"e": "Canada violet"
+},
+{
+"l": "Trifolium hybridum",
+"e": "Alsike clover"
+},
+{
+"l": "Amaryllis belladonna",
+"e": "Belladonna Lily"
+},
+{
+"l": "Daucus pusillus",
+"e": "American wild carrot"
+},
+{
+"l": "Quercus nigra",
+"e": "Water Oak"
+},
+{
+"l": "Nicotiana obtusifolia",
+"e": "Desert Tobacco"
+},
+{
+"l": "Senecio minimus",
+"e": "Coastal burnweed"
+},
+{
+"l": "Lasthenia californica",
+"e": "California Goldfields"
+},
+{
+"l": "Bothriochloa laguroides",
+"e": "Silver bluestem"
+},
+{
+"l": "Nuphar polysepala",
+"e": "Rocky Mountain Pond-Lily"
+},
+{
+"l": "Nuttallanthus texanus",
+"e": "Texas toadflax"
+},
+{
+"l": "Mimosa nuttallii",
+"e": "Catclaw Brier"
+},
+{
+"l": "Oenothera laciniata",
+"e": "Cutleaf Evening Primrose"
+},
+{
+"l": "Oenothera rosea",
+"e": "Rose evening primrose"
+},
+{
+"l": "Collomia grandiflora",
+"e": "Grand Collomia"
+},
+{
+"l": "Tetraneuris scaposa",
+"e": "Stemmy Four-nerve Daisy"
+},
+{
+"l": "Leycesteria formosa",
+"e": "Himalayan Honeysuckle"
+},
+{
+"l": "Opuntia engelmannii",
+"e": "Texas prickly-pear"
+},
+{
+"l": "Opuntia littoralis",
+"e": "Coastal Prickly Pear"
+},
+{
+"l": "Opuntia microdasys",
+"e": "Bunny Ears"
+},
+{
+"l": "Opuntia phaeacantha",
+"e": "Brown-spined Prickly-pear"
+},
+{
+"l": "Uvularia perfoliata",
+"e": "Perfoliate bellwort"
+},
+{
+"l": "Orthilia secunda",
+"e": "One-sided wintergreen"
+},
+{
+"l": "Helminthotheca echioides",
+"e": "Bristly Ox-Tongue"
+},
+{
+"l": "Ranunculus abortivus",
+"e": "Small-flowered Buttercup"
+},
+{
+"l": "Melia azedarach",
+"e": "Chinaberry"
+},
+{
+"l": "Baccharis neglecta",
+"e": "Poverty Weed"
+},
+{
+"l": "Quercus stellata",
+"e": "Post Oak"
+},
+{
+"l": "Wyethia angustifolia",
+"e": "Narrowleaf mule-ears"
+},
+{
+"l": "Ceanothus thyrsiflorus",
+"e": "Blueblossom"
+},
+{
+"l": "Pseudognaphalium obtusifolium",
+"e": "Rabbit Tobacco"
+},
+{
+"l": "Romneya coulteri",
+"e": "Coulter's matilija poppy"
+},
+{
+"l": "Paeonia brownii",
+"e": "Brown's Peony"
+},
+{
+"l": "Pancratium maritimum",
+"e": "Sea Daffodil"
+},
+{
+"l": "Viburnum lantanoides",
+"e": "Hobblebush"
+},
+{
+"l": "Wyethia mollis",
+"e": "Woolly mule's ears"
+},
+{
+"l": "Atriplex canescens",
+"e": "Fourwing Saltbush"
+},
+{
+"l": "Papaver heterophyllum",
+"e": "Windpoppy"
+},
+{
+"l": "Ferocactus cylindraceus",
+"e": "California barrel cactus"
+},
+{
+"l": "Celtis pallida",
+"e": "Granjeno"
+},
+{
+"l": "Prunus avium",
+"e": "Sweet Cherry"
+},
+{
+"l": "Agathis australis",
+"e": "Kauri"
+},
+{
+"l": "Impatiens pallida",
+"e": "Pale Jewelweed"
+},
+{
+"l": "Fumaria officinalis",
+"e": "Common fumitory"
+},
+{
+"l": "Tiarella cordifolia",
+"e": "Heartleaf Foamflower"
+},
+{
+"l": "Mitella diphylla",
+"e": "Twoleaf Bishop's-cap"
+},
+{
+"l": "Clintonia borealis",
+"e": "Blue-bead Lily"
+},
+{
+"l": "Grindelia stricta",
+"e": "Oregon Gumplant"
+},
+{
+"l": "Abronia umbellata",
+"e": "Pink Sand Verbena"
+},
+{
+"l": "Peltandra virginica",
+"e": "Green Arrow Arum"
+},
+{
+"l": "Anemone occidentalis",
+"e": "Western Anemone"
+},
+{
+"l": "Leptecophylla juniperina",
+"e": "Mountain Pinkberry"
+},
+{
+"l": "Acer spicatum",
+"e": "Mountain Maple"
+},
+{
+"l": "Gentiana newberryi",
+"e": "Alpine Gentian"
+},
+{
+"l": "Penstemon rydbergii",
+"e": "Rydberg Penstemon"
+},
+{
+"l": "Aristotelia serrata",
+"e": "Wineberry"
+},
+{
+"l": "Philadelphus lewisii",
+"e": "Lewis's mock-orange"
+},
+{
+"l": "Metrosideros fulgens",
+"e": "Scarlet r\\u0101t\\u0101 vine"
+},
+{
+"l": "Coprosma grandifolia",
+"e": "Kanono"
+},
+{
+"l": "Myrsine divaricata",
+"e": "Weeping Mapou"
+},
+{
+"l": "Dendrolycopodium obscurum",
+"e": "Princess pine"
+},
+{
+"l": "Peritoma arborea",
+"e": "Bladderpod"
+},
+{
+"l": "Chaerophyllum tainturieri",
+"e": "Tainturier's chervil"
+},
+{
+"l": "Persicaria capitata",
+"e": "Pink Knotweed"
+},
+{
+"l": "Persicaria pensylvanica",
+"e": "Pinkweed"
+},
+{
+"l": "Calochortus venustus",
+"e": "Butterfly Mariposa Lily"
+},
+{
+"l": "Clematis drummondii",
+"e": "Texas virgin's bower"
+},
+{
+"l": "Calluna vulgaris",
+"e": "Common Heather"
+},
+{
+"l": "Galax urceolata",
+"e": "Galax"
+},
+{
+"l": "Canna indica",
+"e": "Indian-shot"
+},
+{
+"l": "Persicaria virginiana",
+"e": "Jumpseed"
+},
+{
+"l": "Parkinsonia florida",
+"e": "Blue palo verde"
+},
+{
+"l": "Pteridium aquilinum",
+"e": "Common Bracken"
+},
+{
+"l": "Orobanche fasciculata",
+"e": "Clustered Broomrape"
+},
+{
+"l": "Centrosema virginianum",
+"e": "Spurred Butterfly Pea"
+},
+{
+"l": "Eurybia divaricata",
+"e": "White Wood Aster"
+},
+{
+"l": "Echinacea pallida",
+"e": "Pale Purple Coneflower"
+},
+{
+"l": "Phlox diffusa",
+"e": "Spreading Phlox"
+},
+{
+"l": "Thalictrum thalictroides",
+"e": "Rue Anemone"
+},
+{
+"l": "Fremontodendron californicum",
+"e": "California Flannelbush"
+},
+{
+"l": "Phoenix canariensis",
+"e": "Canary Island palm"
+},
+{
+"l": "Digitalis purpurea",
+"e": "Purple Foxglove",
+"t": "Yüksükotu",
+"h": "Çan biçimli çiçekleri olan iki yıllık bitki.",
+"y": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+"yk": "poison"
+},
+{
+"l": "Phyllodoce empetriformis",
+"e": "Red Mountain-heather"
+},
+{
+"l": "Geranium viscosissimum",
+"e": "Sticky geranium"
+},
+{
+"l": "Geum macrophyllum",
+"e": "Large-leaved avens"
+},
+{
+"l": "Celastrus scandens",
+"e": "American Bittersweet"
+},
+{
+"l": "Phlox divaricata laphamii",
+"e": "Woodland Phlox"
+},
+{
+"l": "Viola purpurea",
+"e": "Goosefoot violet"
+},
+{
+"l": "Hymenophyllum nephrophyllum",
+"e": "Kidney Fern"
+},
+{
+"l": "Pistia stratiotes",
+"e": "Water Lettuce"
+},
+{
+"l": "Oenothera biennis",
+"e": "Common Evening-Primrose"
+},
+{
+"l": "Potentilla recta",
+"e": "Sulphur cinquefoil"
+},
+{
+"l": "Comarum palustre",
+"e": "Marsh Cinquefoil"
+},
+{
+"l": "Mimulus primuloides",
+"e": "Primrose Monkeyflower"
+},
+{
+"l": "Camassia quamash",
+"e": "Small Camas"
+},
+{
+"l": "Silene laciniata",
+"e": "Cardinal Catchfly"
+},
+{
+"l": "Silene laciniata californica",
+"e": "North Californian Indian pink"
+},
+{
+"l": "Ceanothus cordulatus",
+"e": "Mountain whitethorn"
+},
+{
+"l": "Thuja occidentalis",
+"e": "Northern white cedar"
+},
+{
+"l": "Chimaphila umbellata",
+"e": "Prince's Pine"
+},
+{
+"l": "Chimaphila menziesii",
+"e": "Little Prince's Pine"
+},
+{
+"l": "Pyrola picta",
+"e": "White-veined Wintergreen"
+},
+{
+"l": "Crepis capillaris",
+"e": "Smooth hawksbeard"
+},
+{
+"l": "Asclepias cordifolia",
+"e": "Heart-leaf Milkweed"
+},
+{
+"l": "Pseudognaphalium luteoalbum",
+"e": "Jersey Cudweed"
+},
+{
+"l": "Polygala paucifolia",
+"e": "Fringed Polygala"
+},
+{
+"l": "Glaucium flavum",
+"e": "Yellow Horned Poppy"
+},
+{
+"l": "Schoenoplectus tabernaemontani",
+"e": "Softstem Bulrush"
+},
+{
+"l": "Keckiella cordifolia",
+"e": "Heartleaf keckiella"
+},
+{
+"l": "Polanisia dodecandra",
+"e": "Redwhisker clammyweed"
+},
+{
+"l": "Polemonium occidentale",
+"e": "Western Jacob's ladder"
+},
+{
+"l": "Asclepias speciosa",
+"e": "Showy Milkweed"
+},
+{
+"l": "Polygonum aviculare",
+"e": "Common Knotgrass"
+},
+{
+"l": "Elephantopus carolinianus",
+"e": "Leafy Elephant's-foot"
+},
+{
+"l": "Balsamorhiza sagittata",
+"e": "Arrowleaf balsamroot"
+},
+{
+"l": "Ruellia humilis",
+"e": "Hairy Petunia"
+},
+{
+"l": "Mentzelia laevicaulis",
+"e": "Giant Blazingstar"
+},
+{
+"l": "Campanula rotundifolia",
+"e": "Harebell"
+},
+{
+"l": "Populus trichocarpa",
+"e": "Black cottonwood"
+},
+{
+"l": "Emmenanthe penduliflora",
+"e": "Whispering bells"
+},
+{
+"l": "Pinus contorta murrayana",
+"e": "Sierra lodgepole pine"
+},
+{
+"l": "Tragopogon porrifolius",
+"e": "Salsify"
+},
+{
+"l": "Cissus incisa",
+"e": "Possum Grape"
+},
+{
+"l": "Potentilla gracilis",
+"e": "Slender cinquefoil"
+},
+{
+"l": "Senna lindheimeriana",
+"e": "Lindheimer's Senna"
+},
+{
+"l": "Lobelia inflata",
+"e": "Indian Tobacco"
+},
+{
+"l": "Packera obovata",
+"e": "Roundleaf Ragwort"
+},
+{
+"l": "Proboscidea louisianica",
+"e": "Ram's Horn"
+},
+{
+"l": "Melampyrum lineare",
+"e": "Narrowleaf cow wheat"
+},
+{
+"l": "Prunus persica",
+"e": "Peach"
+},
+{
+"l": "Coccoloba uvifera",
+"e": "Sea Grape"
+},
+{
+"l": "Gaultheria procumbens",
+"e": "American Wintergreen"
+},
+{
+"l": "Rubus odoratus",
+"e": "Purple-flowering Raspberry"
+},
+{
+"l": "Caulophyllum giganteum",
+"e": "Early Blue Cohosh"
+},
+{
+"l": "Calochortus leichtlinii",
+"e": "Leichtlin's Mariposa Lily"
+},
+{
+"l": "Impatiens noli-tangere",
+"e": "Touch-me-not Balsam"
+},
+{
+"l": "Pteris tremula",
+"e": "Shaking Brake"
+},
+{
+"l": "Mimulus ringens",
+"e": "Allegheny monkeyflower"
+},
+{
+"l": "Goodyera pubescens",
+"e": "Downy Rattlesnake Plantain"
+},
+{
+"l": "Pyrola asarifolia",
+"e": "Bog wintergreen"
+},
+{
+"l": "Alnus glutinosa",
+"e": "European Alder"
+},
+{
+"l": "Fagus sylvatica",
+"e": "European Beech"
+},
+{
+"l": "Cercis occidentalis",
+"e": "Western Redbud"
+},
+{
+"l": "Dudleya cymosa",
+"e": "Canyon Live-forever"
+},
+{
+"l": "Acer pseudoplatanus",
+"e": "Sycamore Maple"
+},
+{
+"l": "Paulownia tomentosa",
+"e": "Princess Tree"
+},
+{
+"l": "Schinus terebinthifolius",
+"e": "Brazilian Pepper Tree"
+},
+{
+"l": "Rapistrum rugosum",
+"e": "Annual bastard cabbage"
+},
+{
+"l": "Abies balsamea",
+"e": "Balsam Fir"
+},
+{
+"l": "Reseda luteola",
+"e": "Dyer's rocket"
+},
+{
+"l": "Laportea canadensis",
+"e": "Wood Nettle"
+},
+{
+"l": "Ligustrum vulgare",
+"e": "Common Privet"
+},
+{
+"l": "Rhodiola integrifolia",
+"e": "Western roseroot"
+},
+{
+"l": "Lonicera canadensis",
+"e": "American Fly-honeysuckle"
+},
+{
+"l": "Lonicera dioica",
+"e": "Glaucous Honeysuckle"
+},
+{
+"l": "Lonicera sempervirens",
+"e": "Coral honeysuckle"
+},
+{
+"l": "Rivina humilis",
+"e": "Rougeplant"
+},
+{
+"l": "Ribes cereum",
+"e": "Wax Currant"
+},
+{
+"l": "Apios americana",
+"e": "Groundnut"
+},
+{
+"l": "Asclepias latifolia",
+"e": "Broadleaf Milkweed"
+},
+{
+"l": "Aralia racemosa",
+"e": "American Spikenard"
+},
+{
+"l": "Lycopodium clavatum",
+"e": "Running Pine"
+},
+{
+"l": "Sequoiadendron giganteum",
+"e": "Giant Sequoia"
+},
+{
+"l": "Asclepias asperula",
+"e": "Antelope Horns"
+},
+{
+"l": "Broussonetia papyrifera",
+"e": "Paper Mulberry"
+},
+{
+"l": "Jacobaea vulgaris",
+"e": "Ragwort"
+},
+{
+"l": "Rosa nutkana",
+"e": "Nootka rose"
+},
+{
+"l": "Ceanothus herbaceus",
+"e": "Inland Ceanothus"
+},
+{
+"l": "Rosa rubiginosa",
+"e": "Sweet-brier"
+},
+{
+"l": "Rosa woodsii",
+"e": "Woods' rose"
+},
+{
+"l": "Rubus laciniatus",
+"e": "Cutleaf Blackberry"
+},
+{
+"l": "Maclura pomifera",
+"e": "Osage Orange"
+},
+{
+"l": "Sanicula bipinnatifida",
+"e": "Purple Sanicle"
+},
+{
+"l": "Tropaeolum majus",
+"e": "Nasturtium"
+},
+{
+"l": "Lilium humboldtii",
+"e": "Humboldt's Lily"
+},
+{
+"l": "Cooperia pedunculata",
+"e": "Rain Lily"
+},
+{
+"l": "Carex intumescens",
+"e": "Bladder sedge"
+},
+{
+"l": "Cordia boissieri",
+"e": "Texas Wild Olive"
+},
+{
+"l": "Claytonia lanceolata",
+"e": "Western Spring Beauty"
+},
+{
+"l": "Achyrachaena mollis",
+"e": "Blow Wives"
+},
+{
+"l": "Homalosorus pycnocarpos",
+"e": "Narrow-leaved glade fern"
+},
+{
+"l": "Vitis riparia",
+"e": "River Bank Grape"
+},
+{
+"l": "Lilium parvum",
+"e": "Sierra Tiger Lily"
+},
+{
+"l": "Papaver rhoeas",
+"e": "Common Poppy",
+"t": "Gelincik",
+"h": "Kırmızı çiçekli tek yıllık kır bitkisi."
+},
+{
+"l": "Adenocaulon bicolor",
+"e": "American trailplant"
+},
+{
+"l": "Solanum rostratum",
+"e": "Buffalo Bur"
+},
+{
+"l": "Dryopteris marginalis",
+"e": "Marginal wood fern"
+},
+{
+"l": "Polypodium virginianum",
+"e": "Rock Polypody"
+},
+{
+"l": "Scabiosa atropurpurea",
+"e": "Sweet scabious"
+},
+{
+"l": "Artemisia pycnocephala",
+"e": "Beach wormwood"
+},
+{
+"l": "Ilex vomitoria",
+"e": "Yaupon Holly"
+},
+{
+"l": "Morella cerifera",
+"e": "Wax myrtle"
+},
+{
+"l": "Cocculus carolinus",
+"e": "Carolina snailseed"
+},
+{
+"l": "Ampelopsis arborea",
+"e": "Pepper Vine"
+},
+{
+"l": "Berchemia scandens",
+"e": "Supplejack"
+},
+{
+"l": "Scirpus cyperinus",
+"e": "Woolgrass"
+},
+{
+"l": "Corynocarpus laevigatus",
+"e": ""
+},
+{
+"l": "Rubus idaeus",
+"e": "European Raspberry"
+},
+{
+"l": "Vernonia missurica",
+"e": "Missouri Ironweed"
+},
+{
+"l": "Scutellaria galericulata",
+"e": "Marsh Skullcap"
+},
+{
+"l": "Scutellaria mexicana",
+"e": "Paperbag Bush"
+},
+{
+"l": "Leptopteris hymenophylloides",
+"e": "Crepe Fern"
+},
+{
+"l": "Verbesina virginica",
+"e": "Frostweed"
+},
+{
+"l": "Quercus phellos",
+"e": "Willow oak"
+},
+{
+"l": "Sedum album",
+"e": "White stonecrop"
+},
+{
+"l": "Rudbeckia triloba",
+"e": "Brown-eyed Susan"
+},
+{
+"l": "Ipomopsis rubra",
+"e": "Standing Cypress"
+},
+{
+"l": "Senecio elegans",
+"e": "Red-purple Ragwort"
+},
+{
+"l": "Solidago caesia",
+"e": "Bluestem goldenrod"
+},
+{
+"l": "Ilex decidua",
+"e": "Meadow holly"
+},
+{
+"l": "Centaurea calcitrapa",
+"e": "Purple star-thistle"
+},
+{
+"l": "Hypericum hypericoides",
+"e": "St. Andrews Cross"
+},
+{
+"l": "Sesbania drummondii",
+"e": "Rattlebush"
+},
+{
+"l": "Castilleja hispida",
+"e": "Harsh indian paintbrush"
+},
+{
+"l": "Ribes roezlii",
+"e": "Sierra Gooseberry"
+},
+{
+"l": "Pueraria montana",
+"e": "Kudzu"
+},
+{
+"l": "Senegalia greggii",
+"e": "Catclaw acacia"
+},
+{
+"l": "Monardella odoratissima",
+"e": "Mountain coyote mint"
+},
+{
+"l": "Sesbania herbacea",
+"e": "Bigpod sesbania"
+},
+{
+"l": "Corylus avellana",
+"e": "Common Hazel"
+},
+{
+"l": "Pellaea atropurpurea",
+"e": "Purple-stem cliffbrake"
+},
+{
+"l": "Uvularia grandiflora",
+"e": "Largeflower Bellwort"
+},
+{
+"l": "Juglans hindsii",
+"e": "Northern California Black Walnut"
+},
+{
+"l": "Juglans californica",
+"e": "Southern California Walnut"
+},
+{
+"l": "Juglans nigra",
+"e": "Black Walnut"
+},
+{
+"l": "Epilobium obcordatum",
+"e": "Rockfringe Willowherb"
+},
+{
+"l": "Sphenosciadium capitellatum",
+"e": "Ranger's Buttons"
+},
+{
+"l": "Pneumatopteris pennigera",
+"e": "Gully Fern"
+},
+{
+"l": "Tanacetum parthenium",
+"e": "Feverfew"
+},
+{
+"l": "Tragopogon dubius",
+"e": "Yellow Salsify"
+},
+{
+"l": "Spiraea tomentosa",
+"e": "Steeplebush"
+},
+{
+"l": "Cardamine pratensis",
+"e": "Cuckooflower"
+},
+{
+"l": "Silene latifolia",
+"e": "White Campion"
+},
+{
+"l": "Rudbeckia hirta",
+"e": "Black-eyed-Susan"
+},
+{
+"l": "Solanum dimidiatum",
+"e": "Western Horse Nettle"
+},
+{
+"l": "Solanum elaeagnifolium",
+"e": "Silverleaf Nightshade"
+},
+{
+"l": "Campsis radicans",
+"e": "American Trumpet Vine"
+},
+{
+"l": "Solanum nigrum",
+"e": "Black Nightshade"
+},
+{
+"l": "Anemone berlandieri",
+"e": "Tenpetal Anemone"
+},
+{
+"l": "Solanum xanti",
+"e": "Purple Nightshade"
+},
+{
+"l": "Solidago altissima",
+"e": "Late Goldenrod"
+},
+{
+"l": "Pinus jeffreyi",
+"e": "Jeffrey Pine"
+},
+{
+"l": "Clematis terniflora",
+"e": "Autumn clematis"
+},
+{
+"l": "Clematis virginiana",
+"e": "Virgin's Bower"
+},
+{
+"l": "Sphaeralcea angustifolia",
+"e": "Narrow-leaved Globemallow"
+},
+{
+"l": "Spiraea splendens",
+"e": "Mountain Spiraea"
+},
+{
+"l": "Frangula caroliniana",
+"e": "Carolina Buckthorn"
+},
+{
+"l": "Asclepias perennis",
+"e": "Aquatic Milkweed"
+},
+{
+"l": "Ceiba pentandra",
+"e": "Kapok Tree"
+},
+{
+"l": "Carica papaya",
+"e": "Papaya"
+},
+{
+"l": "Pseudopanax crassifolius",
+"e": "Lancewood"
+},
+{
+"l": "Sapindus saponaria",
+"e": "Western Soapberry"
+},
+{
+"l": "Parkinsonia aculeata",
+"e": "Retama"
+},
+{
+"l": "Persea americana",
+"e": "Avocado"
+},
+{
+"l": "Veronica salicifolia",
+"e": "Koromiko"
+},
+{
+"l": "Doellingeria umbellata",
+"e": "Parasol Whitetop"
+},
+{
+"l": "Oclemena acuminata",
+"e": "Whorled wood aster"
+},
+{
+"l": "Senna roemeriana",
+"e": "Two-leaved Senna"
+},
+{
+"l": "Quercus lobata",
+"e": "Valley Oak"
+},
+{
+"l": "Cypripedium reginae",
+"e": "Showy Lady's Slipper"
+},
+{
+"l": "Conocarpus erectus",
+"e": "Green Buttonwood"
+},
+{
+"l": "Blechnum penna-marina",
+"e": "Little hard fern"
+},
+{
+"l": "Raphanus raphanistrum",
+"e": "Jointed Charlock"
+},
+{
+"l": "Hemitomes congestum",
+"e": "Gnome plant"
+},
+{
+"l": "Psidium guajava",
+"e": "Common Guava"
+},
+{
+"l": "Pseudowintera colorata",
+"e": "Mountain Horopito"
+},
+{
+"l": "Drosera arcturi",
+"e": ""
+},
+{
+"l": "Bignonia capreolata",
+"e": "Cross vine"
+},
+{
+"l": "Hibiscus rosa-sinensis",
+"e": "Chinese Hibiscus",
+"t": "Japon gülü (hibiskus)",
+"h": "İri çiçekli, ışık seven süs bitkisi."
+},
+{
+"l": "Streptopus amplexifolius",
+"e": "White twisted-stalk"
+},
+{
+"l": "Leptospermum scoparium",
+"e": "Manuka"
+},
+{
+"l": "Poa annua",
+"e": "Annual meadow grass"
+},
+{
+"l": "Hymenophyllum demissum",
+"e": "Drooping filmy fern"
+},
+{
+"l": "Pennantia corymbosa",
+"e": "Kaikomako"
+},
+{
+"l": "Viola glabella",
+"e": "Stream violet"
+},
+{
+"l": "Catharanthus roseus",
+"e": "Madagascar Periwinkle",
+"t": "Rozet çiçeği",
+"h": "Pembe-beyaz çiçekli süs bitkisi."
+},
+{
+"l": "Tanacetum bipinnatum",
+"e": "Dune tansy"
+},
+{
+"l": "Chamaecrista fasciculata",
+"e": "Partridge Pea"
+},
+{
+"l": "Ruellia nudiflora",
+"e": "Common wild petunia"
+},
+{
+"l": "Artemisia ludoviciana",
+"e": "Silver Wormwood"
+},
+{
+"l": "Ambrosia chamissonis",
+"e": "Silver Beachweed"
+},
+{
+"l": "Cardiospermum halicacabum",
+"e": "Balloon Vine"
+},
+{
+"l": "Teucrium canadense",
+"e": "American Germander"
+},
+{
+"l": "Acer saccharinum",
+"e": "Silver maple"
+},
+{
+"l": "Acer platanoides",
+"e": "Norway Maple"
+},
+{
+"l": "Rhus glabra",
+"e": "Smooth Sumac"
+},
+{
+"l": "Cercocarpus betuloides",
+"e": "Birchleaf Mountain Mahogany"
+},
+{
+"l": "Toxicodendron vernix",
+"e": "Poison Sumac"
+},
+{
+"l": "Carpinus caroliniana",
+"e": "American Hornbeam"
+},
+{
+"l": "Passiflora caerulea",
+"e": "Bluecrown Passionflower"
+},
+{
+"l": "Cornus alternifolia",
+"e": "Pagoda Dogwood"
+},
+{
+"l": "Cornus drummondii",
+"e": "Roughleaf dogwood"
+},
+{
+"l": "Cornus florida",
+"e": "Flowering Dogwood"
+},
+{
+"l": "Quercus alba",
+"e": "White Oak"
+},
+{
+"l": "Quercus bicolor",
+"e": "Swamp White Oak"
+},
+{
+"l": "Quercus macrocarpa",
+"e": "Bur Oak"
+},
+{
+"l": "Thlaspi arvense",
+"e": "Field Penny-cress"
+},
+{
+"l": "Thymophylla pentachaeta",
+"e": "Parralena"
+},
+{
+"l": "Quercus palustris",
+"e": "Pin Oak"
+},
+{
+"l": "Carya cordiformis",
+"e": "Bitternut Hickory"
+},
+{
+"l": "Carya ovata",
+"e": "Shagbark Hickory"
+},
+{
+"l": "Juglans cinerea",
+"e": "Butternut"
+},
+{
+"l": "Streptopus lanceolatus",
+"e": "Rose twisted-stalk"
+},
+{
+"l": "Sassafras albidum",
+"e": "Sassafras"
+},
+{
+"l": "Microstegium vimineum",
+"e": "Japanese Stiltgrass"
+},
+{
+"l": "Gleditsia triacanthos",
+"e": "Honey Locust"
+},
+{
+"l": "Morus rubra",
+"e": "Red Mulberry"
+},
+{
+"l": "Nyssa sylvatica",
+"e": "Black tupelo"
+},
+{
+"l": "Argemone mexicana",
+"e": "Mexican Pricklypoppy"
+},
+{
+"l": "Tradescantia fluminensis",
+"e": "Wandering Jew"
+},
+{
+"l": "Tradescantia ohiensis",
+"e": "Bluejacket"
+},
+{
+"l": "Fraxinus pennsylvanica",
+"e": "Green Ash"
+},
+{
+"l": "Tragopogon pratensis",
+"e": "Meadow salsify"
+},
+{
+"l": "Triadica sebifera",
+"e": "Chinese Tallow"
+},
+{
+"l": "Comptonia peregrina",
+"e": "Sweet-fern"
+},
+{
+"l": "Vaccinium macrocarpon",
+"e": "Cranberry"
+},
+{
+"l": "Trientalis latifolia",
+"e": "Western Star Flower"
+},
+{
+"l": "Jeffersonia diphylla",
+"e": "Twinleaf"
+},
+{
+"l": "Trifolium arvense",
+"e": "Rabbitfoot Clover"
+},
+{
+"l": "Trifolium aureum",
+"e": "Large Hop Clover"
+},
+{
+"l": "Prunus serotina",
+"e": "Black Cherry"
+},
+{
+"l": "Zanthoxylum americanum",
+"e": "Prickly Ash"
+},
+{
+"l": "Populus balsamifera",
+"e": "Ontario balsam poplar"
+},
+{
+"l": "Populus grandidentata",
+"e": "Bigtooth Aspen"
+},
+{
+"l": "Populus tremuloides",
+"e": "Trembling Aspen"
+},
+{
+"l": "Salix nigra",
+"e": "Black Willow"
+},
+{
+"l": "Tilia americana",
+"e": "Basswood"
+},
+{
+"l": "Calystegia macrostegia",
+"e": "Coast Morning Glory"
+},
+{
+"l": "Celtis occidentalis",
+"e": "Common Hackberry"
+},
+{
+"l": "Myriophyllum aquaticum",
+"e": "Parrot's feather"
+},
+{
+"l": "Ulmus rubra",
+"e": "Slippery Elm"
+},
+{
+"l": "Euphorbia hypericifolia",
+"e": "Graceful Spurge"
+},
+{
+"l": "Osmunda claytoniana",
+"e": "Interrupted Fern"
+},
+{
+"l": "Tridens flavus",
+"e": "Purpletop Tridens"
+},
+{
+"l": "Spiranthes cernua",
+"e": "Nodding Ladies' Tresses"
+},
+{
+"l": "Bouteloua gracilis",
+"e": "Blue grama"
+},
+{
+"l": "Trichostema lanceolatum",
+"e": "Vinegar Weed"
+},
+{
+"l": "Muehlenbeckia axillaris",
+"e": ""
+},
+{
+"l": "Acer glabrum",
+"e": "Mountain maple"
+},
+{
+"l": "Leucopogon fraseri",
+"e": "Patotara"
+},
+{
+"l": "Hackelia virginiana",
+"e": "Stickseed"
+},
+{
+"l": "Armeria maritima",
+"e": "Sea Thrift"
+},
+{
+"l": "Valeriana sitchensis",
+"e": "Sitka valerian"
+},
+{
+"l": "Veratrum viride",
+"e": "Green false hellebore"
+},
+{
+"l": "Verbena bonariensis",
+"e": "Purpletop Vervain"
+},
+{
+"l": "Typha orientalis",
+"e": "Bullrush"
+},
+{
+"l": "Dennstaedtia punctilobula",
+"e": "Hay-scented fern"
+},
+{
+"l": "Medeola virginiana",
+"e": "Indian Cucumber Root"
+},
+{
+"l": "Ruellia caroliniensis",
+"e": "Carolina Wild Petunia"
+},
+{
+"l": "Rhamnus ilicifolia",
+"e": "Hollyleaf Redberry"
+},
+{
+"l": "Callirhoe involucrata",
+"e": "Winecup Mallow"
+},
+{
+"l": "Washingtonia robusta",
+"e": "Mexican Fan Palm"
+},
+{
+"l": "Palafoxia callosa",
+"e": "Small Palafox"
+},
+{
+"l": "Engelmannia peristenia",
+"e": "Engelmann Daisy"
+},
+{
+"l": "Quercus montana",
+"e": "Chestnut Oak"
+},
+{
+"l": "Polygala sanguinea",
+"e": "Field Milkwort"
+},
+{
+"l": "Neptunia lutea",
+"e": "Yellow Puff"
+},
+{
+"l": "Diospyros texana",
+"e": "Texas persimmon"
+},
+{
+"l": "Verbena brasiliensis",
+"e": "Brazilian Vervain"
+},
+{
+"l": "Euphorbia marginata",
+"e": "Snow-on-the-mountain"
+},
+{
+"l": "Desmanthus illinoensis",
+"e": "Illinois Bundleflower"
+},
+{
+"l": "Salix babylonica",
+"e": "Weeping willow"
+},
+{
+"l": "Thelesperma filifolium",
+"e": "Greenthread"
+},
+{
+"l": "Erythrina herbacea",
+"e": "Cherokee Bean"
+},
+{
+"l": "Cornus unalaschkensis",
+"e": "Western Dwarf Dogwood"
+},
+{
+"l": "Eriogonum fasciculatum",
+"e": "California Buckwheat"
+},
+{
+"l": "Allium drummondii",
+"e": "Drummond's Onion"
+},
+{
+"l": "Arisaema dracontium",
+"e": "Green Dragon"
+},
+{
+"l": "Spartina pectinata",
+"e": "Prairie Cordgrass"
+},
+{
+"l": "Rhus integrifolia",
+"e": "Lemonade Berry"
+},
+{
+"l": "Centaurea americana",
+"e": "American basketflower"
+},
+{
+"l": "Nemophila phacelioides",
+"e": "Texas baby blue eyes"
+},
+{
+"l": "Sideroxylon lanuginosum",
+"e": "Gum bumelia"
+},
+{
+"l": "Prunus mexicana",
+"e": "Mexican Plum"
+},
+{
+"l": "Quercus ilex",
+"e": "Holm Oak"
+},
+{
+"l": "Ligustrum sinense",
+"e": "Chinese privet"
+},
+{
+"l": "Gentiana clausa",
+"e": "Bottle Gentian"
+},
+{
+"l": "Gentiana andrewsii",
+"e": "Closed Bottle Gentian"
+},
+{
+"l": "Thuidium delicatulum",
+"e": "Delicate Fern Moss"
+},
+{
+"l": "Pseudognaphalium microcephalum",
+"e": "Feltleaf Everlasting"
+},
+{
+"l": "Clethra alnifolia",
+"e": "Sweet Pepperbush"
+},
+{
+"l": "Sida abutifolia",
+"e": "Spreading sida"
+},
+{
+"l": "Smilax bona-nox",
+"e": "Saw Greenbrier"
+},
+{
+"l": "Fuscospora solandri",
+"e": "New Zealand black beech"
+},
+{
+"l": "Chylismia claviformis",
+"e": "Browneyes"
+},
+{
+"l": "Nicotiana glauca",
+"e": "Tree Tobacco"
+},
+{
+"l": "Polypodium glycyrrhiza",
+"e": "Licorice Fern"
+},
+{
+"l": "Sophora affinis",
+"e": "Eve's Necklace"
+},
+{
+"l": "Symphoricarpos orbiculatus",
+"e": "Coral Berry"
+},
+{
+"l": "Lobelia spicata",
+"e": "Pale-spiked Lobelia"
+},
+{
+"l": "Laurelia novae-zelandiae",
+"e": "Pukatea"
+},
+{
+"l": "Tolmiea menziesii",
+"e": "Youth on age"
+},
+{
+"l": "Verbena stricta",
+"e": "Hoary Vervain"
+},
+{
+"l": "Zinnia peruviana",
+"e": "Peruvian Zinnia"
+},
+{
+"l": "Symphyotrichum cordifolium",
+"e": "Common blue wood aster"
+},
+{
+"l": "Eriogonum latifolium",
+"e": "Seaside Buckwheat"
+},
+{
+"l": "Lysimachia ciliata",
+"e": "Fringed Loosestrife"
+},
+{
+"l": "Delphinium carolinianum",
+"e": "Wild Blue Larkspur"
+},
+{
+"l": "Heterotheca subaxillaris",
+"e": "Camphorweed"
+},
+{
+"l": "Heliotropium tenellum",
+"e": "Pasture Heliotrope"
+},
+{
+"l": "Tradescantia pallida",
+"e": "Purple Heart"
+},
+{
+"l": "Aralia californica",
+"e": "California Spikenard"
+},
+{
+"l": "Pyrus calleryana",
+"e": "Callery Pear"
+},
+{
+"l": "Taxus brevifolia",
+"e": "Pacific yew"
+},
+{
+"l": "Silene stellata",
+"e": "Starry Campion"
+},
+{
+"l": "Hydrophyllum capitatum",
+"e": "Ballhead Waterleaf"
+},
+{
+"l": "Picea mariana",
+"e": "Black Spruce"
+},
+{
+"l": "Ratibida columnifera",
+"e": "Upright Prairie Coneflower"
+},
+{
+"l": "Malacothamnus fasciculatus",
+"e": "Chaparral bush-mallow"
+},
+{
+"l": "Sorbus americana",
+"e": "American Mountain Ash"
+},
+{
+"l": "Centaurea cyanus",
+"e": "Cornflower"
+},
+{
+"l": "Clematis paniculata",
+"e": "Puawhananga"
+},
+{
+"l": "Cyathea medullaris",
+"e": "Black tree fern"
+},
+{
+"l": "Elymus canadensis",
+"e": "Canada Wild Rye"
+},
+{
+"l": "Blechnum spicant",
+"e": "Deer Fern"
+},
+{
+"l": "Juniperus ashei",
+"e": "Ashe Juniper"
+},
+{
+"l": "Rhododendron columbianum",
+"e": "Western Labrador Tea"
+},
+{
+"l": "Veronica officinalis",
+"e": "Heath Speedwell"
+},
+{
+"l": "Trillium cernuum",
+"e": "Nodding Trillium"
+},
+{
+"l": "Discaria toumatou",
+"e": "Matagouri"
+},
+{
+"l": "Myrsine australis",
+"e": "Red matipo"
+},
+{
+"l": "Sophora microphylla",
+"e": "Small-leaved kowhai"
+},
+{
+"l": "Rhododendron canadense",
+"e": "Rhodora"
+},
+{
+"l": "Pinus contorta contorta",
+"e": "Shore pine"
+},
+{
+"l": "Cynodon dactylon",
+"e": "Bermuda grass"
+},
+{
+"l": "Beilschmiedia tawa",
+"e": ""
+},
+{
+"l": "Physocarpus opulifolius",
+"e": "Common ninebark"
+},
+{
+"l": "Elaeocarpus hookerianus",
+"e": "Pokaka"
+},
+{
+"l": "Fallopia japonica",
+"e": "Japanese Knotweed"
+},
+{
+"l": "Raukaua simplex",
+"e": "Haumakaroa"
+},
+{
+"l": "Knightia excelsa",
+"e": "Rewarewa"
+},
+{
+"l": "Adenostoma fasciculatum",
+"e": "Chamise"
+},
+{
+"l": "Viola sempervirens",
+"e": "Redwood Violet"
+},
+{
+"l": "Washingtonia filifera",
+"e": "California Fan Palm"
+},
+{
+"l": "Delphinium carolinianum virescens",
+"e": "Prairie Larkspur"
+},
+{
+"l": "Cordyline indivisa",
+"e": "Mountain Cabbage Tree"
+},
+{
+"l": "Coprosma propinqua",
+"e": "Miki"
+},
+{
+"l": "Coprosma robusta",
+"e": "Karamu"
+},
+{
+"l": "Coprosma rotundifolia",
+"e": "Round Leaved Coprosma"
+},
+{
+"l": "Fragaria chiloensis",
+"e": "Beach strawberry"
+},
+{
+"l": "Coriaria arborea",
+"e": "Tree Tutu"
+},
+{
+"l": "Kindbergia oregana",
+"e": ""
+},
+{
+"l": "Picea abies",
+"e": "Norway spruce"
+},
+{
+"l": "Larix decidua",
+"e": "European larch"
+},
+{
+"l": "Ungnadia speciosa",
+"e": "Mexican buckeye"
+},
+{
+"l": "Cornus canadensis",
+"e": "Canadian bunchberry"
+},
+{
+"l": "Lycopodiella cernua",
+"e": "Staghorn clubmoss"
+},
+{
+"l": "Melicytus alpinus",
+"e": "Porcupine Shrub"
+},
+{
+"l": "Sibbaldiopsis tridentata",
+"e": "Three-toothed cinquefoil"
+},
+{
+"l": "Alectryon excelsus",
+"e": "Titoki"
+},
+{
+"l": "Trillium grandiflorum",
+"e": "Large White Trillium"
+},
+{
+"l": "Malvaviscus arboreus",
+"e": "Turk's Cap"
+},
+{
+"l": "Potentilla indica",
+"e": "Indian strawberry"
+},
+{
+"l": "Raphanus sativus",
+"e": "Wild Radish"
+},
+{
+"l": "Polystichum vestitum",
+"e": "Prickly Shield Fern"
+},
+{
+"l": "Aralia nudicaulis",
+"e": "Wild sarsaparilla"
+},
+{
+"l": "Eurybia macrophylla",
+"e": "Large-leaf Aster"
+},
+{
+"l": "Castilleja chromosa",
+"e": "Desert Paintbrush"
+},
+{
+"l": "Muehlenbeckia australis",
+"e": "Pohuehue"
+},
+{
+"l": "Metrosideros perforata",
+"e": ""
+},
+{
+"l": "Malva neglecta",
+"e": "Dwarf Mallow"
+},
+{
+"l": "Ripogonum scandens",
+"e": "Supplejack"
+},
+{
+"l": "Pholistoma auritum",
+"e": "Fiesta Flower"
+},
+{
+"l": "Parsonsia heterophylla",
+"e": "New Zealand jasmine"
+},
+{
+"l": "Cirsium andersonii",
+"e": "Anderson's thistle"
+},
+{
+"l": "Phormium cookianum",
+"e": "Mountain flax"
+},
+{
+"l": "Lycopodium volubile",
+"e": "Climbing Clubmoss"
+},
+{
+"l": "Lamium amplexicaule",
+"e": "Henbit Deadnettle"
+},
+{
+"l": "Verbena halei",
+"e": "Texas Vervain"
+},
+{
+"l": "Sanicula arctopoides",
+"e": "Footsteps of spring"
+},
+{
+"l": "Spiraea douglasii",
+"e": "Rose spiraea"
+},
+{
+"l": "Agalinis purpurea",
+"e": "Purple False Foxglove"
+},
+{
+"l": "Morinda citrifolia",
+"e": "Noni"
+},
+{
+"l": "Euphorbia peplus",
+"e": "Petty Spurge"
+},
+{
+"l": "Abies grandis",
+"e": "Grand Fir"
+},
+{
+"l": "Pteridium esculentum",
+"e": "Austral Bracken"
+},
+{
+"l": "Allium triquetrum",
+"e": "Three-cornered Leek"
+},
+{
+"l": "Collinsia heterophylla",
+"e": "Purple Chinese Houses"
+},
+{
+"l": "Calochortus pulchellus",
+"e": "Mount Diablo Fairy-Lantern"
+},
+{
+"l": "Echinocactus horizonthalonius",
+"e": "Devilshead"
+},
+{
+"l": "Clarkia rubicunda",
+"e": "Ruby chalice clarkia"
+},
+{
+"l": "Heteromeles arbutifolia",
+"e": "Toyon"
+},
+{
+"l": "Catalpa speciosa",
+"e": "Northern Catalpa"
+},
+{
+"l": "Acanthus mollis",
+"e": "Bear's breeches"
+},
+{
+"l": "Verbena urticifolia",
+"e": "White Vervain"
+},
+{
+"l": "Apocynum androsaemifolium",
+"e": "Spreading Dogbane"
+},
+{
+"l": "Lewisia rediviva",
+"e": "Oregon Bitterroot"
+},
+{
+"l": "Arctium lappa",
+"e": "Greater Burdock"
+},
+{
+"l": "Bellis perennis",
+"e": "English daisy",
+"t": "Koyungözü papatya",
+"h": "Çimlerde yaygın, alçak boylu papatya."
+},
+{
+"l": "Sequoia sempervirens",
+"e": "Coast Redwood"
+},
+{
+"l": "Hibiscus trionum",
+"e": "Flower of an Hour"
+},
+{
+"l": "Vitex agnus-castus",
+"e": "Lilac Chaste Tree"
+},
+{
+"l": "Chrysogonum virginianum",
+"e": "Green-and-gold"
+},
+{
+"l": "Ceanothus americanus",
+"e": "New Jersey Tea"
+},
+{
+"l": "Callirhoe pedata",
+"e": "Palmleaf winecup"
+},
+{
+"l": "Lycoris radiata",
+"e": "Red spider lily"
+},
+{
+"l": "Dioscorea villosa",
+"e": "Wild Yam"
+},
+{
+"l": "Spartium junceum",
+"e": "Spanish Broom"
+},
+{
+"l": "Ostrya virginiana",
+"e": "American hophornbeam"
+},
+{
+"l": "Solanum dulcamara",
+"e": "Bittersweet Nightshade"
+},
+{
+"l": "Eschscholzia californica",
+"e": "California Poppy"
+},
+{
+"l": "Lotus corniculatus",
+"e": "Common Bird's-foot Trefoil"
+},
+{
+"l": "Erythronium albidum",
+"e": "White Fawnlily"
+},
+{
+"l": "Viola hastata",
+"e": "Halberd Leaved Violet"
+},
+{
+"l": "Albizia julibrissin",
+"e": "Persian Silk Tree"
+},
+{
+"l": "Tagetes lunulata",
+"e": ""
+},
+{
+"l": "Lotus corniculatus corniculatus",
+"e": "Birdsfoot trefoil"
+},
+{
+"l": "Veronica persica",
+"e": "Bird's-eye speedwell"
+},
+{
+"l": "Symphyotrichum lateriflorum",
+"e": "Calico Aster"
+},
+{
+"l": "Cirsium texanum",
+"e": "Texas thistle"
+},
+{
+"l": "Aspidotis densa",
+"e": "Serpentine fern"
+},
+{
+"l": "Echinocactus texensis",
+"e": "Horse Crippler Cactus"
+},
+{
+"l": "Linum bienne",
+"e": "Pale Flax"
+},
+{
+"l": "Epilobium brachycarpum",
+"e": "Panicled willowherb"
+},
+{
+"l": "Fraxinus latifolia",
+"e": "Oregon Ash"
+},
+{
+"l": "Clarkia amoena",
+"e": "Farewell-to-spring"
+},
+{
+"l": "Cylindropuntia fulgida",
+"e": "Chain Fruit Cholla"
+},
+{
+"l": "Echinocereus reichenbachii",
+"e": "Lace cactus"
+},
+{
+"l": "Echinocereus stramineus",
+"e": "Strawberry Hedgehog Cactus"
+},
+{
+"l": "Persicaria lapathifolia",
+"e": "Pale Smartweed"
+},
+{
+"l": "Yucca arkansana",
+"e": "Arkansas Yucca"
+},
+{
+"l": "Yucca elata",
+"e": "Soaptree Yucca"
+},
+{
+"l": "Lunularia cruciata",
+"e": "Crescent-cup Liverwort"
+},
+{
+"l": "Alisma triviale",
+"e": "Northern Water Plantain"
+},
+{
+"l": "Ribes aureum",
+"e": "Golden currant"
+},
+{
+"l": "Cardamine diphylla",
+"e": "Broadleaf toothwort"
+},
+{
+"l": "Pseudotsuga menziesii menziesii",
+"e": "Coast Douglas-Fir"
+},
+{
+"l": "Silene vulgaris",
+"e": "Bladder campion"
+},
+{
+"l": "Symphytum officinale",
+"e": "Common Comfrey"
+},
+{
+"l": "Gaura parviflora",
+"e": "Lizard Tail Gaura"
+},
+{
+"l": "Cymbalaria muralis",
+"e": "Ivy-leaved Toadflax"
+},
+{
+"l": "Pinguicula vulgaris",
+"e": "Common Butterwort"
+},
+{
+"l": "Vitis californica",
+"e": "California wild grape"
+},
+{
+"l": "Potentilla norvegica",
+"e": "Rough Cinquefoil"
+},
+{
+"l": "Yucca treculeana",
+"e": "Spanish Dagger"
+},
+{
+"l": "Sedum acre",
+"e": "Biting Stonecrop"
+},
+{
+"l": "Sanguisorba minor",
+"e": "Salad Burnet"
+},
+{
+"l": "Hieracium albiflorum",
+"e": "White Hawkweed"
+},
+{
+"l": "Maianthemum dilatatum",
+"e": "Western Lily of the Valley"
+},
+{
+"l": "Veronica arvensis",
+"e": "Corn Speedwell"
+},
+{
+"l": "Veronica serpyllifolia",
+"e": "Thyme-leaved Speedwell"
+},
+{
+"l": "Geum rivale",
+"e": "Water avens"
+},
+{
+"l": "Prunus emarginata",
+"e": "Bitter cherry"
+},
+{
+"l": "Parentucellia viscosa",
+"e": "Yellow Bartsia"
+},
+{
+"l": "Nerium oleander",
+"e": "Common Oleander",
+"t": "Zakkum",
+"h": "Akdeniz'de yaygın, hep yeşil çalı.",
+"y": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+"yk": "poison"
+},
+{
+"l": "Chelidonium majus",
+"e": "Greater Celandine"
+},
+{
+"l": "Silene dioica",
+"e": "Red Campion"
+},
+{
+"l": "Viola arvensis",
+"e": "European Field Pansy"
+},
+{
+"l": "Populus alba",
+"e": "European white poplar"
+},
+{
+"l": "Carex grayi",
+"e": "Gray's Sedge"
+},
+{
+"l": "Euphorbia cyparissias",
+"e": "Cypress Spurge"
+},
+{
+"l": "Claytonia sibirica",
+"e": "Pink Purslane"
+},
+{
+"l": "Calycanthus occidentalis",
+"e": "California Sweetshrub"
+},
+{
+"l": "Urtica ferox",
+"e": "Tree Nettle"
+},
+{
+"l": "Cypripedium acaule",
+"e": "Pink Lady's Slipper"
+},
+{
+"l": "Taxus canadensis",
+"e": "Canada yew"
+},
+{
+"l": "Calochortus umbellatus",
+"e": "Oakland mariposa lily"
+},
+{
+"l": "Chlorogalum pomeridianum",
+"e": "Wavy-leafed Soap Plant"
+},
+{
+"l": "Taraxacum officinale",
+"e": "Common Dandelion",
+"t": "Karahindiba",
+"h": "Sarı çiçekli, kazık köklü yaygın bir yabani bitki.",
+"y": "Zehirsiz bitkiler listesinde, ama yol kenarından ya da ilaçlanmış yerden toplama.",
+"yk": "poison"
+},
+{
+"l": "Carpinus betulus",
+"e": "Hornbeam"
+},
+{
+"l": "Psorothamnus spinosus",
+"e": "Smoke Tree"
+},
+{
+"l": "Quercus marilandica",
+"e": "Blackjack Oak"
+},
+{
+"l": "Prunus spinosa",
+"e": "Blackthorn"
+},
+{
+"l": "Adiantum capillus-veneris",
+"e": "Black Maidenhair Fern"
+},
+{
+"l": "Primula veris",
+"e": "Cowslip"
+},
+{
+"l": "Asclepias quadrifolia",
+"e": "Four-leaved Milkweed"
+},
+{
+"l": "Claytonia perfoliata",
+"e": "Miner's Lettuce"
+},
+{
+"l": "Draba verna",
+"e": "Common Whitlowgrass"
+},
+{
+"l": "Arundo donax",
+"e": "Giant Reed"
+},
+{
+"l": "Myosotis sylvatica",
+"e": "Wood Forget-me-not"
+},
+{
+"l": "Helleborus foetidus",
+"e": "Stinking hellebore"
+},
+{
+"l": "Lamium maculatum",
+"e": "Spotted Deadnettle"
+},
+{
+"l": "Cardamine hirsuta",
+"e": "Hairy Bittercress"
+},
+{
+"l": "Glechoma hederacea",
+"e": "Ground Ivy"
+},
+{
+"l": "Helianthus annuus",
+"e": "Sunflower",
+"t": "Ayçiçeği",
+"h": "Bol güneş isteyen tek yıllık bitki."
+},
+{
+"l": "Anemone nemorosa",
+"e": "Wood Anemone"
+},
+{
+"l": "Vinca minor",
+"e": "Lesser Periwinkle"
+},
+{
+"l": "Conium maculatum",
+"e": "Poison Hemlock",
+"t": "Baldıran",
+"h": "Maydanozgillerden, yabani havuca benzetilip karıştırılan bitki.",
+"y": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut. Yabani havuç ve maydanoz sanılabilir.",
+"yk": "poison"
+},
+{
+"l": "Euonymus europaeus",
+"e": "Spindle Tree"
+},
+{
+"l": "Narcissus pseudonarcissus",
+"e": "Wild Daffodil"
+},
+{
+"l": "Lamium purpureum",
+"e": "Red Deadnettle"
+},
+{
+"l": "Croton setiger",
+"e": "Turkey Mullein"
+},
+{
+"l": "Spergularia rubra",
+"e": "Red Sand Spurrey"
+},
+{
+"l": "Datura stramonium",
+"e": "Jimson Weed"
+},
+{
+"l": "Cornus mas",
+"e": "Cornelian Cherry"
+},
+{
+"l": "Carex plantaginea",
+"e": "Plantain-leaved sedge"
+},
+{
+"l": "Microsorum pustulatum",
+"e": "Hound's Tongue Fern"
+},
+{
+"l": "Calyptocarpus vialis",
+"e": "Straggler daisy"
+},
+{
+"l": "Justicia americana",
+"e": "American Water-willow"
+},
+{
+"l": "Lamium album",
+"e": "White deadnettle"
+},
+{
+"l": "Equisetum scirpoides",
+"e": "Dwarf horsetail"
+},
+{
+"l": "Erodium cicutarium",
+"e": "Redstem Filaree"
+},
+{
+"l": "Linum rigidum",
+"e": "Yellow Flax"
+},
+{
+"l": "Rubus spectabilis",
+"e": "Salmonberry"
+},
+{
+"l": "Rosa canina",
+"e": "Dog-rose",
+"t": "Kuşburnu",
+"h": "Yabani gül, kırmızı meyveleriyle bilinir."
+},
+{
+"l": "Lunaria annua",
+"e": "Annual Honesty"
+},
+{
+"l": "Cynosurus echinatus",
+"e": "Bristly dogtail grass"
+},
+{
+"l": "Penstemon barbatus",
+"e": "Beardlip Penstemon"
+},
+{
+"l": "Phyllocladus alpinus",
+"e": "Mountain toatoa"
+},
+{
+"l": "Salvia lyrata",
+"e": "Lyre-leaf sage"
+},
+{
+"l": "Viola tricolor",
+"e": "Heartsease"
+},
+{
+"l": "Delonix regia",
+"e": "Flamboyant"
+},
+{
+"l": "Ageratina adenophora",
+"e": "Mexican devil"
+},
+{
+"l": "Hieracium aurantiacum",
+"e": "Fox-and-cubs"
+},
+{
+"l": "Opuntia ficus-indica",
+"e": "Mission Prickly-Pear",
+"t": "Dikenli incir (frenk inciri)",
+"h": "Yassı gövdeli kaktüs."
+},
+{
+"l": "Pinus coulteri",
+"e": "Coulter pine"
+},
+{
+"l": "Juglans regia",
+"e": "Persian Walnut"
+},
+{
+"l": "Verbascum virgatum",
+"e": "Wand Mullein"
+},
+{
+"l": "Salvia spathacea",
+"e": "Hummingbird Sage"
+},
+{
+"l": "Salvia apiana",
+"e": "White Sage"
+},
+{
+"l": "Trifolium repens",
+"e": "White Clover",
+"t": "Ak üçgül (yonca)",
+"h": "Çimlerde yaygın, beyaz çiçekli baklagil."
+},
+{
+"l": "Encelia californica",
+"e": "California Brittlebush"
+},
+{
+"l": "Tipularia discolor",
+"e": "Crane-Fly Orchid"
+},
+{
+"l": "Anemone hepatica",
+"e": "Liverleaf"
+},
+{
+"l": "Merremia dissecta",
+"e": "Alamo Vine"
+},
+{
+"l": "Blechnum filiforme",
+"e": "Thread Fern"
+},
+{
+"l": "Anemone canadensis",
+"e": "Meadow Anemone"
+},
+{
+"l": "Viburnum opulus",
+"e": "Guelder rose"
+},
+{
+"l": "Sherardia arvensis",
+"e": "Field Madder"
+},
+{
+"l": "Tanacetum vulgare",
+"e": "Tansy"
+},
+{
+"l": "Frangula alnus",
+"e": "Glossy Buckthorn"
+},
+{
+"l": "Eupatorium cannabinum",
+"e": "Hemp Agrimony"
+},
+{
+"l": "Yucca brevifolia",
+"e": "Joshua Tree"
+},
+{
+"l": "Tellima grandiflora",
+"e": "Fringe cups"
+},
+{
+"l": "Yucca baccata",
+"e": "Banana Yucca"
+},
+{
+"l": "Lapsana communis",
+"e": "Nipplewort"
+},
+{
+"l": "Chamerion angustifolium",
+"e": "Fireweed"
+},
+{
+"l": "Lychnis flos-cuculi",
+"e": "Ragged-Robin"
+},
+{
+"l": "Dipsacus fullonum",
+"e": "Fuller's Teasel"
+},
+{
+"l": "Ampelopsis brevipedunculata",
+"e": "Porcelain Berry"
+},
+{
+"l": "Zantedeschia aethiopica",
+"e": "Calla Lily",
+"t": "Gala çiçeği",
+"h": "Beyaz, huni biçimli çiçekli bitki. Nemli toprak sever."
+},
+{
+"l": "Scutellaria tuberosa",
+"e": "Blue skullcap"
+},
+{
+"l": "Tamarix ramosissima",
+"e": "Saltcedar"
+},
+{
+"l": "Gentianopsis crinita",
+"e": "Greater Fringed Gentian"
+},
+{
+"l": "Lygodesmia texana",
+"e": "Texas Skeleton Plant"
+},
+{
+"l": "Arctotheca calendula",
+"e": "Capeweed"
+},
+{
+"l": "Carpobrotus chilensis",
+"e": "Sea Fig"
+},
+{
+"l": "Anemone acutiloba",
+"e": "Sharp-lobed Hepatica"
+},
+{
+"l": "Adiantum jordanii",
+"e": "California Maidenhair Fern"
+},
+{
+"l": "Coprosma rhamnoides",
+"e": ""
+},
+{
+"l": "Alnus rubra",
+"e": "Red alder"
+},
+{
+"l": "Kniphofia uvaria",
+"e": "Red Hot Poker"
+},
+{
+"l": "Leptecophylla tameiameiae",
+"e": "Pukiawe"
+},
+{
+"l": "Tribulus terrestris",
+"e": "Puncture Vine"
+},
+{
+"l": "Cortaderia selloana",
+"e": "Pampas Grass"
+},
+{
+"l": "Phlox divaricata",
+"e": "Blue Phlox"
+},
+{
+"l": "Leucanthemum vulgare",
+"e": "Ox-eye Daisy",
+"t": "Çayır papatyası",
+"h": "Çayırlarda ve yol kenarlarında yetişen çok yıllık papatya."
+},
+{
+"l": "Ranunculus acris",
+"e": "Meadow buttercup"
+},
+{
+"l": "Euonymus fortunei",
+"e": "Wintercreeper"
+},
+{
+"l": "Trifolium incarnatum",
+"e": "Crimson clover"
+},
+{
+"l": "Impatiens capensis",
+"e": "Spotted touch-me-not"
+},
+{
+"l": "Epigaea repens",
+"e": "Trailing Arbutus"
+},
+{
+"l": "Impatiens glandulifera",
+"e": "Himalayan Balsam"
+},
+{
+"l": "Opuntia humifusa",
+"e": "Eastern Prickly Pear"
+},
+{
+"l": "Robinia pseudoacacia",
+"e": "Black Locust"
+},
+{
+"l": "Morus alba",
+"e": "White mulberry"
+},
+{
+"l": "Hydrophyllum virginianum",
+"e": "Virginia waterleaf"
+},
+{
+"l": "Ajuga reptans",
+"e": "Carpet Bugle"
+},
+{
+"l": "Arisaema triphyllum",
+"e": "Jack-in-the-Pulpit"
+},
+{
+"l": "Asclepias amplexicaulis",
+"e": "Clasping Milkweed"
+},
+{
+"l": "Asclepias syriaca",
+"e": "Common Milkweed"
+},
+{
+"l": "Asclepias tuberosa",
+"e": "Butterfly Milkweed"
+},
+{
+"l": "Capsella bursa-pastoris",
+"e": "Shepherd's Purse"
+},
+{
+"l": "Stachys sylvatica",
+"e": "Hedge Nettle"
+},
+{
+"l": "Ilex aquifolium",
+"e": "European holly",
+"t": "Çobanpüskülü",
+"h": "Dikenli yapraklı, kırmızı meyveli çalı.",
+"y": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+"yk": "poison"
+},
+{
+"l": "Barbarea vulgaris",
+"e": "Yellow Rocket"
+},
+{
+"l": "Hyacinthoides non-scripta",
+"e": "Bluebell"
+},
+{
+"l": "Desmodium canadense",
+"e": "Showy Tick-Trefoil"
+},
+{
+"l": "Primula vulgaris",
+"e": "Primrose"
+},
+{
+"l": "Iris foetidissima",
+"e": "Stinking Iris"
+},
+{
+"l": "Carya glabra",
+"e": "Pignut Hickory"
+},
+{
+"l": "Petasites frigidus palmatus",
+"e": "Western sweet coltsfoot"
+},
+{
+"l": "Pennisetum setaceum",
+"e": "Fountain grass"
+},
+{
+"l": "Anacamptis pyramidalis",
+"e": "Pyramidal orchid"
+},
+{
+"l": "Sceptridium multifidum",
+"e": "Leathery grapefern"
+},
+{
+"l": "Fraxinus excelsior",
+"e": "European ash"
+},
+{
+"l": "Asclepias linaria",
+"e": "Pineneedle Milkweed"
+},
+{
+"l": "Allium ursinum",
+"e": "Ramsons"
+},
+{
+"l": "Juncus effusus",
+"e": "Soft Rush"
+},
+{
+"l": "Ginkgo biloba",
+"e": "Gingko",
+"t": "Ginkgo",
+"h": "Yelpaze yapraklı ağaç."
+},
+{
+"l": "Malva sylvestris",
+"e": "Common Mallow"
+},
+{
+"l": "Persicaria maculosa",
+"e": "Spotted Lady's Thumb"
+},
+{
+"l": "Pycnanthemum virginianum",
+"e": "Virginia Mountain Mint"
+},
+{
+"l": "Echium vulgare",
+"e": "Viper's-bugloss"
+},
+{
+"l": "Acer campestre",
+"e": "Field maple"
+},
+{
+"l": "Zanthoxylum clava-herculis",
+"e": "Hercules' club"
+},
+{
+"l": "Calandrinia menziesii",
+"e": "Redmaids"
+},
+{
+"l": "Mimulus guttatus",
+"e": "Seep monkeyflower"
+},
+{
+"l": "Eryngium leavenworthii",
+"e": "Leavenworth's Eryngo"
+},
+{
+"l": "Geranium maculatum",
+"e": "Wild Geranium"
+},
+{
+"l": "Arundinaria gigantea",
+"e": "River Cane"
+},
+{
+"l": "Polypodium vulgare",
+"e": "Common polypody"
+},
+{
+"l": "Platanthera psycodes",
+"e": "Lesser Purple Fringed Orchid"
+},
+{
+"l": "Juniperus grandis",
+"e": "Sierra Juniper"
+},
+{
+"l": "Caltha palustris",
+"e": "Marsh-marigold"
+},
+{
+"l": "Castanea sativa",
+"e": "Sweet Chestnut"
+},
+{
+"l": "Lobelia cardinalis",
+"e": "Cardinal Flower"
+},
+{
+"l": "Guazuma ulmifolia",
+"e": ""
+},
+{
+"l": "Centaurium erythraea",
+"e": "Common Centaury"
+},
+{
+"l": "Lantana camara",
+"e": "Common lantana",
+"t": "Mine çalısı",
+"h": "Renk değiştiren çiçekli çalı.",
+"y": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+"yk": "poison"
+},
+{
+"l": "Caltha leptosepala",
+"e": "White Marsh Marigold"
+},
+{
+"l": "Lysimachia terrestris",
+"e": "Swamp Candles"
+},
+{
+"l": "Lindera benzoin",
+"e": "Common spicebush"
+},
+{
+"l": "Sagittaria latifolia",
+"e": "Broadleaf Arrowhead"
+},
+{
+"l": "Tsuga mertensiana",
+"e": "Mountain hemlock"
+},
+{
+"l": "Acer pensylvanicum",
+"e": "Striped Maple"
+},
+{
+"l": "Melissa officinalis",
+"e": "Lemon Balm"
+},
+{
+"l": "Vaccinium vitis-idaea",
+"e": "Lingonberry"
+},
+{
+"l": "Menispermum canadense",
+"e": "Moonseed"
+},
+{
+"l": "Ruellia strepens",
+"e": "Smooth Ruellia"
+},
+{
+"l": "Bidens frondosa",
+"e": "Devil's beggartick"
+},
+{
+"l": "Asarum canadense",
+"e": "Canada Wild Ginger"
+},
+{
+"l": "Chilopsis linearis",
+"e": "Desert Willow"
+},
+{
+"l": "Centaurea montana",
+"e": "Perennial Cornflower"
+},
+{
+"l": "Cynoglossum officinale",
+"e": "Hound's-tongue"
+},
+{
+"l": "Celastrus orbiculatus",
+"e": "Oriental Bittersweet"
+},
+{
+"l": "Dianthus armeria",
+"e": "Deptford Pink"
+},
+{
+"l": "Frasera speciosa",
+"e": "Monument Plant"
+},
+{
+"l": "Blechnum fluviatile",
+"e": "Kiwakiwa"
+},
+{
+"l": "Carnegiea gigantea",
+"e": "Saguaro Cactus"
+},
+{
+"l": "Sedum lanceolatum",
+"e": "Spearleaf stonecrop"
+},
+{
+"l": "Galinsoga parviflora",
+"e": "Gallant Soldier"
+},
+{
+"l": "Pinus mugo",
+"e": "Mugo Pine"
+},
+{
+"l": "Juniperus deppeana",
+"e": "Alligator Juniper"
+},
+{
+"l": "Gentiana calycosa",
+"e": "Mountain Bog Gentian"
+},
+{
+"l": "Picea rubens",
+"e": "Red Spruce"
+},
+{
+"l": "Vernonia baldwinii",
+"e": "Western Ironweed"
+},
+{
+"l": "Convallaria majalis",
+"e": "European Lily of the Valley",
+"t": "İnci çiçeği",
+"h": "Beyaz çan çiçekli, gölge seven bitki.",
+"y": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+"yk": "poison"
+},
+{
+"l": "Conocephalum conicum",
+"e": "Great scented liverwort"
+},
+{
+"l": "Piper excelsum excelsum",
+"e": ""
+},
+{
+"l": "Marchantia polymorpha",
+"e": "Umbrella Liverwort"
+},
+{
+"l": "Phalaris aquatica",
+"e": "Harding grass"
+},
+{
+"l": "Silphium terebinthinaceum",
+"e": "Prairie Dock"
+},
+{
+"l": "Evolvulus alsinoides",
+"e": "Tropical speedwell"
+},
+{
+"l": "Blechnum discolor",
+"e": "Crown Fern"
+},
+{
+"l": "Rumex obtusifolius",
+"e": "Broad-leaved Dock"
+},
+{
+"l": "Ranunculus repens",
+"e": "Creeping Buttercup"
+},
+{
+"l": "Pinus taeda",
+"e": "Loblolly pine"
+},
+{
+"l": "Spiraea alba",
+"e": "Meadowsweet"
+},
+{
+"l": "Castilleja exserta",
+"e": "Purple Owl's Clover"
+},
+{
+"l": "Eysenhardtia texana",
+"e": "Texas Kidneywood"
+},
+{
+"l": "Andropogon gerardii",
+"e": "Big Bluestem"
+},
+{
+"l": "Aquilegia formosa",
+"e": "Western Columbine"
+},
+{
+"l": "Ferocactus hamatacanthus",
+"e": "Turk's Head"
+},
+{
+"l": "Ferocactus wislizeni",
+"e": "Fishhook barrel cactus"
+},
+{
+"l": "Silphium laciniatum",
+"e": "Compass Plant"
+},
+{
+"l": "Verbena officinalis",
+"e": "Common Vervain"
+},
+{
+"l": "Thuja plicata",
+"e": "Western Redcedar"
+},
+{
+"l": "Tsuga heterophylla",
+"e": "Western hemlock"
+},
+{
+"l": "Pseudotsuga menziesii",
+"e": "Common Douglas-fir"
+},
+{
+"l": "Acer circinatum",
+"e": "Vine maple"
+},
+{
+"l": "Silybum marianum",
+"e": "Milk Thistle"
+},
+{
+"l": "Convolvulus equitans",
+"e": "Texas bindweed"
+},
+{
+"l": "Geum urbanum",
+"e": "Wood Avens"
+},
+{
+"l": "Milla biflora",
+"e": "Mexican Star"
+},
+{
+"l": "Tigridia pavonia",
+"e": "Peacock Flower"
+},
+{
+"l": "Dahlia coccinea",
+"e": "Red Dahlia"
+},
+{
+"l": "Rosa californica",
+"e": "California Wild Rose"
+},
+{
+"l": "Lythrum alatum",
+"e": "Winged Loosestrife"
+},
+{
+"l": "Loeselia mexicana",
+"e": "Mexican False Calico"
+},
+{
+"l": "Marrubium vulgare",
+"e": "White horehound"
+},
+{
+"l": "Erigeron annuus",
+"e": "Annual Fleabane"
+},
+{
+"l": "Asplenium platyneuron",
+"e": "Ebony Spleenwort"
+},
+{
+"l": "Vaccinium uliginosum",
+"e": "Bog bilberry"
+},
+{
+"l": "Picea sitchensis",
+"e": "Sitka Spruce"
+},
+{
+"l": "Parathelypteris noveboracensis",
+"e": "New York fern"
+},
+{
+"l": "Myosotis latifolia",
+"e": "Broadleaf forget-me-not"
+},
+{
+"l": "Senecio triangularis",
+"e": "Arrowleaf Senecio"
+},
+{
+"l": "Vaccinium ovatum",
+"e": "Evergreen Huckleberry"
+},
+{
+"l": "Viola odorata",
+"e": "Sweet violet"
+},
+{
+"l": "Phegopteris connectilis",
+"e": "Long beech fern"
+},
+{
+"l": "Stenaria nigricans",
+"e": "Diamond-flowers"
+},
+{
+"l": "Pinus lambertiana",
+"e": "Sugar Pine"
+},
+{
+"l": "Diphasiastrum digitatum",
+"e": "Fan clubmoss"
+},
+{
+"l": "Antigonon leptopus",
+"e": "Coral Bells"
+},
+{
+"l": "Pilea pumila",
+"e": "Canada Clearweed"
+},
+{
+"l": "Chylismia brevipes",
+"e": "Yellow Cups"
+},
+{
+"l": "Ferocactus pilosus",
+"e": ""
+},
+{
+"l": "Iva annua",
+"e": "Sumpweed"
+},
+{
+"l": "Lithophragma heterophyllum",
+"e": "Hillside woodland star"
+},
+{
+"l": "Euphorbia pulcherrima",
+"e": "Poinsettia",
+"t": "Atatürk çiçeği",
+"h": "Kışın kızaran yapraklarıyla bilinen ev bitkisi. Aydınlık yer ister.",
+"y": "Zehirsiz sayılıyor ama tahriş edebilir. Yeme.",
+"yk": "poison"
+},
+{
+"l": "Solidago bicolor",
+"e": "Silverrod"
+},
+{
+"l": "Cypripedium parviflorum",
+"e": "Lesser Yellow Lady's Slipper"
+},
+{
+"l": "Fraxinus americana",
+"e": "White Ash"
+},
+{
+"l": "Epifagus virginiana",
+"e": "Beechdrops"
+},
+{
+"l": "Adiantum pedatum",
+"e": "Northern maidenhair fern"
+},
+{
+"l": "Alnus rhombifolia",
+"e": "White alder"
+},
+{
+"l": "Circaea alpina",
+"e": "Alpine Enchanter's-nightshade"
+},
+{
+"l": "Hexastylis arifolia",
+"e": "Little brown jug"
+},
+{
+"l": "Pinus ponderosa",
+"e": "Ponderosa pine"
+},
+{
+"l": "Heliopsis helianthoides",
+"e": "False Sunflower"
+},
+{
+"l": "Ceanothus prostratus",
+"e": "Mahala mat"
+},
+{
+"l": "Epipactis gigantea",
+"e": "Stream Orchid"
+},
+{
+"l": "Viola rotundifolia",
+"e": "Round-leaved Violet"
+},
+{
+"l": "Chimaphila maculata",
+"e": "Spotted Wintergreen"
+},
+{
+"l": "Leonurus cardiaca",
+"e": "Motherwort"
+},
+{
+"l": "Rhus lanceolata",
+"e": "Prairie flameleaf sumac"
+},
+{
+"l": "Erigenia bulbosa",
+"e": "Harbinger of spring"
+},
+{
+"l": "Osmorhiza longistylis",
+"e": "Aniseroot"
+},
+{
+"l": "Cercis canadensis",
+"e": "Eastern Redbud"
+},
+{
+"l": "Platanthera dilatata leucostachys",
+"e": "Sierra Bog Orchid"
+},
+{
+"l": "Capsicum annuum",
+"e": "Chili Peppers",
+"t": "Biber",
+"h": "Patlıcangillerden, sıcak seven sebze. Düzenli ama yaprağı ıslatmadan sulanır."
+},
+{
+"l": "Nuphar variegata",
+"e": "Variegated Pond-lily"
+},
+{
+"l": "Osmundastrum cinnamomeum",
+"e": "Cinnamon Fern"
+},
+{
+"l": "Spinulum annotinum",
+"e": "Stiff Clubmoss"
+},
+{
+"l": "Gaura lindheimeri",
+"e": "Lindheimer's beeblossom"
+},
+{
+"l": "Corylus americana",
+"e": "American Hazelnut"
+},
+{
+"l": "Gaura suffulta",
+"e": "Roadside Gaura"
+},
+{
+"l": "Micranthes virginiensis",
+"e": "Virginia Saxifrage"
+},
+{
+"l": "Persicaria sagittata",
+"e": "Arrowleaf Tearthumb"
+},
+{
+"l": "Elymus virginicus",
+"e": "Virginia Wildrye"
+},
+{
+"l": "Lysichiton americanus",
+"e": "Western Skunk Cabbage"
+},
+{
+"l": "Cytisus scoparius",
+"e": "Scots Broom"
+},
+{
+"l": "Calochortus amabilis",
+"e": "Diogenes' lantern"
+},
+{
+"l": "Taraxacum officinale officinale",
+"e": ""
+},
+{
+"l": "Glottidium vesicarium",
+"e": "Bladder Pod"
+},
+{
+"l": "Penstemon centranthifolius",
+"e": "Scarlet Bugler"
+},
+{
+"l": "Centaurea solstitialis",
+"e": "Yellow Starthistle"
+},
+{
+"l": "Lupinus succulentus",
+"e": "Arroyo Lupine"
+},
+{
+"l": "Castilleja foliolosa",
+"e": "Woolly Indian Paintbrush"
+},
+{
+"l": "Medicago polymorpha",
+"e": "Bur clover"
+},
+{
+"l": "Hedera helix",
+"e": "English Ivy",
+"t": "Duvar sarmaşığı",
+"h": "Duvarlara tutunan, gölgeye dayanıklı sarmaşık."
+},
+{
+"l": "Leptopteris superba",
+"e": "Prince of Wales fern"
+},
+{
+"l": "Lemna minor",
+"e": "Common Duckweed"
+},
+{
+"l": "Conopholis americana",
+"e": "Bear Corn"
+},
+{
+"l": "Prosthechea cochleata",
+"e": ""
+},
+{
+"l": "Aloe vera",
+"e": "Aloe vera",
+"t": "Aloe vera",
+"h": "Az su isteyen etli yapraklı bitki. Toprağı tamamen kuruyunca sula, bol ışık ver."
+},
+{
+"l": "Lithospermum canescens",
+"e": "Hoary Puccoon"
+},
+{
+"l": "Mertensia paniculata",
+"e": "Tall Bluebell"
+},
+{
+"l": "Phytolacca americana",
+"e": "American Pokeweed"
+},
+{
+"l": "Quercus durata",
+"e": "Leather Oak"
+},
+{
+"l": "Navarretia squarrosa",
+"e": "Skunkweed"
+},
+{
+"l": "Rhamnus cathartica",
+"e": "Common Buckthorn"
+},
+{
+"l": "Acacia farnesiana",
+"e": "Sweet Acacia"
+},
+{
+"l": "Hesperis matronalis",
+"e": "Dames Rocket"
+},
+{
+"l": "Echinocystis lobata",
+"e": "Wild Cucumber"
+},
+{
+"l": "Crassula ovata",
+"e": "Jade plant",
+"t": "Para ağacı (Crassula)",
+"h": "Etli yapraklı ev bitkisi. Seyrek sula, bol ışık ver.",
+"y": "Zehirsiz bitkiler listesinde, ama yenen bir bitki değil.",
+"yk": "poison"
+},
+{
+"l": "Nepeta cataria",
+"e": "Catnip"
+},
+{
+"l": "Oenothera speciosa",
+"e": "Pinkladies"
+},
+{
+"l": "Echinacea purpurea",
+"e": "Purple Coneflower"
+},
+{
+"l": "Lomatium dasycarpum",
+"e": "Woollyfruit Desertparsley"
+},
+{
+"l": "Hydrangea arborescens",
+"e": "Wild hydrangea"
+},
+{
+"l": "Lomatium utriculatum",
+"e": "Foothill desert-parsley"
+},
+{
+"l": "Krameria lanceolata",
+"e": "Prairie Bur"
+},
+{
+"l": "Leucaena leucocephala",
+"e": "White leadtree"
+},
+{
+"l": "Tephrosia virginiana",
+"e": "Goat's Rue"
+},
+{
+"l": "Scandix pecten-veneris",
+"e": "Shepherd's-needle"
+},
+{
+"l": "Torilis arvensis",
+"e": "Common Hedge Parsley"
+},
+{
+"l": "Smilax herbacea",
+"e": "Smooth Carrionflower"
+},
+{
+"l": "Asclepias fascicularis",
+"e": "Narrowleaf Milkweed"
+},
+{
+"l": "Entelea arborescens",
+"e": "Whau"
+},
+{
+"l": "Symphyotrichum chilense",
+"e": "Pacific Aster"
+},
+{
+"l": "Oxalis corniculata",
+"e": "Creeping Woodsorrel"
+},
+{
+"l": "Oxalis pes-caprae",
+"e": "Bermuda Buttercup"
+},
+{
+"l": "Viburnum acerifolium",
+"e": "Maple-leaf viburnum"
+},
+{
+"l": "Typha latifolia",
+"e": "Common Cattail"
+},
+{
+"l": "Liatris pycnostachya",
+"e": "Prairie Blazing Star"
+},
+{
+"l": "Aloysia gratissima",
+"e": "Whitebrush"
+},
+{
+"l": "Dichromanthus cinnabarinus",
+"e": "Scarlet Lady's Tresses"
+},
+{
+"l": "Calocedrus decurrens",
+"e": "California incense cedar"
+},
+{
+"l": "Ludwigia alternifolia",
+"e": "Seedbox"
+},
+{
+"l": "Taxus baccata",
+"e": "Common yew"
+},
+{
+"l": "Ipomoea pandurata",
+"e": "Wild Potato Vine"
+},
+{
+"l": "Iris versicolor",
+"e": "Blue Flag"
+},
+{
+"l": "Plantago erecta",
+"e": "Dot-seed Plantain"
+},
+{
+"l": "Tsuga canadensis",
+"e": "Eastern hemlock"
+},
+{
+"l": "Eryngium yuccifolium",
+"e": "Rattlesnake Master"
+},
+{
+"l": "Diodia virginiana",
+"e": "Buttonweed"
+},
+{
+"l": "Berberis repens",
+"e": "Creeping mahonia"
+},
+{
+"l": "Rubus fruticosus",
+"e": "European Bramble Complex"
+},
+{
+"l": "Allium tricoccum",
+"e": "Small White Leek"
+},
+{
+"l": "Simmondsia chinensis",
+"e": "Jojoba"
+},
+{
+"l": "Solanum douglasii",
+"e": "Greenspot nightshade"
+},
+{
+"l": "Lupinus perennis",
+"e": "Wild Lupine"
+},
+{
+"l": "Grindelia camporum",
+"e": "Great Valley gumweed"
+},
+{
+"l": "Polypodium californicum",
+"e": "California Polypody"
+},
+{
+"l": "Hemizonia congesta",
+"e": "Hayfield Tarweed"
+},
+{
+"l": "Strophostyles helvola",
+"e": "Trailing Fuzzy-bean"
+},
+{
+"l": "Parietaria judaica",
+"e": "Spreading pellitory"
+},
+{
+"l": "Linanthus californicus",
+"e": "Prickly Phlox"
+},
+{
+"l": "Madia elegans",
+"e": "Common Madia"
+},
+{
+"l": "Mycelis muralis",
+"e": "Wall Lettuce"
+},
+{
+"l": "Agalinis heterophylla",
+"e": "Prairie False Foxglove"
+},
+{
+"l": "Othocallis siberica",
+"e": "Siberian Squill"
+},
+{
+"l": "Monstera deliciosa",
+"e": "Swiss Cheese Plant",
+"t": "Deve tabanı",
+"h": "Dolaylı ışık seven tırmanıcı ev bitkisi. Toprağın üstü kuruyunca sula."
+},
+{
+"l": "Pedicularis semibarbata",
+"e": "Pinewoods lousewort"
+},
+{
+"l": "Sidalcea malviflora",
+"e": "Dwarf Checkermallow"
+},
+{
+"l": "Wyethia glabra",
+"e": "Smooth mule-ears"
+},
+{
+"l": "Fuchsia magellanica",
+"e": "Hardy Fuchsia"
+},
+{
+"l": "Lobularia maritima",
+"e": "Sweet Alyssum"
+},
+{
+"l": "Croton monanthogynus",
+"e": "Prairie Tea"
+},
+{
+"l": "Berberis trifoliolata",
+"e": "Agarita"
+},
+{
+"l": "Dalea purpurea",
+"e": "Purple Prairie Clover"
+},
+{
+"l": "Sesuvium portulacastrum",
+"e": "Sea Purslane"
+},
+{
+"l": "Elymus hystrix",
+"e": "Bottlebrush Grass"
+},
+{
+"l": "Cuscuta californica",
+"e": "Chaparral Dodder"
+},
+{
+"l": "Acer negundo",
+"e": "Box Elder"
+},
+{
+"l": "Geranium robertianum",
+"e": "Herb Robert"
+},
+{
+"l": "Ammophila breviligulata",
+"e": "American Beachgrass"
+},
+{
+"l": "Alisma subcordatum",
+"e": "American Water Plantain"
+},
+{
+"l": "Yucca filamentosa",
+"e": "Common Yucca"
+},
+{
+"l": "Equisetum telmateia",
+"e": "Giant Horsetail"
+},
+{
+"l": "Equisetum telmateia braunii",
+"e": "Giant horsetail"
+},
+{
+"l": "Potentilla simplex",
+"e": "Common Cinquefoil"
+},
+{
+"l": "Croton capitatus",
+"e": "Wooly Croton"
+},
+{
+"l": "Penstemon cobaea",
+"e": "Cobaea beardtongue"
+},
+{
+"l": "Rhus ovata",
+"e": "Sugar Bush"
+},
+{
+"l": "Acmispon americanus",
+"e": "Spanish clover"
+},
+{
+"l": "Mimulus aurantiacus",
+"e": "Orange bush monkeyflower"
+},
+{
+"l": "Malosma laurina",
+"e": "Laurel Sumac"
+},
+{
+"l": "Medicago lupulina",
+"e": "Black Medick"
+},
+{
+"l": "Cocos nucifera",
+"e": "Coconut Palm"
+},
+{
+"l": "Mangifera indica",
+"e": "Indian Mango"
+},
+{
+"l": "Melilotus indicus",
+"e": "Annual yellow sweetclover"
+},
+{
+"l": "Schizachyrium scoparium",
+"e": "Little Bluestem"
+},
+{
+"l": "Trichostema lanatum",
+"e": "Woolly Bluecurls"
+},
+{
+"l": "Pickeringia montana",
+"e": "Chaparral pea"
+},
+{
+"l": "Sorghastrum nutans",
+"e": "Indiangrass"
+},
+{
+"l": "Colocasia esculenta",
+"e": "Taro"
+},
+{
+"l": "Trifolium campestre",
+"e": "Hop Trefoil"
+},
+{
+"l": "Trifolium hirtum",
+"e": "Rose Clover"
+},
+{
+"l": "Baptisia alba",
+"e": "White Wild Indigo"
+},
+{
+"l": "Erodium botrys",
+"e": "Long-beaked Stork's Bill"
+},
+{
+"l": "Erodium moschatum",
+"e": "Musky Storksbill"
+},
+{
+"l": "Eriodictyon californicum",
+"e": "Yerba Santa"
+},
+{
+"l": "Phoradendron tomentosum",
+"e": "Christmas Mistletoe"
+},
+{
+"l": "Mentha pulegium",
+"e": "Pennyroyal"
+},
+{
+"l": "Salvia azurea",
+"e": "Giant Blue Sage"
+},
+{
+"l": "Leucobryum glaucum",
+"e": "Pincushion Moss"
+},
+{
+"l": "Pinus contorta",
+"e": "Lodgepole Pine"
+},
+{
+"l": "Lilium pardalinum",
+"e": "Leopard Lily"
+},
+{
+"l": "Lilium canadense",
+"e": "Canada lily"
+},
+{
+"l": "Aesculus pavia",
+"e": "Red Buckeye"
+},
+{
+"l": "Momordica charantia",
+"e": "Bitter Melon"
+},
+{
+"l": "Dicentra canadensis",
+"e": "Squirrel Corn"
+},
+{
+"l": "Cichorium intybus",
+"e": "Chicory"
+},
+{
+"l": "Myoporum laetum",
+"e": "Ngaio"
+},
+{
+"l": "Orobanche uniflora",
+"e": "Naked broomrape"
+},
+{
+"l": "Briza maxima",
+"e": "Big Quaking Grass"
+},
+{
+"l": "Erechtites hieraciifolius",
+"e": "Fireweed"
+},
+{
+"l": "Antirrhinum majus",
+"e": "Snapdragon"
+},
+{
+"l": "Briza minor",
+"e": "Little quaking-grass"
+},
+{
+"l": "Phacelia californica",
+"e": "California phacelia"
+},
+{
+"l": "Oxalis oregana",
+"e": "Redwood-sorrel"
+},
+{
+"l": "Collinsonia canadensis",
+"e": "Citronella horse balm"
+},
+{
+"l": "Thalictrum dioicum",
+"e": "Early meadow-rue"
+},
+{
+"l": "Dodonaea viscosa",
+"e": "Akeake"
+},
+{
+"l": "Scoliopus bigelovii",
+"e": "California fetid adderstongue"
+},
+{
+"l": "Pedicularis canadensis",
+"e": "Canadian Wood Betony"
+},
+{
+"l": "Gaultheria hispidula",
+"e": "Creeping Snowberry"
+},
+{
+"l": "Phleum pratense",
+"e": "Timothy"
+},
+{
+"l": "Quercus rubra",
+"e": "Northern Red Oak"
+},
+{
+"l": "Quercus velutina",
+"e": "Black Oak"
+},
+{
+"l": "Quercus douglasii",
+"e": "Blue Oak"
+},
+{
+"l": "Rosmarinus officinalis",
+"e": "Rosemary",
+"t": "Biberiye",
+"h": "Güneş seven, az su isteyen kokulu çalı."
+},
+{
+"l": "Quercus virginiana",
+"e": "Southern Live Oak"
+},
+{
+"l": "Mammillaria dioica",
+"e": "Fish Hook Cactus"
+},
+{
+"l": "Celtis laevigata",
+"e": "Southern Hackberry"
+},
+{
+"l": "Enemion biternatum",
+"e": "False Rue Anemone"
+},
+{
+"l": "Oxalis violacea",
+"e": "Violet Woodsorrel"
+},
+{
+"l": "Hypoxis hirsuta",
+"e": "Yellow Star Grass"
+},
+{
+"l": "Delphinium tricorne",
+"e": "Dwarf Larkspur"
+},
+{
+"l": "Viburnum rufidulum",
+"e": "Rusty blackhaw"
+},
+{
+"l": "Sabal minor",
+"e": "Dwarf Palmetto"
+},
+{
+"l": "Pellaea mucronata",
+"e": "Bird's Foot Cliffbrake"
+},
+{
+"l": "Angelica atropurpurea",
+"e": "Purplestem Angelica"
+},
+{
+"l": "Stillingia texana",
+"e": "Texas Stillingia"
+},
+{
+"l": "Euphorbia corollata",
+"e": "Flowering Spurge"
+},
+{
+"l": "Physocarpus capitatus",
+"e": "Pacific ninebark"
+},
+{
+"l": "Prunus ilicifolia",
+"e": "Hollyleaf Cherry"
+},
+{
+"l": "Verbascum thapsus",
+"e": "Common Mullein"
+},
+{
+"l": "Euthamia graminifolia",
+"e": "Flat-topped Goldenrod"
+},
+{
+"l": "Ebenopsis ebano",
+"e": "Texas Ebony"
+},
+{
+"l": "Lavandula stoechas",
+"e": "French lavender",
+"t": "Karabaş otu",
+"h": "Lavantagillerden, kuru ve güneşli yer seven çalı."
+},
+{
+"l": "Monarda citriodora",
+"e": "Lemon Beebalm"
+},
+{
+"l": "Hibiscus laevis",
+"e": "Halberd-leaf Rosemallow"
+},
+{
+"l": "Ailanthus altissima",
+"e": "Tree of Heaven"
+},
+{
+"l": "Lobelia kalmii",
+"e": "Bog Lobelia"
+},
+{
+"l": "Centranthus ruber",
+"e": "Red Valerian"
+},
+{
+"l": "Silene virginica",
+"e": "Fire Pink"
+},
+{
+"l": "Leucopogon fasciculatus",
+"e": "Mingimingi"
+},
+{
+"l": "Prunus laurocerasus",
+"e": "Cherry laurel"
+},
+{
+"l": "Iris pseudacorus",
+"e": "Yellow Flag"
+},
+{
+"l": "Agave americana",
+"e": "Century Plant"
+},
+{
+"l": "Boehmeria cylindrica",
+"e": "False Nettle"
+},
+{
+"l": "Cercis canadensis texensis",
+"e": "Texas redbud"
+},
+{
+"l": "Blechnum novae-zelandiae",
+"e": "Kiokio"
+},
+{
+"l": "Vicia villosa",
+"e": "Hairy Vetch"
+},
+{
+"l": "Cordyline australis",
+"e": "New Zealand cabbage tree"
+},
+{
+"l": "Myosotis scorpioides",
+"e": "Water Forget-me-not"
+},
+{
+"l": "Sarracenia flava",
+"e": "Yellow Pitcher Plant"
+},
+{
+"l": "Pinus palustris",
+"e": "Longleaf Pine"
+},
+{
+"l": "Neomyrtus pedunculata",
+"e": ""
+},
+{
+"l": "Cynoglossum grande",
+"e": "Pacific Hound's Tongue"
+},
+{
+"l": "Strelitzia reginae",
+"e": "Bird of Paradise Flower",
+"t": "Cennet kuşu çiçeği",
+"h": "Turuncu-mavi çiçekli, sıcak iklim bitkisi."
+},
+{
+"l": "background",
+"e": ""
+}
+]

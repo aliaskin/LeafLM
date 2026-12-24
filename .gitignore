@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env*
+*.db
+.venv/
+node_modules/
+veri/
+ml/cikti/
+.vercel
+.pytest_cache/
+.ruff_cache/

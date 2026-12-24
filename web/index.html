@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Leaf LM</title>
+<meta name="description" content="Bitkiyi kameradan tanıyan, yaprağındaki hastalığı söyleyen uygulama.">
+<meta name="theme-color" content="#12261b">
+<link rel="icon" href="img/simge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ust">
+  <a class="marka" href="./"><img src="img/simge.svg" alt="" width="26" height="26">Leaf LM</a>
+  <button class="yalin" id="hakkindaAc" type="button">Neyi tanır?</button>
+</header>
+<main>
+  <section class="sahne" id="sahne" aria-label="Görüntü">
+    <video id="video" playsinline muted hidden></video>
+    <canvas id="tuval" hidden></canvas>
+    <div class="cerceve" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="etiket" id="canliEtiket" hidden></p>
+    <div class="bos" id="bos">
+      <h1>Bitkiyi göster, ne olduğunu söyleyeyim.</h1>
+      <p id="yukleme" role="status">Modeller yükleniyor…</p>
+      <progress id="cubuk" max="100" value="0" aria-label="Yükleme"></progress>
+    </div>
+  </section>
+  <section class="panel">
+    <div class="dugmeler">
+      <button class="ana" id="kamera" type="button" disabled>Kamerayı aç</button>
+      <button id="yukle" type="button" disabled>Fotoğraf yükle</button>
+      <button id="cevir" type="button" hidden aria-label="Ön ve arka kamera arasında geç">Çevir</button>
+      <input id="dosya" type="file" accept="image/*" hidden>
+    </div>
+    <article class="sonuc" id="sonuc" aria-live="polite" hidden>
+      <p class="guven" id="guven"></p>
+      <h2 id="ad"></h2>
+      <p class="latince" id="latince"></p>
+      <p class="karar" id="karar"></p>
+      <button class="ana" id="daha" type="button" aria-expanded="false" aria-controls="ayrinti">Daha fazla bilgi al</button>
+      <div id="ayrinti" hidden></div>
+      <div class="dogru" id="dogru">
+        <span>Bu doğru mu?</span>
+        <button type="button" id="evet">Evet</button>
+        <button type="button" id="hayir">Hayır</button>
+      </div>
+    </article>
+    <div class="ornekler" id="orneklerKutu">
+      <h3>Örnek fotoğrafla dene</h3>
+      <div id="ornekler"></div>
+    </div>
+    <button class="yalin" id="ogretAc" type="button" disabled>Yeni bitki öğret</button>
+  </section>
+</main>
+<dialog id="ogretPencere">
+  <form method="dialog" id="ogretForm">
+    <h2 id="ogretBaslik">Yeni bitki öğret</h2>
+    <p id="ogretMetin"></p>
+    <label for="ogretAd">Bitkinin adı</label>
+    <input id="ogretAd" list="adlar" autocomplete="off" maxlength="60" required placeholder="Maydanoz">
+    <datalist id="adlar"></datalist>
+    <p class="durum" id="ogretDurum" role="status"></p>
+    <div class="dugmeler"><button class="ana" id="ogretBaslat" value="tamam">Öğret</button><button type="button" id="ogretKapat">Vazgeç</button></div>
+    <div id="ogretilenler"></div>
+  </form>
+</dialog>
+<dialog id="hakkinda"><div id="hakkindaIc"></div><form method="dialog"><button class="ana">Kapat</button></form></dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

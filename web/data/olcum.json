@@ -1,0 +1,43 @@
+{
+ "lab": {
+  "dogruluk": 0.9682,
+  "adet": 1100
+ },
+ "saha": {
+  "dogruluk": 0.678,
+  "adet": 236
+ },
+ "lab_urun": {
+  "dogruluk": 0.9964,
+  "adet": 1100
+ },
+ "saha_urun": {
+  "dogruluk": 0.839,
+  "adet": 236
+ },
+ "yaprak_degil": {
+  "dogruluk": 0.97,
+  "adet": 200
+ },
+ "uygulama_saha": {
+  "n": 236,
+  "yaprak": 187,
+  "urunD": 175,
+  "durum": 166,
+  "durumD": 129,
+  "tur": 16,
+  "b": 33,
+  "saglikYanlis": 0
+ },
+ "uygulama_lab": {
+  "n": 1100,
+  "yaprak": 1080,
+  "urunD": 1077,
+  "durum": 984,
+  "durumD": 969,
+  "tur": 4,
+  "b": 16,
+  "saglikYanlis": 0
+ },
+ "model_bayt": 11270933
+}
