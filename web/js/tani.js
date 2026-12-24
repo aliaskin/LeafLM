@@ -127,7 +127,7 @@ export function dogruluk() {
     cubuk: [{ oran: o.lab.dogruluk, ad: "Laboratuvar fotoğrafı", alt: `${sayi(o.lab.adet)} fotoğraf, düz zeminde tek yaprak (PlantVillage)` },
       { oran: o.saha.dogruluk, ad: "Gerçek ortam fotoğrafı", alt: `${sayi(o.saha.adet)} fotoğraf, internetten toplanmış (PlantDoc)` }],
     nokta: u && { dogru: u.durumD, yanlis: u.durum - u.durumD, sessiz: u.n - u.durum,
-      metin: `Aynı ${sayi(u.n)} gerçek ortam fotoğrafını uygulamaya verdik. ${sayi(u.durum)} tanesinde bir durum söyledi, bunların ${sayi(u.durumD)} tanesi doğruydu. Kalanında emin olmadığını belirtti.` },
+      metin: `Aynı ${sayi(u.n)} gerçek ortam fotoğrafını uygulamaya verdik. ${sayi(u.durum)} tanesinde bir durum söyledi, bunların ${sayi(u.durumD)} tanesi doğruydu. Emin olmadığı ${sayi(u.n - u.durum)} fotoğrafta durum söylemedi.` },
     not: "Ölçümler eğitimde hiç kullanılmayan fotoğraflarla yapıldı.",
   };
 }

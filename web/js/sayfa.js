@@ -39,7 +39,7 @@ function dogrulukYaz() {
   if (!D.nokta) return $("noktaKutu").remove();
   const n = D.nokta; $("noktaMetin").textContent = n.metin;
   $("noktalar").append(...[["dogru", n.dogru], ["yanlis", n.yanlis], ["sessiz", n.sessiz]].flatMap(([s, k]) => Array.from({ length: k }, () => el("i", null, s))));
-  $("noktaAnahtar").append(...[["dogru", `Doğru söyledi: ${n.dogru}`], ["yanlis", `Yanlış söyledi: ${n.yanlis}`], ["sessiz", `Emin değilim dedi: ${n.sessiz}`]].map(([s, m]) => { const l = el("li", m); l.prepend(el("i", null, s)); return l; }));
+  $("noktaAnahtar").append(...[["dogru", `Doğru söyledi: ${n.dogru}`], ["yanlis", `Yanlış söyledi: ${n.yanlis}`], ["sessiz", `Durum söylemedi: ${n.sessiz}`]].map(([s, m]) => { const l = el("li", m); l.prepend(el("i", null, s)); return l; }));
 }
 function anlatimYaz() {
   const a = Tani.anlatim(1); if (!a) return;
