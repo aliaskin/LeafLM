@@ -10,14 +10,14 @@ s, l = o["uygulama_saha"], o["uygulama_lab"]
 t = f"""<!--OLCUM-->
 Eğitimde kullanılmayan fotoğraflarla:
 
-| | Laboratuvar (PlantVillage) | Bahçe ve tarla (PlantDoc) |
+| | Laboratuvar (PlantVillage) | İnternetten toplanmış fotoğraflar (PlantDoc) |
 |---|---|---|
 | Fotoğraf | {o["lab"]["adet"]} | {o["saha"]["adet"]} |
 | Bitki ve hastalık birlikte doğru | {y(o["lab"]["dogruluk"])} | {y(o["saha"]["dogruluk"])} |
 | Bitkinin adı doğru | {y(o["lab_urun"]["dogruluk"])} | {y(o["saha_urun"]["dogruluk"])} |
 | Uygulama bir durum söylediğinde doğru | {y(l["durumD"] / l["durum"])} ({l["durum"]} fotoğraf) | {y(s["durumD"] / s["durum"])} ({s["durum"]} fotoğraf) |
 
-Saha testi küçük ({s["n"]} fotoğraf), bu yüzden birkaç puanlık oynama normaldir.
+PlantDoc testi küçük ({s["n"]} fotoğraf), bu yüzden birkaç puanlık oynama normaldir.
 <!--/OLCUM-->"""
 p = Y.REPO / "README.md"
 r = p.read_text()

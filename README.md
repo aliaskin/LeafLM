@@ -36,14 +36,14 @@ uvicorn api.index:app --reload --port 8000
 <!--OLCUM-->
 Eğitimde kullanılmayan fotoğraflarla:
 
-| | Laboratuvar (PlantVillage) | Bahçe ve tarla (PlantDoc) |
+| | Laboratuvar (PlantVillage) | İnternetten toplanmış fotoğraflar (PlantDoc) |
 |---|---|---|
 | Fotoğraf | 1100 | 236 |
 | Bitki ve hastalık birlikte doğru | %96,8 | %67,8 |
 | Bitkinin adı doğru | %99,6 | %83,9 |
 | Uygulama bir durum söylediğinde doğru | %98,5 (984 fotoğraf) | %77,7 (166 fotoğraf) |
 
-Saha testi küçük (236 fotoğraf), bu yüzden birkaç puanlık oynama normaldir.
+PlantDoc testi küçük (236 fotoğraf), bu yüzden birkaç puanlık oynama normaldir.
 <!--/OLCUM-->
 
 Ayrıntılar `web/data/olcum.json` içinde.

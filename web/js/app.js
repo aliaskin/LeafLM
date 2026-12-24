@@ -48,7 +48,7 @@ async function kameraAc() {
 }
 function devam() { canli = true; yumusak = null; onceki = ""; kareler = 0; ayrintiKapat(); $("canliEtiket").hidden = false; $("canliEtiket").textContent = "Bakıyorum…"; $("kamera").textContent = "Dondur"; dongu(); }
 function dondur(yazi = "Görüntü donduruldu") { canli = false; $("video").pause(); $("canliEtiket").textContent = yazi; $("kamera").textContent = "Devam et"; }
-function sahneYazisi(b, p) { $("bos").hidden = false; $("bos").querySelector("h1").textContent = b; $("yukleme").textContent = p; $("cubuk").hidden = true; }
+function sahneYazisi(b, p) { $("tuval").hidden = $("video").hidden = $("canliEtiket").hidden = true; $("sonuc").hidden = true; $("orneklerKutu").hidden = false; $("bos").hidden = false; $("bos").querySelector("h1").textContent = b; $("yukleme").textContent = p; $("cubuk").hidden = true; }
 
 let calisiyor = false;
 async function dongu() {
@@ -176,7 +176,7 @@ function hakkindaYaz() {
   const ul = l => { const u = el("ul"); l.forEach(x => u.append(el("li", x))); return u; };
   const hasta = V.siniflar.filter(s => !s.saglikli).length;
   k.append(ul([`${Object.keys(V.bitkiler).length} ürünün yaprağını ve ${hasta} hastalığı kendi eğittiğimiz modelle tanır.`, `${(turler.length - 1).toLocaleString("tr")} bitki türünü Google'ın açık modeliyle tanır. Bunların hastalıklarını bilmez.`, "Maydanoz ve birçok ev bitkisi bu listede yok. Kamerayla öğretebilirsin.", "Mantar tanımaz. Emin değilse söyler."]));
-  k.append(el("h3", "Ölçülen doğruluk"), ul([`Laboratuvar fotoğraflarında ${y(olcum.lab.dogruluk)} (${olcum.lab.adet} fotoğraf)`, `Gerçek bahçe ve tarla fotoğraflarında ${y(olcum.saha.dogruluk)} (${olcum.saha.adet} fotoğraf)`, `Bu fotoğraflarda bir durum söylediğinde ${y(olcum.uygulama_saha.durumD / olcum.uygulama_saha.durum)} doğru. Kalanında durum söylemiyor`]), el("p", "İki ölçüm de eğitimde hiç kullanılmayan fotoğraflarla yapıldı. Uygulama tarım uzmanının yerini tutmaz.", "kaynak"));
+  k.append(el("h3", "Ölçülen doğruluk"), ul([`Laboratuvar fotoğraflarında (PlantVillage) ${y(olcum.lab.dogruluk)} (${olcum.lab.adet} fotoğraf)`, `İnternetten toplanmış gerçek ortam fotoğraflarında (PlantDoc) ${y(olcum.saha.dogruluk)} (${olcum.saha.adet} fotoğraf)`, `Bu fotoğraflarda bir durum söylediğinde ${y(olcum.uygulama_saha.durumD / olcum.uygulama_saha.durum)} doğru. Kalanında durum söylemiyor`]), el("p", "İki ölçüm de eğitimde hiç kullanılmayan fotoğraflarla yapıldı. Uygulama tarım uzmanının yerini tutmaz.", "kaynak"));
   k.append(el("h3", "Kaynaklar"), ul(["Eğitim: PlantVillage (CC BY-SA 3.0), PlantDoc (CC BY 4.0), TensorFlow flower_photos (CC BY 2.0)", "Tür modeli: Google Coral, iNaturalist ile eğitilmiş MobileNetV2 (Apache 2.0)", ...orneklerK.map((o, i) => `Örnek fotoğraf ${i + 1}: ${o.kaynak.replace(/^.*?(CC-BY by .*?) - .*$/, "$1 (Flickr, CC BY 2.0)")}`)]));
 }
 async function hazir() {
