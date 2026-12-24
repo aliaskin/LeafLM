@@ -5,8 +5,8 @@
 // 2. Yalnız ad 14 üründen biriyse hastalık modeline sorulur.
 
 export const ESIK = {
-  ad: 0.6,          // tek ad söylemek için
-  benzer: 0.65,     // "maydanoz ya da kişniş olabilir" demek için iki adın toplamı
+  ad: 0.5,          // tek ad söylemek için
+  benzer: 0.55,     // "maydanoz ya da kişniş olabilir" demek için iki adın toplamı
   bitkiDegil: 0.5,
   yaprak: 0.5,      // hastalık modeli yaprak görmüyorsa durum söyleme
   urun: 0.5,        // hastalık modeli de aynı ürünü görmeli

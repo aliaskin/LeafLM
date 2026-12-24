@@ -21,23 +21,724 @@
  },
  "uygulama_saha": {
   "n": 236,
-  "yaprak": 121,
-  "urunD": 117,
-  "durum": 107,
-  "durumD": 88,
-  "tur": 3,
-  "b": 112,
+  "yaprak": 13,
+  "urunD": 8,
+  "durum": 5,
+  "durumD": 5,
+  "b": 223,
   "saglikYanlis": 0
  },
  "uygulama_lab": {
-  "n": 1100,
-  "yaprak": 979,
-  "urunD": 979,
-  "durum": 926,
-  "durumD": 915,
-  "tur": 1,
-  "b": 120,
-  "saglikYanlis": 1
+  "n": 500,
+  "yaprak": 21,
+  "urunD": 0,
+  "durum": 0,
+  "durumD": 0,
+  "b": 479,
+  "saglikYanlis": 0
  },
- "model_bayt": 11270958
+ "model_bayt": 12363025,
+ "bitki": {
+  "adet": 5180,
+  "ad_soyleme": 0.4063706563706564,
+  "dogru_soylerse": 0.9249406175771971,
+  "ikili": 0.016023166023166023,
+  "bilinmeyen_adet": 399,
+  "bilinmeyene_ad": 0.06015037593984962,
+  "bitki_degil_adet": 348,
+  "bitki_olmayana_ad": 0.014367816091954023,
+  "bitki_basina": {
+   "palmiye": {
+    "n": 61,
+    "ad": 28,
+    "dogru": 26,
+    "ikili": 0
+   },
+   "kuzukulagi": {
+    "n": 35,
+    "ad": 4,
+    "dogru": 4,
+    "ikili": 0
+   },
+   "sinir_otu": {
+    "n": 35,
+    "ad": 16,
+    "dogru": 14,
+    "ikili": 0
+   },
+   "turp": {
+    "n": 39,
+    "ad": 12,
+    "dogru": 9,
+    "ikili": 0
+   },
+   "cilek": {
+    "n": 48,
+    "ad": 32,
+    "dogru": 31,
+    "ikili": 0
+   },
+   "egrelti": {
+    "n": 39,
+    "ad": 8,
+    "dogru": 8,
+    "ikili": 0
+   },
+   "aycicegi": {
+    "n": 63,
+    "ad": 50,
+    "dogru": 48,
+    "ikili": 0
+   },
+   "papatya": {
+    "n": 46,
+    "ad": 25,
+    "dogru": 24,
+    "ikili": 0
+   },
+   "zeytin": {
+    "n": 36,
+    "ad": 5,
+    "dogru": 5,
+    "ikili": 0
+   },
+   "isirgan": {
+    "n": 35,
+    "ad": 16,
+    "dogru": 15,
+    "ikili": 0
+   },
+   "kaktus": {
+    "n": 60,
+    "ad": 30,
+    "dogru": 29,
+    "ikili": 0
+   },
+   "bogurtlen": {
+    "n": 35,
+    "ad": 12,
+    "dogru": 11,
+    "ikili": 0
+   },
+   "yabani_maydanozgil": {
+    "n": 43,
+    "ad": 3,
+    "dogru": 1,
+    "ikili": 3
+   },
+   "cam": {
+    "n": 35,
+    "ad": 8,
+    "dogru": 6,
+    "ikili": 0
+   },
+   "menekse": {
+    "n": 35,
+    "ad": 13,
+    "dogru": 13,
+    "ikili": 0
+   },
+   "yonca": {
+    "n": 35,
+    "ad": 9,
+    "dogru": 8,
+    "ikili": 0
+   },
+   "gul": {
+    "n": 59,
+    "ad": 7,
+    "dogru": 5,
+    "ikili": 0
+   },
+   "karahindiba": {
+    "n": 55,
+    "ad": 40,
+    "dogru": 39,
+    "ikili": 0
+   },
+   "lavanta": {
+    "n": 50,
+    "ad": 25,
+    "dogru": 24,
+    "ikili": 0
+   },
+   "baldiran": {
+    "n": 60,
+    "ad": 4,
+    "dogru": 4,
+    "ikili": 9
+   },
+   "zambak": {
+    "n": 69,
+    "ad": 22,
+    "dogru": 20,
+    "ikili": 0
+   },
+   "tere": {
+    "n": 35,
+    "ad": 10,
+    "dogru": 7,
+    "ikili": 0
+   },
+   "yuka": {
+    "n": 38,
+    "ad": 20,
+    "dogru": 17,
+    "ikili": 0
+   },
+   "rezene": {
+    "n": 36,
+    "ad": 14,
+    "dogru": 12,
+    "ikili": 3
+   },
+   "pirasa": {
+    "n": 74,
+    "ad": 24,
+    "dogru": 23,
+    "ikili": 5
+   },
+   "havuc": {
+    "n": 86,
+    "ad": 44,
+    "dogru": 43,
+    "ikili": 1
+   },
+   "semizotu": {
+    "n": 60,
+    "ad": 49,
+    "dogru": 49,
+    "ikili": 0
+   },
+   "findik": {
+    "n": 35,
+    "ad": 14,
+    "dogru": 14,
+    "ikili": 0
+   },
+   "elma": {
+    "n": 197,
+    "ad": 53,
+    "dogru": 46,
+    "ikili": 0
+   },
+   "ebegumeci": {
+    "n": 35,
+    "ad": 28,
+    "dogru": 28,
+    "ikili": 0
+   },
+   "asma": {
+    "n": 58,
+    "ad": 16,
+    "dogru": 16,
+    "ikili": 0
+   },
+   "sukulent": {
+    "n": 40,
+    "ad": 14,
+    "dogru": 11,
+    "ikili": 0
+   },
+   "kekik": {
+    "n": 35,
+    "ad": 11,
+    "dogru": 9,
+    "ikili": 0
+   },
+   "ahududu": {
+    "n": 40,
+    "ad": 10,
+    "dogru": 9,
+    "ikili": 0
+   },
+   "incir": {
+    "n": 35,
+    "ad": 15,
+    "dogru": 13,
+    "ikili": 0
+   },
+   "kabak": {
+    "n": 75,
+    "ad": 30,
+    "dogru": 23,
+    "ikili": 0
+   },
+   "telgraf_cicegi": {
+    "n": 35,
+    "ad": 7,
+    "dogru": 7,
+    "ikili": 0
+   },
+   "pazi_pancar": {
+    "n": 44,
+    "ad": 17,
+    "dogru": 9,
+    "ikili": 2
+   },
+   "enginar": {
+    "n": 50,
+    "ad": 34,
+    "dogru": 33,
+    "ikili": 0
+   },
+   "begonya": {
+    "n": 35,
+    "ad": 8,
+    "dogru": 8,
+    "ikili": 0
+   },
+   "yaban_mersini": {
+    "n": 38,
+    "ad": 4,
+    "dogru": 3,
+    "ikili": 0
+   },
+   "defne": {
+    "n": 35,
+    "ad": 10,
+    "dogru": 9,
+    "ikili": 0
+   },
+   "lahana": {
+    "n": 82,
+    "ad": 27,
+    "dogru": 22,
+    "ikili": 0
+   },
+   "lale": {
+    "n": 42,
+    "ad": 3,
+    "dogru": 2,
+    "ikili": 0
+   },
+   "erik": {
+    "n": 46,
+    "ad": 2,
+    "dogru": 1,
+    "ikili": 0
+   },
+   "nergis": {
+    "n": 44,
+    "ad": 28,
+    "dogru": 28,
+    "ikili": 0
+   },
+   "siklamen": {
+    "n": 40,
+    "ad": 19,
+    "dogru": 18,
+    "ikili": 0
+   },
+   "sarmasik": {
+    "n": 39,
+    "ad": 19,
+    "dogru": 19,
+    "ikili": 0
+   },
+   "kiraz": {
+    "n": 52,
+    "ad": 13,
+    "dogru": 12,
+    "ikili": 0
+   },
+   "domates": {
+    "n": 95,
+    "ad": 66,
+    "dogru": 64,
+    "ikili": 0
+   },
+   "ortanca": {
+    "n": 38,
+    "ad": 28,
+    "dogru": 27,
+    "ikili": 0
+   },
+   "deve_tabani": {
+    "n": 27,
+    "ad": 21,
+    "dogru": 21,
+    "ikili": 0
+   },
+   "hibiskus": {
+    "n": 38,
+    "ad": 24,
+    "dogru": 24,
+    "ikili": 0
+   },
+   "kalatea": {
+    "n": 35,
+    "ad": 16,
+    "dogru": 15,
+    "ikili": 0
+   },
+   "ceviz": {
+    "n": 35,
+    "ad": 8,
+    "dogru": 8,
+    "ikili": 0
+   },
+   "sardunya": {
+    "n": 35,
+    "ad": 10,
+    "dogru": 9,
+    "ikili": 0
+   },
+   "peperomya": {
+    "n": 35,
+    "ad": 4,
+    "dogru": 4,
+    "ikili": 0
+   },
+   "antoryum": {
+    "n": 26,
+    "ad": 17,
+    "dogru": 17,
+    "ikili": 0
+   },
+   "frenk_sogani": {
+    "n": 36,
+    "ad": 8,
+    "dogru": 8,
+    "ikili": 0
+   },
+   "biberiye": {
+    "n": 41,
+    "ad": 17,
+    "dogru": 17,
+    "ikili": 0
+   },
+   "petunya": {
+    "n": 36,
+    "ad": 24,
+    "dogru": 24,
+    "ikili": 0
+   },
+   "dut": {
+    "n": 35,
+    "ad": 13,
+    "dogru": 13,
+    "ikili": 0
+   },
+   "gelincik": {
+    "n": 35,
+    "ad": 29,
+    "dogru": 29,
+    "ikili": 0
+   },
+   "kuskonmaz": {
+    "n": 58,
+    "ad": 10,
+    "dogru": 8,
+    "ikili": 0
+   },
+   "nar": {
+    "n": 48,
+    "ad": 21,
+    "dogru": 19,
+    "ikili": 0
+   },
+   "nane": {
+    "n": 60,
+    "ad": 25,
+    "dogru": 25,
+    "ikili": 2
+   },
+   "melisa": {
+    "n": 35,
+    "ad": 7,
+    "dogru": 7,
+    "ikili": 0
+   },
+   "turuncgil": {
+    "n": 132,
+    "ad": 3,
+    "dogru": 0,
+    "ikili": 0
+   },
+   "sogan": {
+    "n": 56,
+    "ad": 16,
+    "dogru": 13,
+    "ikili": 4
+   },
+   "drasena": {
+    "n": 27,
+    "ad": 6,
+    "dogru": 4,
+    "ikili": 0
+   },
+   "adacayi": {
+    "n": 26,
+    "ad": 8,
+    "dogru": 8,
+    "ikili": 0
+   },
+   "pothos": {
+    "n": 28,
+    "ad": 11,
+    "dogru": 10,
+    "ikili": 0
+   },
+   "misir": {
+    "n": 32,
+    "ad": 14,
+    "dogru": 14,
+    "ikili": 0
+   },
+   "zakkum": {
+    "n": 37,
+    "ad": 30,
+    "dogru": 29,
+    "ikili": 0
+   },
+   "orkide": {
+    "n": 33,
+    "ad": 16,
+    "dogru": 16,
+    "ikili": 0
+   },
+   "sefflera": {
+    "n": 34,
+    "ad": 14,
+    "dogru": 11,
+    "ikili": 0
+   },
+   "begonvil": {
+    "n": 37,
+    "ad": 15,
+    "dogru": 13,
+    "ikili": 0
+   },
+   "yasemin": {
+    "n": 35,
+    "ad": 17,
+    "dogru": 17,
+    "ikili": 0
+   },
+   "koleus": {
+    "n": 27,
+    "ad": 21,
+    "dogru": 20,
+    "ikili": 0
+   },
+   "kaucuk": {
+    "n": 26,
+    "ad": 13,
+    "dogru": 12,
+    "ikili": 0
+   },
+   "keman_yaprakli": {
+    "n": 27,
+    "ad": 21,
+    "dogru": 21,
+    "ikili": 0
+   },
+   "para_agaci": {
+    "n": 26,
+    "ad": 15,
+    "dogru": 13,
+    "ikili": 0
+   },
+   "benjamin": {
+    "n": 27,
+    "ad": 6,
+    "dogru": 4,
+    "ikili": 0
+   },
+   "seftali": {
+    "n": 64,
+    "ad": 26,
+    "dogru": 24,
+    "ikili": 0
+   },
+   "bezelye": {
+    "n": 29,
+    "ad": 11,
+    "dogru": 10,
+    "ikili": 0
+   },
+   "biber": {
+    "n": 107,
+    "ad": 58,
+    "dogru": 56,
+    "ikili": 0
+   },
+   "kereviz": {
+    "n": 61,
+    "ad": 5,
+    "dogru": 0,
+    "ikili": 9
+   },
+   "bamya": {
+    "n": 28,
+    "ad": 15,
+    "dogru": 15,
+    "ikili": 0
+   },
+   "patates": {
+    "n": 58,
+    "ad": 18,
+    "dogru": 17,
+    "ikili": 0
+   },
+   "kurdele_cicegi": {
+    "n": 27,
+    "ad": 14,
+    "dogru": 14,
+    "ikili": 0
+   },
+   "marul": {
+    "n": 64,
+    "ad": 17,
+    "dogru": 13,
+    "ikili": 12
+   },
+   "feslegen": {
+    "n": 64,
+    "ad": 27,
+    "dogru": 26,
+    "ikili": 3
+   },
+   "maydanoz": {
+    "n": 60,
+    "ad": 29,
+    "dogru": 26,
+    "ikili": 1
+   },
+   "difenbahya": {
+    "n": 26,
+    "ad": 11,
+    "dogru": 11,
+    "ikili": 0
+   },
+   "baris_cicegi": {
+    "n": 27,
+    "ad": 20,
+    "dogru": 20,
+    "ikili": 0
+   },
+   "aloe_vera": {
+    "n": 36,
+    "ad": 25,
+    "dogru": 24,
+    "ikili": 0
+   },
+   "patlican": {
+    "n": 44,
+    "ad": 18,
+    "dogru": 18,
+    "ikili": 0
+   },
+   "ataturk_cicegi": {
+    "n": 28,
+    "ad": 21,
+    "dogru": 21,
+    "ikili": 0
+   },
+   "armut": {
+    "n": 89,
+    "ad": 21,
+    "dogru": 5,
+    "ikili": 0
+   },
+   "bakla": {
+    "n": 27,
+    "ad": 20,
+    "dogru": 20,
+    "ikili": 0
+   },
+   "roka": {
+    "n": 60,
+    "ad": 28,
+    "dogru": 24,
+    "ikili": 0
+   },
+   "kayisi": {
+    "n": 26,
+    "ad": 3,
+    "dogru": 3,
+    "ikili": 0
+   },
+   "soya": {
+    "n": 27,
+    "ad": 13,
+    "dogru": 13,
+    "ikili": 0
+   },
+   "salatalik": {
+    "n": 51,
+    "ad": 17,
+    "dogru": 17,
+    "ikili": 0
+   },
+   "sumbul": {
+    "n": 36,
+    "ad": 27,
+    "dogru": 27,
+    "ikili": 0
+   },
+   "taze_sogan": {
+    "n": 20,
+    "ad": 5,
+    "dogru": 3,
+    "ikili": 3
+   },
+   "fasulye": {
+    "n": 34,
+    "ad": 8,
+    "dogru": 7,
+    "ikili": 0
+   },
+   "zz_bitkisi": {
+    "n": 26,
+    "ad": 17,
+    "dogru": 17,
+    "ikili": 0
+   },
+   "kisnis": {
+    "n": 66,
+    "ad": 28,
+    "dogru": 24,
+    "ikili": 2
+   },
+   "afrika_menekse": {
+    "n": 16,
+    "ad": 12,
+    "dogru": 12,
+    "ikili": 0
+   },
+   "sarimsak": {
+    "n": 45,
+    "ad": 15,
+    "dogru": 15,
+    "ikili": 2
+   },
+   "dereotu": {
+    "n": 62,
+    "ad": 31,
+    "dogru": 28,
+    "ikili": 7
+   },
+   "ispanak": {
+    "n": 26,
+    "ad": 10,
+    "dogru": 9,
+    "ikili": 0
+   },
+   "pilea": {
+    "n": 26,
+    "ad": 25,
+    "dogru": 25,
+    "ikili": 0
+   },
+   "brokoli": {
+    "n": 28,
+    "ad": 24,
+    "dogru": 24,
+    "ikili": 0
+   }
+  }
+ },
+ "surum": "ara1"
 }
