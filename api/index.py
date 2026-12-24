@@ -34,7 +34,9 @@ class Ornek(BaseModel):
 
 
 @app.get("/api/durum")
-def durum():
+def durum(yanit: Response):
+    # Her ziyarette sorulur: Vercel 5 dakika kendi önbelleğinden cevaplasın, sunucu boşuna uyanmasın.
+    yanit.headers["Cache-Control"] = "public, max-age=60, s-maxage=300"
     return {"llm": llm.hazir(), "depo": depo.hazir(), "buyuk": buyuk.hazir()}
 
 

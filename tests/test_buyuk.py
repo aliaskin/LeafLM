@@ -51,7 +51,8 @@ def foto(renk=(0, 200, 0), boy=(80, 60), bicim="JPEG"):
 
 
 def test_varsayilan_kapali():
-    assert c.get("/api/durum").json()["buyuk"] is False
+    r = c.get("/api/durum")
+    assert r.json()["buyuk"] is False and "s-maxage" in r.headers["cache-control"]
     assert c.post("/api/buyuk", content=foto(), headers=IZIN).status_code == 503
 
 

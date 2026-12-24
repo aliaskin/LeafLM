@@ -103,6 +103,7 @@ Hatalar: 403 izin yok, 413 büyük, 422 açılamadı, 429 günlük sınır, 503 
 3. **Vercel'e koy.** 100 MB'ın altındaki model `sunucu/model/` klasörüne girip repoyla yayına çıkabilir (`LEAFLM_BUYUK_MODEL=sunucu/model`). GitHub daha büyük dosyayı almaz.
    Büyüğü için `LEAFLM_BUYUK_ADRES` ve `LEAFLM_BUYUK_SHA` var: sunucu uyandığında modeli indirir ve doğrular. Vercel Blob ayda
    [10 GB aktarım](https://vercel.com/docs/vercel-blob/usage-and-pricing) veriyor, 221 MB model için ayda en çok 45 uyanma eder. Bu yüzden önce 100 MB altını deneyin.
+   Ayarı değiştirince yeniden yayınla. Site açık ya da kapalı bilgisini en çok 5 dakika gecikmeyle görür.
 4. **Ölç:** Vercel'de ilk soru, sonraki sorular ve bellek. `veri/` ana dala girince `vercel.json` içindeki `excludeFiles` listesine eklenmeli, yoksa paketi büyütür.
 5. **Dil modeli** ayrı sunucuda durur, `api/llm.py` ona bağlanır. İlk yer önerisi ZeroGPU.
 
