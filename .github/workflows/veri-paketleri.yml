@@ -7,7 +7,7 @@ on:
       katman:
         description: Hangi katman (önce 1'i deneyin)
         type: choice
-        options: ["1", "2", "3", "hepsi"]
+        options: ["1", "2", "3", "4", "hepsi"]
         default: "1"
 permissions:
   contents: write

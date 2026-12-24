@@ -3,12 +3,12 @@ Allium cepa,soğan,iris sarı leke virüsü,hastalık,101,807,136
 Allium cepa,soğan,mor leke,hastalık,0,102,19
 Allium cepa,soğan,sağlıklı,,107,877,139
 Allium cepa,soğan,yaprak yanıklığı,hastalık,49,367,74
-Camellia sinensis,çay,alg lekesi,hastalık,73,729,137
+Camellia sinensis,çay,alg lekesi,hastalık,73,727,137
 Camellia sinensis,çay,gri yanıklık,hastalık,71,761,109
-Camellia sinensis,çay,kahverengi yanıklık,hastalık,76,654,100
-Camellia sinensis,çay,kırmızı leke,hastalık,52,783,123
-Camellia sinensis,çay,sağlıklı,,87,692,143
-Camellia sinensis,çay,çay sivrisineği (helopeltis),zararlı,82,720,139
+Camellia sinensis,çay,kahverengi yanıklık,hastalık,76,653,100
+Camellia sinensis,çay,kırmızı leke,hastalık,52,781,123
+Camellia sinensis,çay,sağlıklı,,87,691,143
+Camellia sinensis,çay,çay sivrisineği (helopeltis),zararlı,81,720,139
 Capsicum annuum,biber,akar ve trips,zararlı,40,600,110
 Capsicum annuum,biber,bakteriyel leke,hastalık,78,854,65
 Capsicum annuum,biber,besin eksikliği,eksiklik/çevre,40,540,90
@@ -20,20 +20,39 @@ Carica papaya,papaya,bakteriyel leke,hastalık,30,184,30
 Carica papaya,papaya,halkalı leke virüsü,hastalık,18,419,57
 Carica papaya,papaya,sağlıklı,,10,147,40
 Carica papaya,papaya,yaprak kıvırcıklığı,hastalık,70,397,100
-Citrus × sinensis,portakal,turunçgil yeşillenmesi (HLB),hastalık,598,4844,63
+Citrus × sinensis,portakal,dikenli beyaz sinek,zararlı,49,520,53
+Citrus × sinensis,portakal,geriye doğru ölüm,hastalık,81,483,60
+Citrus × sinensis,portakal,külleme,hastalık,40,486,70
+Citrus × sinensis,portakal,sarı ejder hastalığı (HLB),hastalık,49,306,50
+Citrus × sinensis,portakal,saçma deliği,hastalık,60,425,70
+Citrus × sinensis,portakal,sağlıklı,,60,424,40
+Citrus × sinensis,portakal,turunçgil kanseri,hastalık,50,468,58
+Citrus × sinensis,portakal,turunçgil yeşillenmesi (HLB),hastalık,623,5032,103
+Citrus × sinensis,portakal,unlu bit,zararlı,78,455,50
+Citrus × sinensis,portakal,yaprak hasarı,eksiklik/çevre,60,528,40
+Citrus × sinensis,portakal,yaprak sararması,eksiklik/çevre,30,227,50
 Cocos nucifera,hindistan cevizi,gri yaprak lekesi,hastalık,159,1695,218
 Cocos nucifera,hindistan cevizi,gövde akıntısı,hastalık,76,776,107
 Cocos nucifera,hindistan cevizi,tomurcuk ve kök dökümü,hastalık,35,370,67
 Cocos nucifera,hindistan cevizi,tomurcuk çürüklüğü,hastalık,21,389,50
 Cocos nucifera,hindistan cevizi,yaprak çürüklüğü,hastalık,199,1218,192
 Cucumis sativus,salatalık,antraknoz,hastalık,108,702,110
-Cucumis sativus,salatalık,bakteriyel solgunluk,hastalık,106,636,80
+Cucumis sativus,salatalık,bakteriyel solgunluk,hastalık,119,722,90
+Cucumis sativus,salatalık,meyve karnı çürüklüğü,hastalık,60,759,110
+Cucumis sativus,salatalık,mildiyö,hastalık,127,690,109
+Cucumis sativus,salatalık,pythium meyve çürüklüğü,hastalık,59,740,131
+Cucumis sativus,salatalık,sağlıklı,,217,1472,201
+Cucumis sativus,salatalık,zamklı gövde yanıklığı,hastalık,118,684,118
 Cucurbita pepo,sakız kabağı,külleme,hastalık,175,1598,60
 Fragaria × ananassa,çilek,sağlıklı,,56,340,60
 Fragaria × ananassa,çilek,yaprak yanıklığı,hastalık,66,979,64
 Glycine max,soya,sağlıklı,,422,4886,128
 Glycine max,soya,tırtıl,zararlı,225,1582,392
 Glycine max,soya,yaprak böceği (diabrotica),zararlı,147,687,257
+Helianthus annuus,ayçiçeği,kurşuni küf,hastalık,40,373,50
+Helianthus annuus,ayçiçeği,mildiyö,hastalık,47,418,105
+Helianthus annuus,ayçiçeği,sağlıklı,,22,583,40
+Helianthus annuus,ayçiçeği,yaprak yarası,hastalık,70,508,70
 Malus domestica,elma,alternarya yaprak lekesi,hastalık,29,337,49
 Malus domestica,elma,gri leke,hastalık,20,243,70
 Malus domestica,elma,kahverengi leke,hastalık,20,320,40
@@ -45,10 +64,10 @@ Malus domestica,elma,pas,hastalık,182,1749,288
 Malus domestica,elma,sağlıklı,,123,1931,100
 Mangifera indica,mango,antraknoz,hastalık,68,380,26
 Mangifera indica,mango,bakteriyel kanser,hastalık,46,409,31
-Mangifera indica,mango,gal sineği,zararlı,31,386,60
-Mangifera indica,mango,geriye doğru ölüm,hastalık,31,374,80
-Mangifera indica,mango,karabalık (fumajin),hastalık,48,366,77
-Mangifera indica,mango,külleme,hastalık,19,360,103
+Mangifera indica,mango,gal sineği,zararlı,31,383,60
+Mangifera indica,mango,geriye doğru ölüm,hastalık,31,373,80
+Mangifera indica,mango,karabalık (fumajin),hastalık,48,365,77
+Mangifera indica,mango,külleme,hastalık,19,359,103
 Mangifera indica,mango,sağlıklı,,65,368,55
 Mangifera indica,mango,yaprak kesen böcek,zararlı,7,244,20
 Musa acuminata,muz,ksantomonas solgunluğu,hastalık,57,688,69
@@ -67,6 +86,9 @@ Oryza sativa,pirinç (çeltik),yanıklık (blast),hastalık,175,1286,228
 Phaseolus vulgaris,fasulye,köşeli yaprak lekesi,hastalık,40,329,63
 Phaseolus vulgaris,fasulye,pas,hastalık,30,386,20
 Phaseolus vulgaris,fasulye,sağlıklı,,42,355,30
+Piper betle,betel,kahverengi leke,hastalık,6,78,11
+Piper betle,betel,sağlıklı,,65,269,39
+Piper betle,betel,yaprak kuruması,eksiklik/çevre,46,286,63
 Prunus cerasus,vişne,külleme,hastalık,172,811,67
 Prunus cerasus,vişne,sağlıklı,,47,745,62
 Prunus persica,şeftali,bakteriyel leke,hastalık,230,2001,65

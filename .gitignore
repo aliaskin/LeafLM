@@ -10,6 +10,8 @@ node_modules/
 !/veri/SURUM_NOTU.md
 !/veri/*.py
 !/veri/liste/
+!/veri/kaynak/
+!/veri/fotograflar.csv.gz
 !/veri/veritabani/
 /leaf_veri/
 ml/cikti/

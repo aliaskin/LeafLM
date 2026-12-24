@@ -1,16 +1,16 @@
 # Leaf LM veri seti
 
-**519.200 tekil fotoğraf, 10.000 bitki türü (377 familya), 26 üründe 89 hastalık, zararlı ve eksiklik durumu.**
+**783.799 tekil fotoğraf, 10.006 bitki türü (377 familya), 28 üründe 107 hastalık, zararlı ve eksiklik durumu.**
 
 | Bölüm | Fotoğraf | Kapsam |
 |---|---|---|
-| Bitki türleri (iNaturalist) | 329.522 | 10.000 tür, 512 türün kendi Türkçe adı, 3.090 türün cins adı var |
-| Yapraktaki hastalık etkenleri ve zararlılar (iNaturalist) | 62.586 | 480 etken (pas, külleme, mildiyö, leke ...), 899 zararlı |
-| Hazır hastalık setleri | 111.188 | 26 ürün; 89.491 hastalıklı, 21.697 sağlıklı yaprak |
-| Market, ev ve "bitki değil" örnekleri | 15.904 | Open Images ve Grocery Store |
+| Bitki türleri (iNaturalist) | 574.218 | 10.006 tür, 518 türün kendi Türkçe adı, 3.090 türün cins adı var |
+| Yapraktaki hastalık etkenleri ve zararlılar (iNaturalist) | 62.585 | 480 etken (pas, külleme, mildiyö, leke ...), 899 zararlı |
+| Hazır hastalık setleri | 125.741 | 28 ürün; 100.613 hastalıklı, 25.128 sağlıklı yaprak |
+| Market, ev ve "bitki değil" örnekleri | 15.903 | Open Images ve Grocery Store |
 
-Ayrım: 361.182 eğitim, 55.905 doğrulama, 102.113 test. 2.830 test fotoğrafı saksı ve bahçe bitkisidir.
-Lisans: %89'i ticari kullanıma da açık (CC0, CC BY, CC BY-SA, MIT, Apache), 54.788 fotoğraf CC BY-NC.
+Ayrım: 620.588 eğitim, 58.099 doğrulama, 105.112 test. 2.951 test fotoğrafı saksı ve bahçe bitkisidir.
+Lisans: %68'i ticari kullanıma da açık (CC0, CC BY, CC BY-SA, MIT, Apache), 250.840 fotoğraf CC BY-NC.
 
 ## İndir
 
@@ -24,7 +24,7 @@ python veri/indir.py --hedef leaf_veri --katman 1
 | Seçenek | Ne yapar |
 |---|---|
 | `--en-cok 200` | Hızlı deneme: rastgele 200 fotoğraf |
-| `--katman 1`, `2`, `3` | 1: 519.200 fotoğraf, yaklaşık 25 GB (üst katman alttakileri içerir) |
+| `--katman 1` ... `4` | 1: 539.094 fotoğraf, yaklaşık 26 GB; 2: 783.799 fotoğraf, yaklaşık 38 GB (her katman öncekileri de içerir) |
 | `--yalniz bitki`, `hastalik`, `olcum` | Yalnız tür fotoğrafları, yalnız hazır hastalık setleri, yalnız test ve doğrulama |
 | `--serbest` | Ticari kullanıma da izin veren lisanslar |
 | `--tur "maydanoz, Lactuca sativa"` | Yalnız bu bitkiler (Türkçe ya da bilimsel ad) |
@@ -33,6 +33,12 @@ Sonuç `leaf_veri/etiketler.csv`: dosya, bilimsel ad, Türkçe ad, familya, kate
 
 Paketler reponun Releases bölümüne konduysa oradan, konmadıysa fotoğrafların açık kaynağından iner. Repo özelken
 Releases'tan indirmek için `GITHUB_TOKEN` ortam değişkeni gerekir.
+
+## Eğitim listesi
+
+`fotograflar.csv.gz` Colab defterlerinin kendiliğinden kullandığı listedir (`kimlik, sinif, ayrim, adres` ve kaynak bilgisi). İçinde 338.968 fotoğraf ve 2.169 bitki türü var, tür başına ortanca 131, en az 125 eğitim fotoğrafı.
+Sınıf adı bilimsel addır, Türkçesi `turkce` sütununda. İki özel sınıf var: `_bilinmeyen` listede olmayan bitkiler,
+`_bitki_degil` bitki olmayan kareler. Bunlar modelin bilmediği şeye ad takmaması içindir.
 
 ## Paketleri Releases'a koy
 
@@ -55,7 +61,8 @@ yarıda kalırsa yeniden başlatmak yeter. Repo herkese açıkken GitHub bu çal
 ## Nasıl seçildi
 
 - **Tür seçimi:** hiçbir bitkiye öncelik verilmedi. iNaturalist'te en az 150 uygun gözlemi olan her bitki türü aday oldu.
-  Katman 1, insanların en çok yetiştirdiği ve en çok gözlemlediği 10 bin türdür.
+  Katman 1, insanların en çok yetiştirdiği ve en çok gözlemlediği 10 bin türdür. Katman 2 bunların en yaygın 2 binine ve
+  Türkçe adını elle yazdığımız sofra, ev ve bahçe bitkilerine daha çok fotoğraf ekler. Katman 3 kalan türleri, katman 4 herkese biraz daha derinlik getirir.
 - **Etiketin güvenilirliği:** `onaylı` fotoğrafların adını iNaturalist'te en az iki kişi doğruladı. `yetiştirilen`
   fotoğraflar saksı ve bahçe bitkileri; adları daha az denetlendi, yanlış olma ihtimalleri daha yüksek.
 - **Tekrarlar:** aynı dosya ve aynı karenin çevrilmiş hali atıldı. Hazır setlerin bir bölümü aynı fotoğrafı döndürerek
@@ -68,13 +75,13 @@ yarıda kalırsa yeniden başlatmak yeter. Repo herkese açıkken GitHub bu çal
 
 ## Zayıf yanlar
 
-- **Hastalıkların çoğu birkaç üründe:** 24 üründe hastalık etiketi var, geri kalan bitkilerde yalnız türün adı biliniyor. Maydanoz, marul, nane gibi mutfak bitkilerinde hastalık fotoğrafı yok.
-- **En az örnekli durumlar:** guava pas (70), guava nokta leke (76), guava kanser (77), guava mumyalaşma (83), soğan mor leke (121), java eriği bakteriyel leke (147).
+- **Hastalıkların çoğu birkaç üründe:** 26 üründe hastalık etiketi var, geri kalan bitkilerde yalnız türün adı biliniyor. Maydanoz, marul, nane gibi mutfak bitkilerinde hastalık fotoğrafı yok.
+- **En az örnekli durumlar:** guava pas (70), guava nokta leke (76), guava kanser (77), guava mumyalaşma (83), betel kahverengi leke (95), soğan mor leke (121).
 - **Laboratuvar fotoğrafı:** PlantVillage, mango, çay ve java eriği setleri düz zeminde tek yaprak. Bahçe fotoğrafında aynı başarıyı vermez.
-- **Az örnekli türler:** 10.000 bitki türünün 30'dan az eğitim fotoğrafı var.
+- **Az örnekli türler:** 7.837 bitki türünün 30'dan az eğitim fotoğrafı var.
 - **Türkçe adlar:** 6.398 türün Türkçe adı boş. `turler.csv` içinde ekip tamamlayabilir. Türkçe adları ve hastalık adlarını bir ziraat mühendisi gözden geçirmedi.
 - **Bitkisiz kare:** gözle baktığımız 96 iNaturalist fotoğrafından birinde bitki yerine etiket kâğıdı vardı. Bunlar otomatik ayıklanmadı.
-- **Atılanlar:** iNaturalist'ten 285 tekrar, 29 boş ya da bozuk fotoğraf; hazır setlerden 15.919 tekrar ya da çoğaltılmış kare.
+- **Atılanlar:** iNaturalist'ten 456 tekrar, 45 boş ya da bozuk fotoğraf; hazır setlerden 18.010 tekrar ya da çoğaltılmış kare.
 
 ## Repoda fotoğrafı olmayan kaynaklar
 

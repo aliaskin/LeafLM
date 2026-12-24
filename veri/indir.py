@@ -44,7 +44,7 @@ def surumden(oturum, ad, hedef):
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("--hedef", default="leaf_veri")
-    a.add_argument("--katman", type=int, default=1, help="1 en dengeli küçük parça; 2 ve 3 öncekileri de içerir")
+    a.add_argument("--katman", type=int, default=1, help="1 en dengeli küçük parça; 2, 3 ve 4 öncekileri de içerir")
     a.add_argument("--yalniz", choices=["bitki", "hastalik", "olcum"], help="yalnız bitki türleri, yalnız hastalık setleri ya da yalnız test ve doğrulama")
     a.add_argument("--serbest", action="store_true", help="ticari kullanıma da izin veren lisanslar (CC0, CC BY, CC BY-SA)")
     a.add_argument("--tur", help="virgülle bilimsel ya da Türkçe adlar")
