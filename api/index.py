@@ -27,7 +27,7 @@ class Soru(BaseModel):
 class Ornek(BaseModel):
     ad: str = Field(min_length=1, max_length=60)
     tur: str = Field(pattern="^(ogret|duzeltme|onay)$")
-    v: list[float] = Field(min_length=1280, max_length=1280)
+    v: list[float] = Field(min_length=960, max_length=960)
     tahmin: str = Field(default="", max_length=120)
 
 

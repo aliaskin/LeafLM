@@ -6,22 +6,22 @@
 //   kareBak / fotoBak    görüntüden sonuç çıkarır, dönen değer gorunum() çıktısıdır
 //   ozet(piksel)         öğretme için görüntünün sayısal özeti
 //   kapsam(), ara(), dogruluk(), kaynaklar(), adlar()   sayfadaki bölümlerin içeriği
-import { kararVer, SAGLIKLI_ORNEK_YOK } from "./karar.js";
+import { adVer, durumVer, HASTALIK_URUNU, SAGLIKLI_ORNEK_YOK } from "./karar.js";
 import * as Ogren from "./ogren.js";
 
 const json = y => fetch(y).then(r => { if (!r.ok) throw new Error(y); return r.json(); });
 export const yuzde = (x, h = 0) => "%" + (x * 100).toFixed(h).replace(".", ",");
 export const sayi = x => x.toLocaleString("tr");
-let V, turler, olcum, ornekFoto, ornekler = [];
+let V, B, olcum, ornekFoto, ornekler = [];
 
 // ---------- modeller (ayrı iş parçacığında) ----------
 let isci, no = 0, hazirOl, bozul; const beklenti = new Map();
 export const hazir = new Promise((ok, red) => { hazirOl = ok; bozul = red; }); hazir.catch(() => {});
-const calistir = async piksel => { await hazir; return new Promise((ok, red) => { const n = ++no; beklenti.set(n, [ok, red]); isci.postMessage({ tip: "calistir", no: n, piksel }); }); };
+const calistir = async (piksel, model = "bitki") => { await hazir; return new Promise((ok, red) => { const n = ++no; beklenti.set(n, [ok, red]); isci.postMessage({ tip: "calistir", no: n, piksel, model }); }); };
 
 export async function yukle(ilerleme) {
-  let ort; [V, turler, olcum, ort, ornekFoto] = await Promise.all(["hastaliklar", "turler", "olcum", "gomme_ortalama", "ornekler"].map(a => json(`data/${a}.json`)));
-  for (const t of turler) t.l = t.l.replace("\\xd7", "×"); // melez işareti veri dosyasında kaçış kodu olarak kalmış
+  let ort; [V, B, olcum, ort, ornekFoto] = await Promise.all(["hastaliklar", "bitkiler", "olcum", "gomme_ortalama", "ornekler"].map(a => json(`data/${a}.json`)));
+  Object.assign(V.kaynaklar, B.kaynaklar);
   Ogren.ortalamaAyarla(ort); await ogretilenleriOku();
   isci = new Worker(new URL("./isci.js", import.meta.url), { type: "module" });
   isci.onerror = () => bozul(new Error("Tanıma başlatılamadı"));
@@ -32,57 +32,65 @@ export async function yukle(ilerleme) {
     else if (data.tip === "hata") { const b = beklenti.get(data.no); if (b) { b[1](new Error(data.mesaj)); beklenti.delete(data.no); } else bozul(new Error(data.mesaj)); }
   };
 }
-export const baslat = () => isci.postMessage({ tip: "yukle" });
+export const baslat = () => isci.postMessage({ tip: "yukle", surum: olcum.surum });
 
 // ---------- görüntüden sonuca ----------
-const ALAN = ["yaprak", "tur", "emb"];
-const karistir = (yeni, eski, a) => { for (const n of ALAN) for (let i = 0; i < yeni[n].length; i++) yeni[n][i] = a * yeni[n][i] + (1 - a) * eski[n][i]; return yeni; };
-function sonucla(r, kucuk) {
-  const v = Ogren.normallestir(r.emb);
-  return { ...gorunum(kararVer(r.yaprak, r.tur, V.siniflar, turler, Ogren.enYakin(v, ornekler))), v, kucuk };
+const karistir = (yeni, eski, a) => { for (let i = 0; i < yeni.length; i++) yeni[i] = a * yeni[i] + (1 - a) * eski[i]; return yeni; };
+let yumusak = null, onceki = "", ayni = 0, yaprakP = null, yaprakK = "";
+export function kareSifirla() { yumusak = null; onceki = ""; ayni = 0; yaprakP = null; yaprakK = ""; }
+/** Ad, hastalığını bildiğimiz bir ürünse yaprak modeline de sor. */
+async function sonucla(r, kucuk, pikseller, canli) {
+  const v = Ogren.normallestir(r.emb), s = adVer(r.bitki, B.siralama, B.benzer, Ogren.enYakin(v, ornekler));
+  if (s.tip === "bitki" && HASTALIK_URUNU[s.bitki]) {
+    let y = null; for (const p of pikseller) { const q = (await calistir(p, "yaprak")).yaprak; y = y ? karistir(q, y, 0.5) : q; }
+    if (canli) { y = yaprakP && yaprakK === s.bitki ? karistir(y, yaprakP, 0.45) : y; yaprakP = y; yaprakK = s.bitki; }
+    s.durum = durumVer(s.bitki, y, V.siniflar); s.anahtar += ":" + (s.durum?.sinif?.sinif || "?");
+  }
+  return { ...gorunum(s), v, kucuk };
 }
-let yumusak = null, onceki = "", ayni = 0;
-export function kareSifirla() { yumusak = null; onceki = ""; ayni = 0; }
 /** Canlı kamera karesi. kararli: aynı sonuç ekrana yazılacak kadar üst üste geldi mi. */
 export async function kareBak(piksel, kucuk) {
-  const r = await calistir(piksel); yumusak = yumusak ? karistir(r, yumusak, 0.45) : r;
-  const s = sonucla(r, kucuk); ayni = s.anahtar === onceki ? ayni + 1 : 1; onceki = s.anahtar;
-  // Tek karelik yanılmalar ekrana çıkmasın: ad söylemek için aynı sonuç 5 kare üst üste gelmeli.
-  return { s, kararli: ayni >= (s.adVar ? 5 : 8) };
+  const r = await calistir(piksel); if (yumusak) for (const n of ["bitki", "emb"]) karistir(r[n], yumusak[n], 0.45); yumusak = r;
+  const s = await sonucla(r, kucuk, [piksel], true); ayni = s.anahtar === onceki ? ayni + 1 : 1; onceki = s.anahtar;
+  return { s, kararli: ayni >= (s.adVar ? 4 : 8) }; // tek karelik yanılmalar ekrana çıkmasın
 }
-/** Fotoğraf: kes(oran) ortadaki kareyi 224x224 piksel olarak verir. Tam kare ile yakın planın ortalaması alınır. */
+/** Fotoğraf: kes(oran) ortadaki kareyi 224x224 piksel olarak verir. Tam kare ve iki yakın planın ortalaması alınır. */
 export async function fotoBak(kes, kucukResim) {
-  const p1 = kes(1), kucuk = kucukResim(), a = await calistir(p1), b = await calistir(kes(0.75));
-  return sonucla(karistir(a, b, 0.5), kucuk);
+  const p1 = kes(1), kucuk = kucukResim(), px = [p1, kes(0.75), kes(0.55)], r = []; for (const p of px) r.push(await calistir(p));
+  const a = r[0]; for (const n of ["bitki", "emb"]) for (let i = 0; i < a[n].length; i++) a[n][i] = (a[n][i] + r[1][n][i] + r[2][n][i]) / 3;
+  return sonucla(a, kucuk, px.slice(0, 2), false);
 }
 export const ozet = async piksel => Ogren.normallestir((await calistir(piksel)).emb);
 
 // ---------- sonucun ekrandaki hali ----------
 const kaynak = k => V.kaynaklar[k] || null;
-const turAdi = t => t.t || t.e || t.l;
+const bk = k => B.bitkiler[k];
+const NEDEN = { yaprak_yok: "Durumunu söyleyebilmem için tek bir yaprağı yakından göster.", emin_degil: "Yaprağın durumundan emin değilim. Tek yaprağı yakından ve ışıkta göster.", saglikli_yok: "Bu bitkinin sağlıklı yaprağını henüz öğrenmedim, durumu için bir şey söyleyemem." };
 const YEME = "Yemeden önce", YEME_YOK = "Bunun için doğrulanmış bir bilgim yok. Bu sonuca güvenip yeme.";
 function gorunum(s) {
-  if (s.tip === "yaprak") {
-    const b = V.bitkiler[s.urun], c = s.sinif, bol = [];
-    if (s.durumKesin) bol.push({ baslik: c.saglikli ? "Bakım" : `${c.durum}: ne yapmalı?`, maddeler: c.bakim, kaynak: kaynak(c.bakim_kaynak) });
-    bol.push({ baslik: YEME, metin: "Fotoğrafa bakıp yenir diyemem. " + (s.durumKesin ? c.yeme : "Küflü ya da çürük ürünü yeme."), kaynak: kaynak(s.durumKesin ? c.yeme_kaynak : "iastate") },
-      { baslik: "Bitki hakkında", metin: b.hakkinda, kaynak: null });
-    if (s.digerDurumlar.length > 1) bol.push({ baslik: "Diğer olasılıklar", maddeler: s.digerDurumlar.map(x => `${x.s.durum}: ${yuzde(x.p)}`) });
-    return { anahtar: s.anahtar, adVar: true, ad: b.ad, latince: b.latince, ust: `${s.guven >= 0.85 ? "Eminim" : "Büyük ihtimalle"} · ${yuzde(s.guven)}`, bolumler: bol,
-      karar: s.durumKesin ? c.karar : SAGLIKLI_ORNEK_YOK.includes(s.urun) ? "Bu bitkinin sağlıklı yaprağını henüz öğrenmedim, durumu için bir şey söyleyemem." : "Yaprağın durumundan emin değilim. Tek yaprağı yakından ve ışıkta göster.",
-      onem: s.durumKesin ? c.onem : "" };
-  }
-  if (s.tip === "tur") {
-    const t = s.tur, zehirli = t.y?.startsWith("Zehirli"), bol = [];
-    if (t.h) bol.push({ baslik: "Bitki hakkında", metin: t.h, kaynak: null });
-    bol.push({ baslik: YEME, metin: t.y || YEME_YOK, kaynak: t.y ? kaynak(t.yk) : undefined });
-    const d = s.adaylar.slice(1).filter(x => x.v > 0.05); if (d.length) bol.push({ baslik: "Diğer olasılıklar", maddeler: d.map(x => `${turAdi(turler[x.i])} (${turler[x.i].l}): ${yuzde(x.v)}`) });
-    return { anahtar: s.anahtar, adVar: true, ad: turAdi(t), latince: t.l, ust: `${s.emin ? "Büyük ihtimalle" : "Olabilir, emin değilim"} · ${yuzde(s.guven)}`, bolumler: bol,
-      karar: zehirli ? t.y : "Bu bitkinin hastalıklarını henüz öğrenmedim.", onem: zehirli ? "yuksek" : "" };
-  }
   if (s.tip === "ogretilen") return ogretilenGorunum(s.ad, s.adet, s.anahtar);
-  return { anahtar: s.anahtar, adVar: false, ad: "Emin değilim", latince: "", ust: "Yeterince güçlü bir eşleşme yok", bolumler: [], onem: "soru",
-    karar: "Yanlış bir ad söylemektense susuyorum. Şunlar işe yarar:", ipuclari: ["Tek bir yaprağı çerçeveye al", "Yaklaş, yaprak karenin çoğunu doldursun", "Gölgede değil, aydınlık yerde çek"] };
+  if (s.tip === "bitki" || s.tip === "ikili") {
+    const ikili = s.tip === "ikili", d = s.durum?.sinif, ks = ikili ? s.bitkiler : [s.bitki], bs = ks.map(bk), b = bs[0], bol = [];
+    if (d) bol.push({ baslik: d.saglikli ? "Bakım" : `${d.durum}: ne yapmalı?`, maddeler: d.bakim, kaynak: kaynak(d.bakim_kaynak) });
+    for (const x of bs) {
+      const on = ikili ? x.ad + ": " : "";
+      if (x.zehirli) bol.push({ baslik: on + YEME, metin: x.zehirli, kaynak: kaynak(x.zehir_kaynak) });
+      else if (d) bol.push({ baslik: YEME, metin: "Fotoğrafa bakıp yenir diyemem. " + d.yeme, kaynak: kaynak(d.yeme_kaynak) });
+      else bol.push({ baslik: on + YEME, metin: x.yeme || YEME_YOK, kaynak: x.yeme ? kaynak(x.yeme_kaynak) : undefined });
+      if (x.uyari) bol.push({ baslik: on + "Dikkat", metin: x.uyari, kaynak: kaynak(x.uyari_kaynak) });
+      bol.push({ baslik: on + "Bitki hakkında", metin: x.hakkinda, kaynak: null });
+    }
+    if (d && s.durum.diger.length > 1) bol.push({ baslik: "Diğer durumlar", maddeler: s.durum.diger.map(x => `${x.s.durum}: ${yuzde(x.p)}`) });
+    const o = s.adaylar.filter(x => x.v > 0.05 && !ks.includes(x.k)).slice(0, 3); if (o.length) bol.push({ baslik: "Şuna da benziyor", maddeler: o.map(x => `${bk(x.k).ad}: ${yuzde(x.v)}`) });
+    const uyar = bs.find(x => x.zehirli)?.zehirli || (s.baldiran && !d && b.uyari), k = { anahtar: s.anahtar, adVar: true, latince: ikili ? "" : b.latince, bolumler: bol, onem: uyar ? "yuksek" : d?.onem || "" };
+    if (ikili) return { ...k, ad: bs.map(x => x.ad).join(" ya da ") + " olabilir", ust: "İkisini ayıramadım · " + s.adaylar.slice(0, 2).map(x => yuzde(x.v)).join(" ve "), karar: uyar || "Yaprağı yakından, düz bir zeminde gösterirsen ayırabilirim." };
+    return { ...k, ad: b.ad, ust: `${s.guven >= 0.85 ? "Eminim" : "Büyük ihtimalle"} · ${yuzde(s.guven)}`, karar: uyar || d?.karar || (s.durum ? NEDEN[s.durum.neden] : "Bu bitkinin hastalıklarını henüz öğrenmedim.") };
+  }
+  const bos = { anahtar: s.anahtar, adVar: false, latince: "", bolumler: [], onem: "soru" };
+  if (s.tip === "bitki_yok") return { ...bos, ad: "Bitki göremiyorum", ust: "Çerçevede bitki yok gibi", karar: "Bitkiyi çerçeveye al ve yaklaş." };
+  const a = s.adaylar.filter(x => x.v >= 0.12).slice(0, 3).map(x => bk(x.k).ad);
+  return { ...bos, ad: "Emin değilim", ust: s.bilinmeyen >= 0.4 ? "Tanımadığım bir bitki olabilir" : "Yeterince güçlü bir eşleşme yok",
+    karar: (a.length ? `Aklıma gelen: ${a.join(", ")}. ` : "") + "Şunlar işe yarar:", ipuclari: ["Tek bir yaprağı çerçeveye al", "Yaklaş, yaprak karenin çoğunu doldursun", "Gölgede değil, aydınlık yerde çek"] };
 }
 export function ogretilenGorunum(ad, adet, anahtar = "o:" + ad) {
   return { anahtar, adVar: true, ad, latince: "", ust: `Senin öğrettiğin bitki · ${adet} örnek`, karar: "Bunu senin örneklerinden tanıdım. Hastalıklarını henüz öğrenmedim.", onem: "",
@@ -101,31 +109,31 @@ export function ogretilenler() {
 export const disaAktar = () => ornekler.length ? JSON.stringify(ornekler.map(({ v, ...o }) => ({ ...o, v: Array.from(v, x => +x.toFixed(4)) }))) : null;
 
 // ---------- sayfa içeriği ----------
-const SEKIL = { "Corn_(maize)": "serit", Grape: "el", Squash: "el", Peach: "mizrak", Raspberry: "uclu", Soybean: "uclu", Strawberry: "uclu", Tomato: "tuysu", Potato: "tuysu" };
-/** Sayfada listelenen bitkiler. hastaliklar boşsa yalnız adı söylenir. */
+const SEKIL = { Apple: "oval", Blueberry: "oval", "Cherry_(including_sour)": "oval", Orange: "oval", "Pepper,_bell": "oval", "Corn_(maize)": "serit", Grape: "el", Squash: "el", Peach: "mizrak", Raspberry: "uclu", Soybean: "uclu", Strawberry: "uclu", Tomato: "tuysu", Potato: "tuysu" };
+/** Sayfada listelenen bitkiler. urun: hastalık modelinin baktıkları, ayrica: yalnız adı söylenenler */
 export function kapsam() {
-  const urun = Object.entries(V.bitkiler).map(([k, b]) => {
-    const h = V.siniflar.filter(s => s.bitki === k && !s.saglikli), soyler = !SAGLIKLI_ORNEK_YOK.includes(k);
-    return { ad: b.ad, latince: b.latince, sekil: SEKIL[k] || "oval", hakkinda: b.hakkinda, hastaliklar: soyler ? h.map(s => ({ ad: s.durum, onem: s.onem, bakim: s.bakim, kaynak: kaynak(s.bakim_kaynak) })) : [],
+  const hepsi = B.siralama.filter(k => !k.startsWith("_")).map(k => ({ k, b: bk(k), u: HASTALIK_URUNU[k] })).sort((x, y) => x.b.ad.localeCompare(y.b.ad, "tr"));
+  const urun = hepsi.filter(x => x.u).map(({ b, u }) => {
+    const h = V.siniflar.filter(s => s.bitki === u && !s.saglikli), soyler = !SAGLIKLI_ORNEK_YOK.includes(u);
+    return { ad: b.ad, latince: b.latince, sekil: SEKIL[u] || "oval", hakkinda: b.hakkinda, hastaliklar: soyler ? h.map(s => ({ ad: s.durum, onem: s.onem, bakim: s.bakim, kaynak: kaynak(s.bakim_kaynak) })) : [],
       not: !soyler ? "Sağlıklı yaprak fotoğrafım olmadığı için durumunu söylemiyorum." : h.length ? "" : "Yalnız sağlıklı yaprağını gördüm. Hastalığını ayırt edemem." };
   });
-  const ayrica = turler.filter(t => t.t && !urun.some(u => u.ad === t.t)).map(t => ({ ad: t.t, latince: t.l, sekil: "", hakkinda: t.h || "", hastaliklar: [], zehirli: t.y?.startsWith("Zehirli") ? t.y : "", zehirKaynak: kaynak(t.yk), not: "Adını söylerim, hastalıklarını henüz öğrenmedim." }));
-  return { urun, ayrica, hastalikSayisi: urun.reduce((n, u) => n + u.hastaliklar.length, 0),
-    ayricaMetin: `Google'ın hazır, açık modeli toplam ${sayi(turler.length - 1)} yabani bitki ve süs bitkisi adı biliyor. Çoğu Kuzey Amerika bitkisi olduğu için bunların adını ancak çok eminse söyler.` };
+  const ayrica = hepsi.filter(x => !x.u).map(({ b }) => ({ ad: b.ad, latince: b.latince, sekil: "", hakkinda: b.hakkinda, hastaliklar: [], zehirli: b.zehirli || "", zehirKaynak: kaynak(b.zehir_kaynak), not: "Adını söylerim, hastalıklarını henüz öğrenmedim." }));
+  return { urun, ayrica, hastalikSayisi: urun.reduce((n, u) => n + u.hastaliklar.length, 0), ayricaMetin: `Toplam ${sayi(hepsi.length)} bitkinin adını kendi eğittiğimiz modelle söyler. Listede olmayan bitkide susmaya çalışır, yine de yanılabilir.` };
 }
 const sade = x => x.toLocaleLowerCase("tr").replace(/[ıİ]/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 export function eslesir(b, q) { const s = sade(q); return sade(b.ad).includes(s) || sade(b.latince).includes(s); }
-/** Sayfada kartı olmayan türler arasında arama */
-export function ara(q) { const s = sade(q); return s.length < 3 ? [] : turler.filter(t => !t.t && t.l !== "background" && (sade(t.e || "").includes(s) || sade(t.l).includes(s))).slice(0, 6).map(t => ({ ad: t.e || t.l, latince: t.l })); }
-export const adlar = () => [...new Set([...Object.values(V.bitkiler).map(b => b.ad), ...turler.filter(x => x.t).map(x => x.t), "Maydanoz", "Fesleğen", "Nane", "Dereotu", "Roka", "Marul"])].sort((x, y) => x.localeCompare(y, "tr"));
+/** Kartı olmayan bitki yok, hepsi listede */
+export const ara = () => [];
+export const adlar = () => Object.values(B.bitkiler).map(b => b.ad).sort((x, y) => x.localeCompare(y, "tr"));
 
 /** Ölçümler: yalnız data/olcum.json. cubuk: oranlar, nokta: uygulamanın gerçek ortamdaki davranışı */
 export function dogruluk() {
-  const o = olcum, u = o.uygulama_saha;
+  const o = olcum, u = o.uygulama_saha, a = o.bitki;
   return {
-    ne: "Bitkiyi ve hastalığı birlikte doğru bilme oranı",
-    cubuk: [{ oran: o.lab.dogruluk, ad: "Laboratuvar fotoğrafı", alt: `${sayi(o.lab.adet)} fotoğraf, düz zeminde tek yaprak (PlantVillage)` },
-      { oran: o.saha.dogruluk, ad: "Gerçek ortam fotoğrafı", alt: `${sayi(o.saha.adet)} fotoğraf, internetten toplanmış (PlantDoc)` }],
+    ne: "Söylediği bitki adı ve yaprağın durumu ne kadar doğru çıkıyor",
+    cubuk: [...(a ? [{ oran: a.dogru_soylerse, ad: "Bitki adı söylediğinde", alt: `${sayi(a.adet)} fotoğraf. Listedeki bitkilerin ${yuzde(a.ad_soyleme)} kadarında ad söyledi, listede olmayanların ${yuzde(a.bilinmeyene_ad)} kadarına yanlışlıkla ad verdi` }] : []), { oran: o.lab.dogruluk, ad: "Hastalık, laboratuvar fotoğrafı", alt: `${sayi(o.lab.adet)} fotoğraf, düz zeminde tek yaprak (PlantVillage)` },
+      { oran: o.saha.dogruluk, ad: "Hastalık, gerçek ortam fotoğrafı", alt: `${sayi(o.saha.adet)} fotoğraf, internetten toplanmış (PlantDoc)` }],
     nokta: u && { dogru: u.durumD, yanlis: u.durum - u.durumD, sessiz: u.n - u.durum,
       metin: `Aynı ${sayi(u.n)} gerçek ortam fotoğrafını uygulamaya verdik. ${sayi(u.durum)} tanesinde bir durum söyledi, bunların ${sayi(u.durumD)} tanesi doğruydu. Emin olmadığı ${sayi(u.n - u.durum)} fotoğrafta durum söylemedi.` },
     not: "Ölçümler eğitimde hiç kullanılmayan fotoğraflarla yapıldı.",
@@ -137,8 +145,9 @@ export const ornekFotolar = () => ornekFoto.map((o, i) => { const a = anlatim(i)
 export const kaynaklar = () => [
   { ad: "PlantVillage", ne: "Hastalık modelinin eğitimi ve laboratuvar ölçümü", lisans: "CC BY-SA 3.0", url: "https://github.com/spMohanty/PlantVillage-Dataset" },
   { ad: "PlantDoc", ne: "Eğitim ve gerçek ortam ölçümü", lisans: "CC BY 4.0", url: "https://github.com/pratikkayal/PlantDoc-Dataset" },
-  { ad: "iNaturalist bitki modeli, Google Coral", ne: "Hazır tür modeli (MobileNetV2)", lisans: "Apache 2.0", url: "https://github.com/google-coral/test_data" },
-  { ad: "TensorFlow flower_photos", ne: "Yaprak olmayan örnekler", lisans: "CC BY 2.0", url: "https://www.tensorflow.org/datasets/catalog/tf_flowers" },
+  { ad: "iNaturalist kullanıcılarının fotoğrafları", ne: "Bitki modelinin eğitimi", lisans: "CC0, CC BY, BY-SA, BY-NC", url: "https://www.inaturalist.org" },
+  { ad: "Open Images V7", ne: "Bitki modelinin eğitimi", lisans: "CC BY 2.0", url: "https://storage.googleapis.com/openimages/web/index.html" },
+  { ad: "Grocery Store Dataset", ne: "Market ürünü fotoğrafları", lisans: "MIT", url: "https://github.com/marcusklasson/GroceryStoreDataset" },
   { ad: "ONNX Runtime Web", ne: "Modellerin tarayıcıda çalışması", lisans: "MIT", url: "https://onnxruntime.ai" },
 ];
 export const fotoKunyesi = () => ornekFoto.map((o, i) => `${i + 1}: ${o.kaynak.replace(/^.*?(CC-BY by (.*?)) - .*$/, "$2, Flickr, CC BY 2.0")}`).join(" · ");

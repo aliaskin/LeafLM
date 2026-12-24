@@ -15,7 +15,7 @@ def test_llm_bagli_degilken_uydurmaz():
 
 
 def test_ornek_saklanir(tmp_path, monkeypatch):
-    o = {"ad": "Maydanoz", "tur": "ogret", "v": [0.0] * 1280}
+    o = {"ad": "Maydanoz", "tur": "ogret", "v": [0.0] * 960}
     monkeypatch.delenv("LEAFLM_DB", raising=False)
     assert c.post("/api/ornek", json=o).status_code == 503
     monkeypatch.setenv("LEAFLM_DB", str(tmp_path / "o.db"))
