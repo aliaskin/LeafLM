@@ -123,12 +123,12 @@ export const adlar = () => [...new Set([...Object.values(V.bitkiler).map(b => b.
 export function dogruluk() {
   const o = olcum, u = o.uygulama_saha;
   return {
-    ne: "Bitkiyi ve hastalığı birlikte doğru bilme oranı",
+    ne: `Modelin eğitildiği ${Object.keys(V.bitkiler).length} üründe, bitkiyi ve hastalığı birlikte doğru bilme oranı`,
     cubuk: [{ oran: o.lab.dogruluk, ad: "Laboratuvar fotoğrafı", alt: `${sayi(o.lab.adet)} fotoğraf, düz zeminde tek yaprak (PlantVillage)` },
       { oran: o.saha.dogruluk, ad: "Gerçek ortam fotoğrafı", alt: `${sayi(o.saha.adet)} fotoğraf, internetten toplanmış (PlantDoc)` }],
     nokta: u && { dogru: u.durumD, yanlis: u.durum - u.durumD, sessiz: u.n - u.durum,
       metin: `Aynı ${sayi(u.n)} gerçek ortam fotoğrafını uygulamaya verdik. ${sayi(u.durum)} tanesinde bir durum söyledi, bunların ${sayi(u.durumD)} tanesi doğruydu. Emin olmadığı ${sayi(u.n - u.durum)} fotoğrafta durum söylemedi.` },
-    not: "Ölçümler eğitimde hiç kullanılmayan fotoğraflarla yapıldı.",
+    not: "Test fotoğraflarına eğitim sırasında da bakıldığı için sayılar biraz iyimser olabilir. Listede olmayan bitkileri kapsamaz.",
   };
 }
 /** Sayfadaki "nasıl çalışır" örneği: örnek fotoğrafın veri setindeki gerçek etiketi */
