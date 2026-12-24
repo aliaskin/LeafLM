@@ -26,9 +26,24 @@ Aynı bilgisayarda (Intel Xeon 2,1 GHz, tek iş parçacığı) bir kareye bakma 
 | ViT-Large/14 | 304 M | 1.216 MB, 8 bit 307 MB | 8 bit 4.129 ms | 8 bit 1.244 MB | 1.800, 8 bit 303 ms | 1.677, 8 bit 516 MB |
 
 300 milyonluk model 8 bite indirilince sunucuda 0,3 saniye, tarayıcıda 4 saniye ve 1,2 GB bellek istiyor. Telefon bu bilgisayardan yavaş olabilir.
-Sunucu işlemcisinde 8 bit hızlandırması vardı, Vercel'de süre farklı çıkabilir. 8 bite indirmenin doğruluğa etkisi her model için ayrıca ölçülmeli.
+Sunucu işlemcisinde 8 bit hızlandırması vardı, Vercel'de süre farklı çıkabilir. 8 bite indirmenin doğruluğa etkisini her yeni modelde yeniden ölçün.
 
-<!--DOGRULUK-->
+### Büyük model gerçekten daha mı doğru?
+
+Evet, özellikle bitkinin adında. İnternetten toplanmış aynı 236 PlantDoc test fotoğrafıyla:
+
+| | Bitkinin adı doğru | Bitki ve hastalık birlikte doğru |
+|---|---|---|
+| Sitedeki küçük hastalık modeli | %84,7 | %69,9 |
+| Büyük deneme modeli, 8 bit, gerçek sunucu ucundan | %93,6 | %75,0 |
+
+Bitki adındaki yaklaşık 10 puanlık fark kesin (%95 aralık 5,5 ile 14 puan). Hastalıktaki 5 puan **henüz kesin değil** (eksi 1 ile artı 11 puan), test küçük.
+Küçük modelin %60'tan az emin olduğu 68 fotoğrafta küçük model %40, büyük model %60 doğru. Yani "emin değilse büyüğe sor" doğru yerden yararlanıyor, ama büyük model de yanılıyor.
+
+Deneme modeli hazır ConvNeXt-Large'dır (198 M ağırlık, Meta, 21 bin sınıflı ImageNet ile önceden eğitilmiş). Gövdesine dokunulmadı, üstüne 2.342 PlantDoc eğitim fotoğrafıyla
+tek katman eğitildi. 28 sınıf bilir, siteye konacak model değildir. Tamamı Colab'da eğitilirse sonuç değişir. 8 bite indirmek doğruluğu belirgin düşürmedi (tam modelde %94,1 ve %75,0).
+Sunucu ucu tek iş parçacığında: ilk soru 1,3 saniye, sonrakiler ortanca 0,5 saniye, bellek 444 MB, gönderilen fotoğraf ortanca 69 KB.
+Sitenin kendi ölçümü %86,4 ve %71,2, fark fotoğraf kırpmasından olabilir.
 
 ### Elenen yollar
 
@@ -83,7 +98,7 @@ Hatalar: 403 izin yok, 413 büyük, 422 açılamadı, 429 günlük sınır, 503 
 
 ## Emin: buradan devam
 
-1. **Modeli al.** Colab'daki `egit.py` klasöründen `model.onnx` ve `sonuc.json` yeter, `api/buyuk.py` ikisini olduğu gibi okur (`image` girer, `prob` çıkar).
+1. **Modeli al.** Hemen denemek için Ali'den `buyuk-model/deneme` klasörünü iste (220 MB). Asıl model için Colab'daki `egit.py` klasöründen `model.onnx` ve `sonuc.json` yeter, `api/buyuk.py` ikisini olduğu gibi okur (`image` girer, `prob` çıkar).
 2. **Yerelde aç:** `LEAFLM_BUYUK_MODEL=/yol/k1-buyuk uvicorn api.index:app --port 8000`
 3. **Vercel'e koy.** 100 MB'ın altındaki model `sunucu/model/` klasörüne girip repoyla yayına çıkabilir (`LEAFLM_BUYUK_MODEL=sunucu/model`). GitHub daha büyük dosyayı almaz.
    Büyüğü için `LEAFLM_BUYUK_ADRES` ve `LEAFLM_BUYUK_SHA` var: sunucu uyandığında modeli indirir ve doğrular. Vercel Blob ayda
@@ -106,5 +121,5 @@ Karar kuralı önerisi: iki model birlikte en ucuz telefonda 400 ms'yi geçiyors
 
 - Gerçek telefon, gerçek tarayıcıda izin ekranı ve kamera. Kod testleri geçiyor.
 - Vercel'de büyük modelle çalışma. Önizleme derlemesi kitaplıklarla hatasız bitti, uç orada çağrılmadı.
-- Colab'dan çıkmış gerçek bir büyük model, henüz yok.
-- 8 bit modelin doğruluk kaybı (aşağıda ya da yukarıda ayrıca yazılmadıysa).
+- Colab'da baştan sona eğitilmiş büyük model, henüz yok.
+- Büyük modelin 14 ürün dışındaki bitkilerde başarısı.
