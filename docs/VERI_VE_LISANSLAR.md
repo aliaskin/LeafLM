@@ -10,7 +10,7 @@
 | [onnxruntime-web](https://www.npmjs.com/package/onnxruntime-web) | Modeli tarayıcıda çalıştırma | MIT | `web/vendor/ort` |
 | MobileNetV3 ImageNet ağırlıkları (Keras) | Eğitimin başlangıcı | Apache 2.0 (teyit edilecek) | |
 
-Büyük veri seti (iNaturalist, PlantVillage, AppleLeaf9 ve 17 hastalık seti daha) ayrı tutulur: içeriği, lisansları ve indirme
+Büyük veri seti (iNaturalist, PlantVillage, AppleLeaf9 ve 20 hazır hastalık ve yabancı ot seti daha) ayrı tutulur: içeriği, lisansları ve indirme
 komutu [veri/README.md](../veri/README.md) içinde, kaynak listesi `veri/liste/kaynaklar.csv` içinde.
 
 Kendi kodumuzun lisansı henüz seçilmedi. Açık kaynak olması için ekip bir lisans seçip `LICENSE` ekleyecek.
