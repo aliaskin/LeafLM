@@ -69,7 +69,7 @@ Birbirini bekletmemek için sözleşmeler sabit: modellerin çıktı sırası `w
 | `web/js/kart.js` | Sonuç kartı ve yaprak çizimleri |
 | `web/js/gecmis.js` | Son bakılanlar, cihazda durur |
 
-24 Aralık'taki yeni tasarımdan önceki sürüm `tasarim-oncesi` etiketinde.
+24 Aralık'taki yeni tasarımdan önceki sürüm `tasarim-oncesi` dalında.
 
 ## Test
 
