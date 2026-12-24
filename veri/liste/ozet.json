@@ -1,53 +1,65 @@
 {
  "taranan": {
-  "yok": 438,
-  "bos": 45,
-  "ok": 865386
+  "bos": 128,
+  "yok": 1013,
+  "ok": 1957281
  },
- "aynı dosya": 138,
- "aynı kare (çevrilmiş dahil)": 318,
+ "aynı dosya": 986,
+ "aynı kare (çevrilmiş dahil)": 1780,
  "hastalık setiyle ortak": 0,
- "fotoğrafı az diye çıkarılan tür": 0,
- "fotoğrafçı": 109541,
- "adı bulunan": 109541,
- "inat_tekil": 636803,
- "set_tekil": 146996,
- "toplam": 783799,
- "bitki_turu": 10006,
- "etken_turu": 480,
- "zararli_turu": 899,
- "familya": 377,
+ "bitkiyle ilgisiz virüs": 758,
+ "fotoğrafı az diye çıkarılan tür": 133,
+ "fotoğrafçı": 154573,
+ "adı bulunan": 154573,
+ "inat_tekil": 1947191,
+ "set_tekil": 142925,
+ "toplam": 2090116,
+ "bitki_turu": 27581,
+ "etken_turu": 661,
+ "zararli_turu": 1193,
+ "familya": 499,
  "turkce_tur": 518,
- "turkce_cins": 3090,
+ "turkce_cins": 7664,
  "katman": {
+  "4": [
+   746215,
+   28311,
+   100
+  ],
+  "3": [
+   508605,
+   17575,
+   67
+  ],
   "1": [
-   392098,
-   11379,
-   53
+   447687,
+   11854,
+   60
   ],
   "2": [
-   244705,
+   244684,
    2169,
    35
   ]
  },
  "lisans": {
-  "CC-BY": 357952,
-  "CC-BY-NC": 246242,
-  "CC-BY-SA": 90144,
-  "CC0": 81320,
-  "CC-BY-NC-SA": 4598,
+  "CC-BY": 1040416,
+  "CC-BY-NC": 574923,
+  "CC0": 258994,
+  "CC-BY-SA": 193722,
+  "CC-BY-NC-SA": 14650,
+  "Apache-2.0": 3863,
   "MIT": 3542,
-  "PD": 1
+  "PD": 6
  },
  "ayrim": {
-  "egitim": 620588,
-  "test": 105112,
-  "dogrulama": 58099
+  "egitim": 1779996,
+  "test": 197412,
+  "dogrulama": 112708
  },
- "yetistirilen_test": 2951,
- "durum": 107,
- "durum_foto": 100613,
+ "yetistirilen_test": 3500,
+ "durum": 111,
+ "durum_foto": 96934,
  "durumlu_bitki": 28,
  "set": {
   "appleleaf9_github": {
@@ -66,10 +78,11 @@
    "tekil": 1295
   },
   "betel_leaf_disease_classification": {
-   "dosya": 1894,
-   "aynı kare (çevrilmiş dahil)": 550,
-   "aynı çekimden türetilmiş fazla kare": 481,
-   "tekil": 863
+   "dosya": 3589,
+   "setin kendi çoğalttığı kare": 2589,
+   "aynı dosya": 3,
+   "aynı kare (çevrilmiş dahil)": 4,
+   "tekil": 993
   },
   "blackgram_plant_leaf_disease_classification": {
    "dosya": 1007,
@@ -96,9 +109,10 @@
   },
   "cucumber_disease_classification": {
    "dosya": 7689,
-   "aynı dosya": 19,
-   "aynı kare (çevrilmiş dahil)": 224,
-   "tekil": 7446
+   "setin kendi çoğalttığı kare": 6400,
+   "aynı dosya": 10,
+   "aynı kare (çevrilmiş dahil)": 1,
+   "tekil": 1278
   },
   "guava_disease_pakistan": {
    "dosya": 306,
@@ -160,14 +174,19 @@
   },
   "sunflower_disease_classification": {
    "dosya": 2358,
-   "aynı dosya": 28,
-   "aynı kare (çevrilmiş dahil)": 4,
-   "tekil": 2326
+   "setin kendi çoğalttığı kare": 1892,
+   "aynı dosya": 27,
+   "tekil": 439
   },
   "tea_leaf_disease_classification": {
    "dosya": 5867,
    "aynı kare (çevrilmiş dahil)": 343,
    "tekil": 5524
+  },
+  "vine_virus_photo_dataset": {
+   "dosya": 3866,
+   "aynı kare (çevrilmiş dahil)": 3,
+   "tekil": 3863
   }
  }
 }

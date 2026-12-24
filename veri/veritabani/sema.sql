@@ -14,7 +14,10 @@ create table bitki (                      -- veri/liste/turler.csv olduğu gibi 
   dogrulama      integer,
   test           integer,
   serbest        integer,
-  hastalik_seti  integer
+  hastalik_seti  integer,
+  konukcu        text,
+  konukcu_duzey  text,
+  durum          text
 );
 
 create table ornek (

@@ -45,7 +45,7 @@ def main():
     a = argparse.ArgumentParser()
     a.add_argument("--hedef", default="leaf_veri")
     a.add_argument("--katman", type=int, default=1, help="1 en dengeli küçük parça; 2, 3 ve 4 öncekileri de içerir")
-    a.add_argument("--yalniz", choices=["bitki", "hastalik", "olcum"], help="yalnız bitki türleri, yalnız hastalık setleri ya da yalnız test ve doğrulama")
+    a.add_argument("--yalniz", choices=["bitki", "hastalik", "olcum"], help="yalnız bitki türleri, yalnız hastalık ve zararlı fotoğrafları ya da yalnız test ve doğrulama")
     a.add_argument("--serbest", action="store_true", help="ticari kullanıma da izin veren lisanslar (CC0, CC BY, CC BY-SA)")
     a.add_argument("--tur", help="virgülle bilimsel ya da Türkçe adlar")
     a.add_argument("--en-cok", type=int, help="hızlı deneme: iNaturalist parçasından rastgele bu kadar fotoğraf")
@@ -58,13 +58,14 @@ def main():
     if p.yalniz == "olcum":
         t = t[t.ayrim != "egitim"]
     elif p.yalniz:
-        t = t[t.paket.astype(str).str.startswith("hastalik") == (p.yalniz == "hastalik")]
+        h = t.paket.astype(str).str.startswith("hastalik") | t.kategori.isin(["hastalık etkeni", "zararlı"])
+        t = t[h] if p.yalniz == "hastalik" else t[~h]
     if p.serbest:
         t = t[~t.lisans.str.contains("NC")]
     if p.tur:
         i = {x.strip().lower() for x in p.tur.split(",")}
         t = t[t.bilimsel.str.lower().isin(i) | t.turkce.fillna("").str.lower().isin(i)]
-    parca = bool(p.serbest or p.tur or p.en_cok or p.yalniz == "olcum")
+    parca = bool(p.serbest or p.tur or p.en_cok or p.yalniz)
     if p.en_cok:
         t = t[t.kaynak == "inaturalist"]
         t = t.sample(min(p.en_cok, len(t)), random_state=1)
@@ -106,7 +107,7 @@ def main():
     for k in ("yazar", "sayfa"):
         t[k] = t[k].fillna("").where(t[k].fillna("") != "", t.kaynak.map(kay[k]))
     t = t[[(hedef / d).exists() for d in t.dosya]]
-    t[["dosya", "bilimsel", "turkce", "familya", "kategori", "durum", "ayrim", "kalite", "lisans", "yazar", "sayfa"]].to_csv(hedef / "etiketler.csv", index=False)
+    t[["dosya", "bilimsel", "turkce", "familya", "kategori", "durum", "konukcu", "ayrim", "kalite", "lisans", "yazar", "sayfa"]].to_csv(hedef / "etiketler.csv", index=False)
     print(f"Bitti: {len(t):,} fotoğraf, etiketler {hedef / 'etiketler.csv'}")
 
 

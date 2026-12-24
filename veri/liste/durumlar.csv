@@ -36,23 +36,23 @@ Cocos nucifera,hindistan cevizi,gövde akıntısı,hastalık,76,776,107
 Cocos nucifera,hindistan cevizi,tomurcuk ve kök dökümü,hastalık,35,370,67
 Cocos nucifera,hindistan cevizi,tomurcuk çürüklüğü,hastalık,21,389,50
 Cocos nucifera,hindistan cevizi,yaprak çürüklüğü,hastalık,199,1218,192
-Cucumis sativus,salatalık,antraknoz,hastalık,108,702,110
-Cucumis sativus,salatalık,bakteriyel solgunluk,hastalık,119,722,90
-Cucumis sativus,salatalık,meyve karnı çürüklüğü,hastalık,60,759,110
-Cucumis sativus,salatalık,mildiyö,hastalık,127,690,109
-Cucumis sativus,salatalık,pythium meyve çürüklüğü,hastalık,59,740,131
-Cucumis sativus,salatalık,sağlıklı,,217,1472,201
-Cucumis sativus,salatalık,zamklı gövde yanıklığı,hastalık,118,684,118
+Cucumis sativus,salatalık,antraknoz,hastalık,20,119,21
+Cucumis sativus,salatalık,bakteriyel solgunluk,hastalık,20,109,30
+Cucumis sativus,salatalık,meyve karnı çürüklüğü,hastalık,20,110,30
+Cucumis sativus,salatalık,mildiyö,hastalık,20,120,19
+Cucumis sativus,salatalık,pythium meyve çürüklüğü,hastalık,10,108,42
+Cucumis sativus,salatalık,sağlıklı,,50,240,30
+Cucumis sativus,salatalık,zamklı gövde yanıklığı,hastalık,0,140,20
 Cucurbita pepo,sakız kabağı,külleme,hastalık,175,1598,60
 Fragaria × ananassa,çilek,sağlıklı,,56,340,60
 Fragaria × ananassa,çilek,yaprak yanıklığı,hastalık,66,979,64
 Glycine max,soya,sağlıklı,,422,4886,128
 Glycine max,soya,tırtıl,zararlı,225,1582,392
 Glycine max,soya,yaprak böceği (diabrotica),zararlı,147,687,257
-Helianthus annuus,ayçiçeği,kurşuni küf,hastalık,40,373,50
-Helianthus annuus,ayçiçeği,mildiyö,hastalık,47,418,105
-Helianthus annuus,ayçiçeği,sağlıklı,,22,583,40
-Helianthus annuus,ayçiçeği,yaprak yarası,hastalık,70,508,70
+Helianthus annuus,ayçiçeği,kurşuni küf,hastalık,0,67,0
+Helianthus annuus,ayçiçeği,mildiyö,hastalık,17,68,15
+Helianthus annuus,ayçiçeği,sağlıklı,,0,133,0
+Helianthus annuus,ayçiçeği,yaprak yarası,hastalık,30,79,30
 Malus domestica,elma,alternarya yaprak lekesi,hastalık,29,337,49
 Malus domestica,elma,gri leke,hastalık,20,243,70
 Malus domestica,elma,kahverengi leke,hastalık,20,320,40
@@ -86,9 +86,10 @@ Oryza sativa,pirinç (çeltik),yanıklık (blast),hastalık,175,1286,228
 Phaseolus vulgaris,fasulye,köşeli yaprak lekesi,hastalık,40,329,63
 Phaseolus vulgaris,fasulye,pas,hastalık,30,386,20
 Phaseolus vulgaris,fasulye,sağlıklı,,42,355,30
-Piper betle,betel,kahverengi leke,hastalık,6,78,11
-Piper betle,betel,sağlıklı,,65,269,39
-Piper betle,betel,yaprak kuruması,eksiklik/çevre,46,286,63
+Piper betle,betel,bakteriyel yaprak hastalığı,hastalık,9,197,40
+Piper betle,betel,kahverengi leke,hastalık,20,200,30
+Piper betle,betel,sağlıklı,,50,179,21
+Piper betle,betel,yaprak kuruması,eksiklik/çevre,30,177,40
 Prunus cerasus,vişne,külleme,hastalık,172,811,67
 Prunus cerasus,vişne,sağlıklı,,47,745,62
 Prunus persica,şeftali,bakteriyel leke,hastalık,230,2001,65
@@ -126,7 +127,10 @@ Vigna mungo,siyah maş (urad),yaprak buruşma virüsü,hastalık,20,121,10
 Vitis vinifera,asma (üzüm),esca (kav),hastalık,99,1224,60
 Vitis vinifera,asma (üzüm),isariopsis yaprak yanıklığı,hastalık,88,928,60
 Vitis vinifera,asma (üzüm),kara çürüklük,hastalık,68,1052,60
-Vitis vinifera,asma (üzüm),sağlıklı,,19,344,60
+Vitis vinifera,asma (üzüm),kırmızı leke virüsü,hastalık,60,727,110
+Vitis vinifera,asma (üzüm),kızarma (virüs dışı),eksiklik/çevre,10,249,13
+Vitis vinifera,asma (üzüm),sağlıklı,,130,1841,274
+Vitis vinifera,asma (üzüm),yaprak kıvrılma virüsü,hastalık,50,662,160
 Zea mays,mısır,gri yaprak lekesi,hastalık,29,424,60
 Zea mays,mısır,kuzey yaprak yanıklığı,hastalık,75,849,60
 Zea mays,mısır,pas,hastalık,110,1011,67

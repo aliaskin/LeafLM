@@ -18,10 +18,10 @@ def liste_oku(sutunlar=None):
     inat = pd.concat([pd.read_parquet(p) for p in sorted(LISTE.glob("inat_*.parquet"))], ignore_index=True)
     has = pd.read_parquet(LISTE / "hastalik.parquet")
     tur = pd.read_csv(LISTE / "turler.csv")
-    inat = inat.merge(tur[["tur_id", "bilimsel", "turkce", "familya", "kategori"]], on="tur_id", how="left")
+    inat = inat.merge(tur[["tur_id", "bilimsel", "turkce", "familya", "kategori", "konukcu", "durum"]], on="tur_id", how="left")
     inat["id"] = "inat_" + inat["foto_id"].astype(str)
     inat["kaynak"] = "inaturalist"
-    inat["durum"] = ""
+    inat["durum"] = inat["durum"].fillna("")
     has["foto_id"], has["gozlemci"] = -1, -1
     t = pd.concat([inat, has], ignore_index=True)
     return t[sutunlar] if sutunlar else t
