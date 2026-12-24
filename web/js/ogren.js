@@ -1,5 +1,5 @@
 // Uygulamanın "öğrenen" kısmı. Kullanıcının verdiği örnekler bu cihazda (IndexedDB) durur.
-// Bir örnek = tür modelinin çıkardığı 1.280 sayılık özet (gömme) + ad + küçük resim.
+// Bir örnek = bitki modelinin çıkardığı 960 sayılık özet (gömme) + ad + küçük resim.
 // Yeni örnekler anında benzerlik aramasında kullanılır, sonra model eğitimine de verilebilir.
 let ort = null;
 export function ortalamaAyarla(o) { ort = o; }
@@ -24,7 +24,7 @@ export function enYakin(v, ornekler) {
 }
 
 const ac = () => new Promise((ok, no) => {
-  const r = indexedDB.open("leaflm", 1);
+  const r = indexedDB.open("leaflm-2", 1);
   r.onupgradeneeded = () => r.result.createObjectStore("ornek", { keyPath: "id", autoIncrement: true });
   r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error);
 });
