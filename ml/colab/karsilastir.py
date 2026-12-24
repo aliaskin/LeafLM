@@ -75,6 +75,8 @@ def main(kok, sitede="canli"):
                 karar.append({"gorev": gorev, "surum": surum, "deney": aday["deney"], "onnx": str((aday["klasor"] / "model.onnx").relative_to(kok))})
             elif a > 0:
                 sonuc = cumle + " Ama emin olup yanıldığı fotoğraf daha çok, siteye çıkmasın."
+            elif u < 0:
+                sonuc = cumle + " Daha kötü, sitedeki kalsın."
             else:
                 sonuc = cumle + " Fark kesin değil, sitedeki kalsın."
         yazi += ["", sonuc, ""]

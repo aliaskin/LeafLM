@@ -63,6 +63,12 @@ def test_kesin_olmayan_fark_yayina_cikmaz(tmp_path):
     assert karsilastir.main(tmp_path) == []
 
 
+def test_kotu_model_kotu_diye_yazilir(tmp_path):
+    deney(tmp_path, "canli", 0.9)
+    deney(tmp_path, "k1", 0.5)
+    assert karsilastir.main(tmp_path) == [] and "Daha kötü" in (tmp_path / "KARSILASTIRMA.md").read_text()
+
+
 def test_farkli_veri_surumu_karsilastirilmaz(tmp_path):
     deney(tmp_path, "canli", 0.5, surum="eski")
     deney(tmp_path, "k1", 0.9)
