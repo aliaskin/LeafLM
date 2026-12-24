@@ -1,5 +1,6 @@
 import yollar as Y
-import os, json, sys
+import json, os, sys
+from pathlib import Path
 
 os.environ["TF_CPP_MIN_LOG_LEVEL"] = "3"
 import numpy as np, tensorflow as tf, onnxruntime as o
@@ -35,7 +36,6 @@ s = o.SessionOptions()
 s.intra_op_num_threads = 1
 s.log_severity_level = 3
 A = o.InferenceSession(W + "models/yaprak.onnx", s)
-B = o.InferenceSession(W + "models/turler.onnx", s)
 n = A.get_inputs()[0].name
 C = json.load(open(str(Y.CIKTI / "classes.json")))
 
@@ -48,28 +48,17 @@ def crop(x, r):
 res = {}
 for name in ("pv_test", "pd_test", "neg_test"):
     X = np.load(f"{Y.CIKTI}/{name}_x.npy", mmap_mode="r")
-    Y = np.load(f"{Y.CIKTI}/{name}_y.npy")
+    y = np.load(f"{Y.CIKTI}/{name}_y.npy")
     if name == "pv_test":
         k = np.random.default_rng(0).permutation(len(X))[: int(sys.argv[2])]
-        X, Y = X[k], Y[k]
+        X, y = X[k], y[k]
     P = np.concatenate(
         [
             sum(A.run(None, {n: crop(X[i : i + 32], r)})[0] for r in (1, 0.75)) / 2
             for i in range(0, len(X), 32)
         ]
     )
-    Q = []
-    for x in X:
-        a = [
-            B.run(["prob"], {"image": np.clip(np.round(crop(x[None], r)), 0, 255).astype("u1")})[0][0]
-            for r in (1, 0.75)
-        ]
-        Q.append((a[0] + a[1]) / 2)
-    res[name] = dict(
-        y=Y.tolist(),
-        P=np.round(P, 4).tolist(),
-        Q=[{int(i): round(float(q[i]), 4) for i in np.argsort(-q)[:6]} for q in Q],
-    )
+    res[name] = {}
     crops = np.array(
         [
             C.index(c)
@@ -80,6 +69,10 @@ for name in ("pv_test", "pd_test", "neg_test"):
     )
     crops[38] = 99
     b = P.argmax(1)
-    res[name]["acc"] = [float((b == Y).mean()), float((crops[b] == crops[Y]).mean()), len(Y)]
+    res[name]["acc"] = [float((b == y).mean()), float((crops[b] == crops[y]).mean()), len(y)]
     print(name, res[name]["acc"], flush=True)
-json.dump(res, open(str(Y.CIKTI / "eval.json"), "w"))
+p = Path(W + "data/olcum.json")
+d = json.loads(p.read_text())
+for ad, n, k in (("lab", "pv_test", 0), ("saha", "pd_test", 0), ("lab_urun", "pv_test", 1), ("saha_urun", "pd_test", 1), ("yaprak_degil", "neg_test", 0)):
+    d[ad] = {"dogruluk": round(res[n]["acc"][k], 4), "adet": res[n]["acc"][2]}
+p.write_text(json.dumps(d, ensure_ascii=False, indent=1))
