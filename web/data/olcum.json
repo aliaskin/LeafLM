@@ -21,23 +21,23 @@
  },
  "uygulama_saha": {
   "n": 236,
-  "yaprak": 186,
-  "urunD": 175,
-  "durum": 163,
-  "durumD": 130,
-  "tur": 14,
-  "b": 36,
+  "yaprak": 121,
+  "urunD": 117,
+  "durum": 107,
+  "durumD": 88,
+  "tur": 3,
+  "b": 112,
   "saglikYanlis": 0
  },
  "uygulama_lab": {
   "n": 1100,
-  "yaprak": 1089,
-  "urunD": 1087,
-  "durum": 1018,
-  "durumD": 1004,
-  "tur": 4,
-  "b": 7,
-  "saglikYanlis": 2
+  "yaprak": 979,
+  "urunD": 979,
+  "durum": 926,
+  "durumD": 915,
+  "tur": 1,
+  "b": 120,
+  "saglikYanlis": 1
  },
  "model_bayt": 11270958
 }

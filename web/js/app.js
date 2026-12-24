@@ -4,7 +4,7 @@ import * as Ogren from "./ogren.js";
 const $ = id => document.getElementById(id);
 const json = y => fetch(y).then(r => { if (!r.ok) throw new Error(y); return r.json(); });
 const el = (tag, metin, sinif) => { const e = document.createElement(tag); if (metin != null) e.textContent = metin; if (sinif) e.className = sinif; return e; };
-let V, turler, olcum, ornekler = [], son = null, yumusak = null, akis = null, canli = false, no = 0, onceki = "", yon = "environment", kareler = 0;
+let V, turler, olcum, ornekler = [], son = null, yumusak = null, akis = null, canli = false, no = 0, onceki = "", yon = "environment", kareler = 0, ayni = 0;
 
 const isci = new Worker(new URL("./isci.js", import.meta.url), { type: "module" });
 const beklenti = new Map();
@@ -46,7 +46,7 @@ async function kameraAc() {
   $("video").hidden = false; $("tuval").hidden = true; $("bos").hidden = true; $("cevir").hidden = false; $("orneklerKutu").hidden = true;
   devam();
 }
-function devam() { canli = true; yumusak = null; onceki = ""; kareler = 0; ayrintiKapat(); $("canliEtiket").hidden = false; $("canliEtiket").textContent = "Bakıyorum…"; $("kamera").textContent = "Dondur"; dongu(); }
+function devam() { canli = true; yumusak = null; onceki = ""; kareler = 0; ayni = 0; ayrintiKapat(); $("canliEtiket").hidden = false; $("canliEtiket").textContent = "Bakıyorum…"; $("kamera").textContent = "Dondur"; dongu(); }
 function dondur(yazi = "Görüntü donduruldu") { canli = false; $("video").pause(); $("canliEtiket").textContent = yazi; $("kamera").textContent = "Devam et"; }
 function sahneYazisi(b, p) { $("tuval").hidden = $("video").hidden = $("canliEtiket").hidden = true; $("sonuc").hidden = true; $("orneklerKutu").hidden = false; $("bos").hidden = false; $("bos").querySelector("h1").textContent = b; $("yukleme").textContent = p; $("cubuk").hidden = true; }
 
@@ -62,7 +62,9 @@ async function dongu() {
         if (yumusak) { const a = 0.45; for (const n of ["yaprak", "tur", "emb"]) for (let i = 0; i < r[n].length; i++) r[n][i] = a * r[n][i] + (1 - a) * yumusak[n][i]; }
         yumusak = r; r.kucuk = kucuk; kareler++;
         const s = degerlendir(r);
-        if (s.anahtar === onceki && kareler > 2 && s.anahtar !== son?.anahtar || !son && kareler > 3) goster(s);
+        ayni = s.anahtar === onceki ? ayni + 1 : 1;
+        // Tek karelik yanılmalar ekrana çıkmasın: ad söylemek için aynı sonuç 5 kare üst üste gelmeli.
+        if (s.anahtar !== son?.anahtar && ayni >= (s.tip === "belirsiz" ? 8 : 5)) goster(s);
         else if (s.anahtar === son?.anahtar) son = s;
         onceki = s.anahtar; $("canliEtiket").textContent = `Canlı · ${Math.round(r.ms)} ms`;
       } catch (e) { dondur("Hata: " + e.message); }

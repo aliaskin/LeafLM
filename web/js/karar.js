@@ -3,11 +3,12 @@
 
 export const ESIK = {
   bitkiYok: 0.5,     // "yaprak değil" olasılığı bunun üstündeyse yaprak modeline bakma
-  urun: 0.6,         // 14 üründen birini söylemek için gereken toplam olasılık
+  urun: 0.85,        // 14 üründen birini söylemek için gereken toplam olasılık
   durum: 0.6,        // hastalık adı söylemek için (ürün biliniyorken) gereken olasılık
-  tur: 0.4,          // 2.101 türden birini söylemek için
-  turEmin: 0.6,
-  celiski: 0.6,      // tür modeli başka bir cinsten bu kadar eminse ürün sonucuna güvenme
+  tur: 0.75,         // Türkçe kartı olan bir türü söylemek için
+  turYabanci: 0.9,   // kalan türler çoğunlukla Kuzey Amerika bitkisi, çok daha emin olmalı
+  turEmin: 0.9,
+  celiski: 0.4,      // tür modeli başka bir cinsten bu kadar eminse ürün sonucuna güvenme
   ogretilen: 0.4,    // kullanıcının öğrettiği bitkiyle benzerlik
 };
 
@@ -43,6 +44,6 @@ export function kararVer(yaprakP, turP, siniflar, turler, ogretilen = null, E = 
     return { tip: "yaprak", anahtar: `y:${urun}:${kesin ? ic[0].s.sinif : "?"}`, urun, guven: urunP, sinif: ic[0].s,
       durumGuven: ic[0].p, durumKesin: kesin, digerDurumlar: ic.slice(0, 3).filter(x => x.p > 0.05), adaylar };
   }
-  if (tur.v >= E.tur) return { tip: "tur", anahtar: "t:" + tur.i, tur: turler[tur.i], guven: tur.v, emin: tur.v >= E.turEmin, adaylar };
+  if (tur.v >= (turler[tur.i].t ? E.tur : E.turYabanci)) return { tip: "tur", anahtar: "t:" + tur.i, tur: turler[tur.i], guven: tur.v, emin: tur.v >= E.turEmin, adaylar };
   return { tip: "belirsiz", anahtar: "b", adaylar };
 }

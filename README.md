@@ -27,7 +27,7 @@ uvicorn api.index:app --reload --port 8000
 - 14 ürünün yaprağını ve 26 hastalık ya da zararı **kendi eğittiğimiz modelle** tanır.
 - 2.101 bitki türünü **Google'ın hazır, açık modeliyle** adlandırır. Bunların hastalıklarını bilmez.
 - Maydanoz iki listede de yok. Kamerayla 10 kare göstererek öğretilebilir, örnekler o cihazda kalır.
-- Emin değilse "Emin değilim" der. Portakal ve kabakta sağlıklı yaprak verisi olmadığı için hastalık söylemez.
+- Eğitilmediği bitkilerde yanılabilir; eşikler bunu azaltacak şekilde yüksek tutuldu. Emin değilse "Emin değilim" der. Portakal ve kabakta sağlıklı yaprak verisi olmadığı için hastalık söylemez.
 - "Daha fazla bilgi al" altındaki metinler hazır yazılmıştır, kaynağı olanlarda bağlantı var. Dil modeli henüz bağlı değil.
 - Mantar kapsam dışı.
 
@@ -41,7 +41,7 @@ Eğitimde kullanılmayan fotoğraflarla:
 | Fotoğraf | 1100 | 236 |
 | Bitki ve hastalık birlikte doğru | %98,4 | %71,2 |
 | Bitkinin adı doğru | %99,8 | %86,4 |
-| Uygulama bir durum söylediğinde doğru | %98,6 (1018 fotoğraf) | %79,8 (163 fotoğraf) |
+| Uygulama bir durum söylediğinde doğru | %98,8 (926 fotoğraf) | %82,2 (107 fotoğraf) |
 
 PlantDoc testi küçük (236 fotoğraf), bu yüzden birkaç puanlık oynama normaldir.
 <!--/OLCUM-->
