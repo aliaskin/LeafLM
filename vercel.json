@@ -3,7 +3,7 @@
   "framework": null,
   "buildCommand": null,
   "outputDirectory": "web",
-  "functions": { "api/index.py": { "excludeFiles": "{ml,web,tests,docs}/**" } },
+  "functions": { "api/index.py": { "excludeFiles": "{ml,web,tests,docs,veri}/**" } },
   "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index" }],
   "headers": [
     { "source": "/(models|vendor|fonts)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }

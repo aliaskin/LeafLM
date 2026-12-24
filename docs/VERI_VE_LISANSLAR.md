@@ -11,6 +11,9 @@
 | MobileNetV3 ImageNet ağırlıkları (Keras) | Eğitimin başlangıcı | Apache 2.0 (teyit edilecek) | |
 | [Literata](https://github.com/googlefonts/literata), [Figtree](https://github.com/erikdkennedy/figtree) | Sitenin yazı tipleri, `web/fonts` | SIL OFL 1.1 | Yalnız Türkçe için gereken harfler ayıklandı. Lisans metinleri `docs/lisanslar/` içinde |
 
+Büyük veri seti (iNaturalist, PlantVillage, AppleLeaf9 ve 20 hazır hastalık ve yabancı ot seti daha) ayrı tutulur: içeriği, lisansları ve indirme
+komutu [veri/README.md](../veri/README.md) içinde, kaynak listesi `veri/liste/kaynaklar.csv` içinde.
+
 Kendi kodumuzun lisansı henüz seçilmedi. Açık kaynak olması için ekip bir lisans seçip `LICENSE` ekleyecek.
 
 `web/models/turler.onnx`, Google Coral modelinin ONNX'e çevrilmiş ve özellik çıkışı eklenmiş halidir (Apache 2.0, metni

@@ -1,0 +1,143 @@
+# etken (bilimsel)|en sık görüldüğü bitki|durum. ~ işareti: yakın akrabalarında da görülür, fotoğraftaki bitki başka olabilir.
+# Elle yazıldı, uzman denetiminden geçmedi. Sondaki /z zararlı demektir.
+Phytophthora infestans|~Solanum tuberosum|geç yanıklık (mildiyö)
+Alternaria solani|~Solanum lycopersicum|erken yanıklık
+Septoria lycopersici|Solanum lycopersicum|septorya yaprak lekesi
+Erysiphe neolycopersici|~Solanum lycopersicum|külleme
+Pseudoperonospora cubensis|~Cucumis sativus|mildiyö
+Podosphaera xanthii|~Cucurbita pepo|külleme
+Bremia lactucae|~Lactuca sativa|mildiyö
+Septoria apiicola|~Apium graveolens|septorya yaprak lekesi
+Peronospora belbahrii|Ocimum basilicum|mildiyö
+Puccinia menthae|~Mentha spicata|pas
+Puccinia allii|~Allium sativum|pas
+Puccinia asparagi|Asparagus officinalis|pas
+Uromyces betae|~Beta vulgaris|pas
+Erysiphe betae|~Beta vulgaris|külleme
+Cercospora beticola|~Beta vulgaris|serkospora yaprak lekesi
+Uromyces appendiculatus|~Phaseolus vulgaris|pas
+Pseudocercospora griseola|~Phaseolus vulgaris|köşeli yaprak lekesi
+Uromyces viciae-fabae|~Vicia faba|pas
+Erysiphe pisi|~Pisum sativum|külleme
+Peronospora viciae|~Pisum sativum|mildiyö
+Fibroidium abelmoschi|Abelmoschus esculentus|külleme
+Erysiphe heraclei|~Daucus carota|külleme
+Wilsoniana portulacae|~Portulaca oleracea|beyaz pas
+Puccinia helianthi|~Helianthus annuus|pas
+Plasmopara halstedii|Helianthus annuus|mildiyö
+Puccinia sorghi|Zea mays|pas
+Puccinia triticina|~Triticum aestivum|kahverengi pas
+Puccinia striiformis|~Triticum aestivum|sarı pas
+Puccinia hordei|~Hordeum vulgare|pas
+Blumeria hordei|Hordeum vulgare|külleme
+Ustilago nuda|Hordeum vulgare|açık rastık
+Ustilago avenae|~Avena sativa|rastık
+Melampsora lini|~Linum usitatissimum|pas
+Melampsora ricini|Ricinus communis|pas
+Pseudoperonospora humuli|~Humulus lupulus|mildiyö
+Podosphaera macularis|Humulus lupulus|külleme
+Hemileia vastatrix|Coffea arabica|pas
+Pseudocercospora fijiensis|~Musa acuminata|sigatoka
+Venturia inaequalis|~Malus domestica|karaleke
+Podosphaera leucotricha|~Malus domestica|külleme
+Venturia pyrina|Pyrus communis|karaleke
+Gymnosporangium sabinae|Pyrus communis|memeli pas
+Erwinia amylovora|~Pyrus communis|ateş yanıklığı
+Monilinia fructigena|~Malus domestica|monilya meyve çürüklüğü
+Taphrina deformans|~Prunus persica|yaprak kıvırcıklığı (klok)
+Tranzschelia discolor|~Prunus persica|pas
+Podosphaera pannosa|~Rosa canina|külleme
+Diplocarpon rosae|~Rosa canina|karaleke
+Phragmidium mucronatum|~Rosa canina|pas
+Phragmidium tuberculatum|~Rosa canina|pas
+Emaravirus rosae|~Rosa multiflora|gül rozeti virüsü
+Taphrina pruni|~Prunus domestica|cep hastalığı
+Tranzschelia pruni-spinosae|~Prunus domestica|pas
+Blumeriella jaapii|~Prunus avium|yaprak lekesi
+Podosphaera cerasi|~Prunus avium|külleme
+Taphrina wiesneri|~Prunus avium|cadı süpürgesi
+Podosphaera aphanis|~Fragaria × ananassa|külleme
+Diplocarpon fragariae|~Fragaria × ananassa|yaprak yanıklığı
+Phragmidium rubi-idaei|~Rubus idaeus|pas
+Podosphaera mors-uvae|~Ribes uva-crispa|külleme
+Cronartium ribicola|~Ribes nigrum|pas
+Naohidemyces vacciniorum|~Vaccinium corymbosum|pas
+Plasmopara viticola|~Vitis vinifera|mildiyö
+Erysiphe necator|~Vitis vinifera|külleme
+Phyllosticta ampelicida|~Vitis vinifera|kara çürüklük
+Colomerus vitis|~Vitis vinifera|uyuz (tüylü akar)/z
+Daktulosphaira vitifoliae|~Vitis vinifera|filoksera/z
+Phyllocnistis vitegenella|~Vitis vinifera|yaprak galeri güvesi/z
+Emaravirus fici|Ficus carica|incir mozaik virüsü
+Cerotelium fici|~Ficus carica|pas
+Venturia oleaginea|Olea europaea|halkalı leke
+Pseudomonas savastanoi|~Olea europaea|zeytin kanseri (siğil)
+Erysiphe corylacearum|~Corylus avellana|külleme
+Phytoptus avellanae|~Corylus avellana|kozalak akarı/z
+Aceria tristriata|~Juglans regia|yaprak gal akarı/z
+Aceria erinea|~Juglans regia|keçe akarı/z
+Panaphis juglandis|~Juglans regia|ceviz yaprak biti/z
+Phyllactinia moricola|~Morus alba|külleme
+Cercospora kaki|Diospyros kaki|yaprak lekesi
+Diplocarpon mespili|~Cydonia oblonga|yaprak yanıklığı
+Phyllocnistis citrella|~Citrus × limon|yaprak galeri güvesi/z
+Aleurothrixus floccosus|~Citrus × limon|yünlü beyaz sinek/z
+Marchalina hellenica|~Pinus brutia|çam pamuklu koşnili/z
+Aulacaspis tubercularis|~Mangifera indica|beyaz mango koşnili/z
+Myzus cerasi|~Prunus avium|kiraz yaprak biti/z
+Eriosoma lanigerum|~Malus domestica|pamuklu bit/z
+Pterochloroides persicae|~Prunus persica|gövde kanlı biti/z
+Stephanitis pyri|~Pyrus communis|armut kaplanı/z
+Eriophyes pyri|~Pyrus communis|yaprak uyuzu/z
+Leptinotarsa decemlineata|~Solanum tuberosum|patates böceği/z
+Brevicoryne brassicae|~Brassica oleracea|lahana yaprak biti/z
+Pieris brassicae|~Brassica oleracea|lahana kelebeği/z
+Aleyrodes proletella|~Brassica oleracea|lahana beyaz sineği/z
+Crioceris asparagi|Asparagus officinalis|kuşkonmaz böceği/z
+Cydalima perspectalis|~Buxus sempervirens|şimşir güvesi/z
+Puccinia buxi|~Buxus sempervirens|pas
+Cameraria ohridella|~Aesculus hippocastanum|kestane yaprak galeri güvesi/z
+Phyllosticta sphaeropsoidea|~Aesculus hippocastanum|yaprak lekesi
+Corythucha ciliata|~Platanus orientalis|çınar kaplanı/z
+Erysiphe platani|~Platanus × hispanica|külleme
+Apiognomonia veneta|~Platanus × hispanica|antraknoz
+Erysiphe alphitoides|~Quercus robur|külleme
+Corythucha arcuata|~Quercus robur|meşe kaplanı/z
+Andricus kollari|~Quercus robur|mazı arısı/z
+Rhytisma acerinum|~Acer pseudoplatanus|katran lekesi
+Sawadaea bicornis|~Acer campestre|külleme
+Rhytisma salicinum|~Salix caprea|katran lekesi
+Melampsoridium betulinum|~Betula pendula|pas
+Exobasidium camelliae|~Camellia japonica|yaprak şişkinliği
+Puccinia malvacearum|~Alcea rosea|pas
+Puccinia pelargonii-zonalis|~Pelargonium × hybridum|pas
+Puccinia antirrhini|~Antirrhinum majus|pas
+Puccinia iridis|~Iris × germanica|pas
+Puccinia hemerocallidis|~Hemerocallis fulva|pas
+Puccinia vincae|~Vinca major|pas
+Puccinia violae|~Viola odorata|pas
+Puccinia taraxaci|~Taraxacum officinale|pas
+Puccinia hieracii|~Taraxacum officinale|pas
+Puccinia cressae|Cressa cretica|pas
+Puccinia chrysanthemi|~Chrysanthemum × morifolium|pas
+Erysiphe euonymicola|~Euonymus japonicus|külleme
+Erysiphe australiana|Lagerstroemia indica|külleme
+Erysiphe berberidis|~Berberis aquifolium|külleme
+Cumminsiella mirabilissima|~Berberis aquifolium|pas
+Erysiphe syringae|~Syringa vulgaris|külleme
+Pseudoidium hortensiae|~Hydrangea macrophylla|külleme
+Coleosporium plumeriae|~Plumeria rubra|pas
+Aculops fuchsiae|~Fuchsia magellanica|fuşya gal akarı/z
+Acanthococcus lagerstroemiae|~Lagerstroemia indica|kabuklu bit/z
+Aphis nerii|~Nerium oleander|zakkum yaprak biti/z
+Lilioceris lilii|~Lilium candidum|zambak böceği/z
+Macrosiphum rosae|~Rosa canina|gül yaprak biti/z
+Diplolepis rosae|~Rosa canina|gül mazı arısı/z
+Phytomyza ilicis|~Ilex aquifolium|yaprak galeri sineği/z
+Aceria hibisci|~Hibiscus × rosa-sinensis|yaprak gal akarı/z
+Baizongia pistaciae|Pistacia terebinthus|gal yaprak biti/z
+Forda marginata|~Pistacia terebinthus|gal yaprak biti/z
+Aploneura lentisci|Pistacia lentiscus|gal yaprak biti/z
+Tobamovirus opuntiae|~Opuntia ficus-indica|virüs lekesi
+Dactylopius opuntiae|~Opuntia ficus-indica|koşnil/z
+Uromyces hyacinthi|Hyacinthus orientalis|pas

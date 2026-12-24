@@ -4,7 +4,16 @@ __pycache__/
 *.db
 .venv/
 node_modules/
-veri/
+# veri/ içinde yalnız liste ve kod tutulur; indirilen fotoğraflar buraya gelir ama repoya girmez
+/veri/*
+!/veri/README.md
+!/veri/SURUM_NOTU.md
+!/veri/*.py
+!/veri/liste/
+!/veri/kaynak/
+!/veri/fotograflar.csv.gz
+!/veri/veritabani/
+/leaf_veri/
 ml/cikti/
 .vercel
 .pytest_cache/
