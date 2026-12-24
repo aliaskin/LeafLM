@@ -141,7 +141,7 @@ export function dogruluk() {
       { oran: o.saha.dogruluk, ad: "Hastalık, gerçek ortam fotoğrafı", alt: `${sayi(o.saha.adet)} fotoğraf, internetten toplanmış (PlantDoc)` }],
     nokta: u && { dogru: u.durumD, yanlis: u.durum - u.durumD, sessiz: u.n - u.durum,
       metin: `Aynı ${sayi(u.n)} gerçek ortam fotoğrafını uygulamaya verdik. ${sayi(u.durum)} tanesinde bir durum söyledi, bunların ${sayi(u.durumD)} tanesi doğruydu. Emin olmadığı ${sayi(u.n - u.durum)} fotoğrafta durum söylemedi.` },
-    not: `Ölçümler eğitimde hiç kullanılmayan fotoğraflarla yapıldı. Listemizde olmayan ${sayi(o.bitki.bilinmeyen_adet)} bitki fotoğrafının ${yuzde(o.bitki.bilinmeyene_ad)} kadarına yanlışlıkla ad verdi.`,
+    not: `Ölçümler eğitimde hiç kullanılmayan fotoğraflarla yapıldı. Listemizde olmayan ${sayi(o.bitki.bilinmeyen_adet)} bitki fotoğrafının ${yuzde(o.bitki.bilinmeyene_ad)} kadarına yanlışlıkla ad verdi. Hastalık modelinin test fotoğraflarına eğitim sırasında da bakıldı, o iki sayı biraz iyimser olabilir.`,
   };
 }
 /** Sayfadaki "nasıl çalışır" örneği: örnek fotoğrafın veri setindeki gerçek etiketi */
