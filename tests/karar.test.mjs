@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { adVer, durumVer, HASTALIK_URUNU } from "../web/js/karar.js";
+import { adVer, durumVer, onaylanacak, urunOnayla, HASTALIK_URUNU } from "../web/js/karar.js";
 import { enYakin } from "../web/js/ogren.js";
 const oku = y => JSON.parse(readFileSync(new URL("../web/data/" + y, import.meta.url)));
 const V = oku("hastaliklar.json"), B = oku("bitkiler.json"), S = V.siniflar;
@@ -10,8 +10,14 @@ const ver = (o, ogr) => adVer(sira.map(k => o[k] || 0), sira, B.benzer, ogr);
 const yaprak = o => { const p = new Array(S.length + 1).fill(0); for (const [k, v] of Object.entries(o)) p[k === "yok" ? S.length : S.findIndex(s => s.sinif === k)] = v; return p; };
 
 test("güçlü sonuçta adı söyler", () => assert.equal(ver({ marul: .8 }).bitki, "marul"));
-test("zayıf sonuçta ad vermez, adayları gösterir", () => { const r = ver({ marul: .35, ispanak: .2, _bilinmeyen: .4 }); assert.equal(r.tip, "belirsiz"); assert.equal(r.adaylar[0].k, "marul"); });
+test("zayıf sonuçta ad vermez, adayları gösterir", () => { const r = ver({ marul: .35, ispanak: .15, _bilinmeyen: .4 }); assert.equal(r.tip, "belirsiz"); assert.equal(r.adaylar[0].k, "marul"); });
 test("karışan iki bitkide ikisini de söyler", () => assert.deepEqual(ver({ maydanoz: .45, kisnis: .4 }).bitkiler, ["maydanoz", "kisnis"]));
+test("yaprak modeli ilk aday ürünü onaylayabilir, başka ürünü öne geçiremez", () => {
+  const k = ver({ domates: .3, _bilinmeyen: .2 }); assert.equal(onaylanacak(k), "domates");
+  assert.equal(urunOnayla(k, yaprak({ "Tomato___Late_blight": .9 }), S).bitki, "domates");
+  assert.equal(urunOnayla(k, yaprak({ "Potato___Late_blight": .95 }), S).tip, "belirsiz");
+  assert.equal(onaylanacak(ver({ marul: .4 })), null);
+});
 test("ilgisiz iki bitkide ikili ad vermez", () => assert.equal(ver({ maydanoz: .45, lale: .4 }).tip, "belirsiz"));
 test("bitki yoksa söyler", () => assert.equal(ver({ _bitki_degil: .9 }).tip, "bitki_yok"));
 test("bilinmeyen bitkiye ad vermez", () => assert.equal(ver({ _bilinmeyen: .9, marul: .1 }).tip, "belirsiz"));

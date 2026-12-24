@@ -5,11 +5,23 @@ import yollar as Y
 
 o = json.loads((Y.REPO / "web/data/olcum.json").read_text())
 y = lambda x: "%" + f"{100 * x:.1f}".replace(".", ",")
-s, l, n = o["uygulama_saha"], o["uygulama_lab"], o["yaprak_degil"]
-print(f"""Leaf LM yaprak modeli, ölçülen doğruluk
+s, l, n, b = o["uygulama_saha"], o["uygulama_lab"], o["yaprak_degil"], o["bitki"]
+print(f"""Leaf LM, ölçülen doğruluk (sürüm {o["surum"]})
+
+A) BİTKİ MODELİ (web/models/bitki.onnx): 115 bitki, "bilinmeyen bitki", "bitki değil"
+MobileNetV3-Large, ImageNet ağırlıklarından başlatıldı. 88.045 tekil fotoğraf: eğitim 69.299, doğrulama 6.892, test 11.854.
+Ayrıca PlantVillage ve PlantDoc eğitim yaprakları. Ayrım fotoğrafçıya göre yapıldı. Eşikler yalnız doğrulama kümesinde seçildi.
+
+   Listedeki bitkiler ({b["adet"]} test fotoğrafı: iNaturalist, Open Images, telefonla çekilmiş market fotoğrafları)
+   Tek ad söylediği: {y(b["ad_soyleme"])}, söylediği adların doğru olanı: {y(b["dogru_soylerse"])}
+   "Şu ya da bu olabilir" dediği: {y(b["ikili"])}. Kalanında "Emin değilim".
+   Listede olmayan bitkiler ({b["bilinmeyen_adet"]} fotoğraf): {y(b["bilinmeyene_ad"])} kadarına yanlışlıkla ad verdi.
+   Bitki olmayan fotoğraflar ({b["bitki_degil_adet"]}): {y(b["bitki_olmayana_ad"])} kadarına ad verdi (mantar ve zencefil).
+
+B) YAPRAK DURUMU MODELİ, 14 ürün
 
 Model: MobileNetV3-Large, ImageNet ağırlıklarından başlatıldı. 38 bitki/hastalık sınıfı ve "yaprak değil".
-Ölçülen dosya: web/models/yaprak.onnx (yayındaki model). Her fotoğraf için tam kare ve yakın plan sonucunun ortalaması.
+Ölçülen dosya: web/models/yaprak.onnx. Her fotoğraf için tam kare ve yakın plan sonucunun ortalaması.
 
 1) PlantVillage test fotoğrafları ({o["lab"]["adet"]} fotoğraf)
    Laboratuvarda düz zeminde çekilmiş tek yapraklar. Aynı yaprağın fotoğrafları eğitim ve teste bölünmedi.
@@ -30,4 +42,4 @@ Model: MobileNetV3-Large, ImageNet ağırlıklarından başlatıldı. 38 bitki/h
 
 Dikkat: Eğitim sırasında her turda bu test fotoğraflarına da bakıldı, ayrı bir doğrulama kümesi yok. Bu yüzden
 rakamlar biraz iyimser olabilir. {s["n"]} fotoğraflık testte birkaç puanlık fark rastlantı olabilir.
-2.101 türlük tür modeli bizim eğitimimiz değildir, bu ölçümlere dahil değildir.""")
+Bu not yalnız yaprak modeli (B) içindir; bitki modelinin ayrı doğrulama kümesi var.""")

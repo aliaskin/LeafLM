@@ -6,7 +6,7 @@
 //   kareBak / fotoBak    görüntüden sonuç çıkarır, dönen değer gorunum() çıktısıdır
 //   ozet(piksel)         öğretme için görüntünün sayısal özeti
 //   kapsam(), ara(), dogruluk(), kaynaklar(), adlar()   sayfadaki bölümlerin içeriği
-import { adVer, durumVer, HASTALIK_URUNU, SAGLIKLI_ORNEK_YOK } from "./karar.js";
+import { adVer, durumVer, onaylanacak, urunOnayla, HASTALIK_URUNU, SAGLIKLI_ORNEK_YOK } from "./karar.js";
 import * as Ogren from "./ogren.js";
 
 const json = y => fetch(y).then(r => { if (!r.ok) throw new Error(y); return r.json(); });
@@ -37,13 +37,19 @@ export const baslat = () => isci.postMessage({ tip: "yukle", surum: olcum.surum 
 // ---------- görüntüden sonuca ----------
 const karistir = (yeni, eski, a) => { for (let i = 0; i < yeni.length; i++) yeni[i] = a * yeni[i] + (1 - a) * eski[i]; return yeni; };
 let yaprakHafiza = null;
-/** Önce ad. Ad, hastalığını bildiğimiz bir ürünse aynı görüntülere yaprak modeli de bakar. */
+/** Aynı görüntülere yaprak modeli de bakar. Canlı kamerada önceki karelerle yumuşatılır. */
+async function yaprakBak(bitki, pikseller, canli) {
+  let y = null; for (const p of pikseller) { const c = (await calistir(p, "yaprak")).yaprak; y = y ? karistir(c, y, 0.5) : c; }
+  if (canli && yaprakHafiza?.bitki === bitki) y = karistir(y, yaprakHafiza.y, 0.45);
+  yaprakHafiza = { bitki, y }; return y;
+}
+/** Önce ad. Ad (ya da belirsizken ilk aday) hastalığını bildiğimiz bir ürünse yaprak modeline de sorulur. */
 async function sonucla(r, kucuk, pikseller, canli) {
-  const v = Ogren.normallestir(r.emb), s = adVer(r.bitki, B.siralama, B.benzer, Ogren.enYakin(v, ornekler));
-  if (s.tip === "bitki" && HASTALIK_URUNU[s.bitki]) {
-    let y = null; for (const p of pikseller) { const c = (await calistir(p, "yaprak")).yaprak; y = y ? karistir(c, y, 0.5) : c; }
-    if (canli && yaprakHafiza?.bitki === s.bitki) y = karistir(y, yaprakHafiza.y, 0.45);
-    yaprakHafiza = { bitki: s.bitki, y }; s.durum = durumVer(s.bitki, y, V.siniflar); s.anahtar += ":" + (s.durum.sinif?.sinif || s.durum.neden);
+  const v = Ogren.normallestir(r.emb); let s = adVer(r.bitki, B.siralama, B.benzer, Ogren.enYakin(v, ornekler));
+  const urun = s.tip === "bitki" && HASTALIK_URUNU[s.bitki] ? s.bitki : onaylanacak(s);
+  if (urun) {
+    const y = await yaprakBak(urun, pikseller, canli); s = urunOnayla(s, y, V.siniflar);
+    if (s.tip === "bitki") { s.durum = durumVer(s.bitki, y, V.siniflar); s.anahtar += ":" + (s.durum.sinif?.sinif || s.durum.neden); }
   }
   return { ...gorunum(s), v, kucuk };
 }
