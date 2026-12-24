@@ -6,6 +6,6 @@
   "functions": { "api/index.py": { "excludeFiles": "{ml,web,tests,docs}/**" } },
   "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index" }],
   "headers": [
-    { "source": "/(models|vendor)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }
+    { "source": "/(models|vendor|fonts)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }] }
   ]
 }

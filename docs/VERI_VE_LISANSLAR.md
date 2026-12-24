@@ -9,6 +9,7 @@
 | [Google Coral test_data](https://github.com/google-coral/test_data) iNaturalist bitki modeli | 2.101 tür adı | Apache 2.0 | Hazır model, raporda kaynak gösterilmeli |
 | [onnxruntime-web](https://www.npmjs.com/package/onnxruntime-web) | Modeli tarayıcıda çalıştırma | MIT | `web/vendor/ort` |
 | MobileNetV3 ImageNet ağırlıkları (Keras) | Eğitimin başlangıcı | Apache 2.0 (teyit edilecek) | |
+| [Literata](https://github.com/googlefonts/literata), [Figtree](https://github.com/erikdkennedy/figtree) | Sitenin yazı tipleri, `web/fonts` | SIL OFL 1.1 | Yalnız Türkçe için gereken harfler ayıklandı. Lisans metinleri `docs/lisanslar/` içinde |
 
 Kendi kodumuzun lisansı henüz seçilmedi. Açık kaynak olması için ekip bir lisans seçip `LICENSE` ekleyecek.
 

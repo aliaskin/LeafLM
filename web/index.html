@@ -4,68 +4,122 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Leaf LM</title>
-<meta name="description" content="Bitkiyi kameradan tanıyan, yaprağındaki hastalığı söyleyen uygulama.">
-<meta name="theme-color" content="#12261b">
+<meta name="description" content="Bitkiyi kameradan tanıyan, yaprağındaki hastalık belirtisini söyleyen uygulama. Üniversite bitirme projesi.">
+<meta name="theme-color" content="#0b2e1f">
 <link rel="icon" href="img/simge.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="js/tani.js"><link rel="modulepreload" href="js/kart.js"><link rel="modulepreload" href="js/sayfa.js">
 </head>
 <body>
-<header class="ust">
-  <a class="marka" href="./"><img src="img/simge.svg" alt="" width="26" height="26">Leaf LM</a>
-  <button class="yalin" id="hakkindaAc" type="button">Neyi tanır?</button>
+<a class="atla" href="#uygulama">Araca geç</a>
+<header class="ust-serit">
+  <a class="marka" href="./"><img src="img/simge.svg" alt="" width="30" height="30">Leaf LM</a>
+  <nav aria-label="Sayfa"><a href="#nasil">Nasıl çalışır?</a><a href="#neler">Neleri tanır?</a><a href="#ogretme">Öğret</a><a href="#proje">Proje</a></nav>
 </header>
 <main>
-  <section class="sahne" id="sahne" aria-label="Görüntü">
-    <video id="video" playsinline muted hidden></video>
-    <canvas id="tuval" hidden></canvas>
+<section id="uygulama" data-durum="bos" aria-label="Bitki tanıma">
+  <div class="giris">
+    <h1>Yaprağı göster, ne olduğunu söyleyeyim.</h1>
+    <p>Bitkinin adını bulur, yaprağında hastalık belirtisi varsa söyler. Emin değilse onu da söyler.</p>
+  </div>
+  <div class="sahne" id="sahne">
+    <img class="kapak" src="img/yaprak.svg" alt="" width="900" height="780">
+    <video id="video" playsinline muted hidden aria-label="Kamera görüntüsü"></video>
+    <canvas id="tuval" hidden role="img" aria-label="Baktığım fotoğraf"></canvas>
     <div class="cerceve" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <p class="etiket" id="canliEtiket" hidden></p>
-    <div class="bos" id="bos">
-      <h1>Bitkiyi göster, ne olduğunu söyleyeyim.</h1>
-      <p id="yukleme" role="status">Modeller yükleniyor…</p>
-      <progress id="cubuk" max="100" value="0" aria-label="Yükleme"></progress>
-    </div>
-  </section>
-  <section class="panel">
+    <p class="etiket" id="etiket" hidden></p>
+    <button class="kapat" id="kapat" type="button" hidden aria-label="Kapat ve başa dön"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="ogretKat" id="ogretKat" hidden><p id="ogretKatMetin" role="status"></p><div class="dugmeler"><button class="ana" id="ogretBasla" type="button">Başla</button><button id="ogretVazgec" type="button">Vazgeç</button></div></div>
+  </div>
+  <div class="kumanda dugmeler"><button id="dondur" type="button" hidden>Dondur</button><button id="cevir" type="button" hidden aria-label="Kamerayı çevir, ön ve arka kamera arasında geç">Kamerayı çevir</button></div>
+  <div id="sonucAlani"></div>
+  <div class="baslat">
     <div class="dugmeler">
-      <button class="ana" id="kamera" type="button" disabled>Kamerayı aç</button>
-      <button id="yukle" type="button" disabled>Fotoğraf yükle</button>
-      <button id="cevir" type="button" hidden aria-label="Ön ve arka kamera arasında geç">Çevir</button>
+      <button class="ana" id="kamera" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l1.6-2.5h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg>Kamerayı aç</button>
+      <button id="yukle" type="button">Fotoğraf yükle</button>
       <input id="dosya" type="file" accept="image/*" hidden>
     </div>
-    <article class="sonuc" id="sonuc" aria-live="polite" hidden>
-      <p class="guven" id="guven"></p>
-      <h2 id="ad"></h2>
-      <p class="latince" id="latince"></p>
-      <p class="karar" id="karar"></p>
-      <button class="ana" id="daha" type="button" aria-expanded="false" aria-controls="ayrinti">Daha fazla bilgi al</button>
-      <div id="ayrinti" hidden></div>
-      <div class="dogru" id="dogru">
-        <span>Bu doğru mu?</span>
-        <button type="button" id="evet">Evet</button>
-        <button type="button" id="hayir">Hayır</button>
-      </div>
-    </article>
-    <div class="ornekler" id="orneklerKutu">
-      <h3>Örnek fotoğrafla dene</h3>
-      <div id="ornekler"></div>
-    </div>
-    <button class="yalin" id="ogretAc" type="button" disabled>Yeni bitki öğret</button>
-  </section>
+    <div class="yukleme" id="yukleme"><progress id="cubuk" max="100" value="0" aria-label="Modellerin inmesi"></progress><p id="yuklemeMetin">Modeller iniyor</p></div>
+    <div class="orneklerKutu"><p>Yanında bitki yoksa bir örnekle dene</p><div id="ornekler"></div></div>
+  </div>
+  <p id="duyuru" class="gizli" role="status"></p>
+</section>
+
+<section class="bant gecmis" id="gecmis" hidden aria-labelledby="gecmisB">
+  <div class="baslikSatiri"><h2 id="gecmisB">Son baktıkların</h2><button class="yalin" id="gecmisSil" type="button">Hepsini sil</button></div>
+  <ul id="gecmisListe"></ul>
+</section>
+
+<section class="bant nasil" id="nasil" aria-labelledby="nasilB">
+  <h2 id="nasilB">Önce kısa cevap, gerisi istersen</h2>
+  <ol class="adimlar">
+    <li><div class="gorsel foto"><img id="anlatimFoto" src="img/ornek2.jpg" alt="" loading="lazy" width="480" height="480"><div class="cerceve" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+      <h3>Yaprağı göster</h3><p>Kamerayı tut ya da fotoğraf yükle. Tek yaprak, yakından ve aydınlıkta en iyi sonucu verir.</p></li>
+    <li><div class="gorsel ekran" id="anlatimSonuc"></div>
+      <h3>Adını ve durumunu oku</h3><p>Bitkinin adı ve tek cümlelik durumu çıkar. Güçlü bir eşleşme yoksa tahmin yürütmez, “Emin değilim” der.</p></li>
+    <li><div class="gorsel ekran bilgi" id="anlatimBilgi"></div>
+      <h3>Merak edersen devam et</h3><p>Ne yapman gerektiği, yemeden önce bilmen gerekenler ve kaynağı “Daha fazla bilgi al” düğmesinin arkasında.</p></li>
+  </ol>
+  <p class="teknik"><b>Fotoğrafın cihazından çıkmaz.</b> Modeller tarayıcına iner ve orada çalışır. Her görüntü 224 × 224 piksele küçültülür, modeller bitkinin adını ve yaprağındaki belirtiyi bu küçük karede arar.</p>
+</section>
+
+<section class="bant neler" id="neler" aria-labelledby="nelerB">
+  <div class="ikili"><div><h2 id="nelerB">Neleri tanır?</h2><p id="kapsamOzet"></p></div>
+  <div class="ara"><label for="bitkiAra">Bitkini ara</label><input id="bitkiAra" type="search" autocomplete="off" placeholder="Domates, zeytin, maydanoz…"></div></div>
+  <div id="aramaDurum" role="status"></div>
+  <div class="karolar" id="urunler"></div>
+  <h3 id="ayricaBaslik">Yalnız adını söylediği bitkilerden bazıları</h3>
+  <div class="karolar kucuk" id="ayrica"></div>
+  <button id="ayricaHepsi" type="button" hidden></button>
+  <p class="kaynak" id="ayricaMetin"></p>
+</section>
+
+<section class="bant ogretme" id="ogretme" aria-labelledby="ogretmeB">
+  <div><h2 id="ogretmeB">Listede yoksa sen öğret</h2>
+    <p>Bitkinin adını yaz, kameraya birkaç açıdan göster. On kare yeter, hemen ardından tanımaya başlar. Model yeniden eğitilmez: yeni görüntüyü senin örneklerinle karşılaştırır.</p>
+    <button class="ana" id="ogretAc" type="button">Yeni bitki öğret</button></div>
+  <div class="raf"><h3>Bu cihazda öğrettiklerin</h3>
+    <p id="ogretilenBos">Henüz bir bitki öğretmedin. Mutfaktaki maydanozla başlayabilirsin.</p>
+    <ul id="ogretilenler"></ul>
+    <button class="yalin" id="disaAktar" type="button" hidden>Örnekleri eğitim için indir</button></div>
+</section>
+
+<section class="bant olcumler" id="olcum" aria-labelledby="olcumB">
+  <h2 id="olcumB">Ne kadar doğru?</h2><p id="olcumNe"></p>
+  <div class="olcumIkili">
+    <div><div id="cubuklar"></div><p class="kaynak" id="olcumNot"></p></div>
+    <div id="noktaKutu"><h3>Emin değilse susar</h3><p id="noktaMetin"></p><div id="noktalar" aria-hidden="true"></div><ul id="noktaAnahtar"></ul></div>
+  </div>
+</section>
+
+<section class="bant proje" id="proje" aria-labelledby="projeB">
+  <div class="projeIkili">
+    <div><h2 id="projeB">Üç kişilik bir bitirme projesi</h2>
+      <p>Leaf LM bir üniversite bitirme projesi. Hastalık modelini açık veri setleriyle kendimiz eğittik ve sonuçlarını yukarıda olduğu gibi yazdık.</p>
+      <h3>Sırada ne var?</h3>
+      <ul><li>Daha büyük bir veri setiyle daha çok bitki</li><li>Sonuç hakkında soru sorabileceğin bir dil modeli. Henüz bağlı değil.</li></ul>
+      <p class="uyari">Leaf LM bir uzmanın yerini tutmaz. Buradaki sonuca bakarak yabani bir bitkiyi yeme. Mantarları tanımaz.</p></div>
+    <div><h3>Kullandığımız kaynaklar</h3><ul id="kaynaklar"></ul><p class="kaynak" id="fotoKunye"></p></div>
+  </div>
+</section>
 </main>
-<dialog id="ogretPencere">
-  <form method="dialog" id="ogretForm">
-    <h2 id="ogretBaslik">Yeni bitki öğret</h2>
-    <p id="ogretMetin"></p>
-    <label for="ogretAd">Bitkinin adı</label>
-    <input id="ogretAd" list="adlar" autocomplete="off" maxlength="60" required placeholder="Maydanoz">
-    <datalist id="adlar"></datalist>
-    <p class="durum" id="ogretDurum" role="status"></p>
-    <div class="dugmeler"><button class="ana" id="ogretBaslat" value="tamam">Öğret</button><button type="button" id="ogretKapat">Vazgeç</button></div>
-    <div id="ogretilenler"></div>
+<footer><a class="marka" href="./"><img src="img/simge.svg" alt="" width="26" height="26">Leaf LM</a><a href="#uygulama">Başa dön</a></footer>
+<div class="hizli" id="hizli"><button class="ana" id="hizliKamera" type="button">Kamerayı aç</button></div>
+<p class="bildirim" id="bildirim" role="status" hidden></p>
+
+<dialog id="ogretPencere" aria-labelledby="ogretBaslik">
+  <form id="ogretForm">
+    <h2 id="ogretBaslik">Yeni bitki öğret</h2><p id="ogretMetin"></p>
+    <label for="ogretAd">Bitkinin adı</label><input id="ogretAd" list="adlar" autocomplete="off" maxlength="60" placeholder="Maydanoz"><datalist id="adlar"></datalist>
+    <p class="hata" id="ogretHata" role="alert"></p>
+    <div class="dugmeler"><button class="ana" id="ogretKaydet">Kaydet</button><button class="ana" id="ogretKamera">Kamerayla göster</button><button type="button" id="ogretFoto">Fotoğraf seç</button><button class="yalin" type="button" data-kapat>Vazgeç</button></div>
+    <input id="ogretDosya" type="file" accept="image/*" multiple hidden>
   </form>
 </dialog>
-<dialog id="hakkinda"><div id="hakkindaIc"></div><form method="dialog"><button class="ana">Kapat</button></form></dialog>
+<dialog id="bitkiPencere" aria-label="Bitki bilgisi"><div id="bitkiIc"></div><button class="ana" type="button" data-kapat>Kapat</button></dialog>
+<noscript><p class="bildirim">Leaf LM bitkiye tarayıcının içinde baktığı için JavaScript açık olmalı.</p></noscript>
 <script type="module" src="js/app.js"></script>
 </body>
 </html>

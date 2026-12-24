@@ -18,3 +18,7 @@ test("öğretilen bitki öne geçer", () => assert.equal(sor({}, {}, { ad: "Mayd
 test("onaylar benzerlik aramasına girmez", () => assert.equal(enYakin([1, 0], [{ ad: "x", tur: "onay", v: [1, 0] }]), null));
 test("her kartın kaynağı tanımlı ya da açıkça boş", () => { for (const s of S) for (const k of [s.bakim_kaynak, s.yeme_kaynak]) assert.ok(k === null || V.kaynaklar[k], s.sinif); });
 test("tür listesi modelin çıktısıyla aynı uzunlukta", () => assert.equal(T.length, 2102));
+test("betiklerin aradığı her öğe sayfada var", () => {
+  const oku = y => readFileSync(new URL("../web/" + y, import.meta.url), "utf8"), sayfa = oku("index.html");
+  for (const f of ["js/app.js", "js/sayfa.js"]) for (const [, id] of oku(f).matchAll(/\$\("(\w+)"\)/g)) assert.ok(sayfa.includes(`id="${id}"`), `${f}: ${id}`);
+});
