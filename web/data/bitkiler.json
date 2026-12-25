@@ -1,0 +1,896 @@
+{
+ "siralama": [
+  "_bilinmeyen",
+  "_bitki_degil",
+  "adacayi",
+  "afrika_menekse",
+  "ahududu",
+  "aloe_vera",
+  "antoryum",
+  "armut",
+  "asma",
+  "ataturk_cicegi",
+  "aycicegi",
+  "bakla",
+  "baldiran",
+  "bamya",
+  "baris_cicegi",
+  "begonvil",
+  "begonya",
+  "benjamin",
+  "bezelye",
+  "biber",
+  "biberiye",
+  "bogurtlen",
+  "brokoli",
+  "cam",
+  "ceviz",
+  "cilek",
+  "defne",
+  "dereotu",
+  "deve_tabani",
+  "difenbahya",
+  "domates",
+  "drasena",
+  "dut",
+  "ebegumeci",
+  "egrelti",
+  "elma",
+  "enginar",
+  "erik",
+  "fasulye",
+  "feslegen",
+  "findik",
+  "frenk_sogani",
+  "gelincik",
+  "gul",
+  "havuc",
+  "hibiskus",
+  "incir",
+  "isirgan",
+  "ispanak",
+  "kabak",
+  "kaktus",
+  "kalatea",
+  "karahindiba",
+  "kaucuk",
+  "kayisi",
+  "kekik",
+  "keman_yaprakli",
+  "kereviz",
+  "kiraz",
+  "kisnis",
+  "koleus",
+  "kurdele_cicegi",
+  "kuskonmaz",
+  "kuzukulagi",
+  "lahana",
+  "lale",
+  "lavanta",
+  "marul",
+  "maydanoz",
+  "melisa",
+  "menekse",
+  "misir",
+  "nane",
+  "nar",
+  "nergis",
+  "orkide",
+  "ortanca",
+  "palmiye",
+  "papatya",
+  "para_agaci",
+  "patates",
+  "patlican",
+  "pazi_pancar",
+  "peperomya",
+  "petunya",
+  "pilea",
+  "pirasa",
+  "pothos",
+  "rezene",
+  "roka",
+  "salatalik",
+  "sardunya",
+  "sarimsak",
+  "sarmasik",
+  "sefflera",
+  "seftali",
+  "semizotu",
+  "siklamen",
+  "sinir_otu",
+  "sogan",
+  "soya",
+  "sukulent",
+  "sumbul",
+  "taze_sogan",
+  "telgraf_cicegi",
+  "tere",
+  "turp",
+  "turuncgil",
+  "yaban_mersini",
+  "yabani_maydanozgil",
+  "yasemin",
+  "yonca",
+  "yuka",
+  "zakkum",
+  "zambak",
+  "zeytin",
+  "zz_bitkisi"
+ ],
+ "bitkiler": {
+  "maydanoz": {
+   "ad": "Maydanoz",
+   "latince": "Petroselinum crispum",
+   "hakkinda": "Maydanozgillerden iki yıllık bir mutfak otu. Düz ve kıvırcık yapraklı çeşitleri var.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate",
+   "uyari": "Doğadan topladıysan yeme. Zehirli baldıran bu aileden, yaprağı benzeyebilir. Gövdesi tüysüz ve mor beneklidir.",
+   "uyari_kaynak": "umn_baldiran"
+  },
+  "kisnis": {
+   "ad": "Kişniş",
+   "latince": "Coriandrum sativum",
+   "hakkinda": "Maydanozgillerden, yaprağı ve tohumu kullanılan tek yıllık bitki. Yaprağı maydanozdan daha yuvarlak dilimlidir.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate",
+   "uyari": "Doğadan topladıysan yeme. Zehirli baldıran bu aileden, yaprağı benzeyebilir. Gövdesi tüysüz ve mor beneklidir.",
+   "uyari_kaynak": "umn_baldiran"
+  },
+  "dereotu": {
+   "ad": "Dereotu",
+   "latince": "Anethum graveolens",
+   "hakkinda": "İplik gibi ince yapraklı, tek yıllık mutfak otu.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate",
+   "uyari": "Doğadan topladıysan yeme. Zehirli baldıran bu aileden, yaprağı benzeyebilir. Gövdesi tüysüz ve mor beneklidir.",
+   "uyari_kaynak": "umn_baldiran"
+  },
+  "rezene": {
+   "ad": "Rezene",
+   "latince": "Foeniculum vulgare",
+   "hakkinda": "İnce yapraklı, anason kokulu, uzun boylu bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate",
+   "uyari": "Doğadan topladıysan yeme. Zehirli baldıran bu aileden, yaprağı benzeyebilir. Gövdesi tüysüz ve mor beneklidir.",
+   "uyari_kaynak": "umn_baldiran"
+  },
+  "marul": {
+   "ad": "Marul",
+   "latince": "Lactuca sativa",
+   "hakkinda": "Papatyagillerden, serin havayı seven yapraklı sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "feslegen": {
+   "ad": "Fesleğen",
+   "latince": "Ocimum basilicum",
+   "hakkinda": "Sıcak ve güneş seven, kokulu tek yıllık bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "nane": {
+   "ad": "Nane",
+   "latince": "Mentha",
+   "hakkinda": "Nemli toprakta hızla yayılan, kokulu çok yıllık bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "ispanak": {
+   "ad": "Ispanak",
+   "latince": "Spinacia oleracea",
+   "hakkinda": "Serin mevsimde yetişen yapraklı sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "roka": {
+   "ad": "Roka",
+   "latince": "Eruca vesicaria",
+   "hakkinda": "Turpgillerden, acımsı yapraklı, çabuk büyüyen bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "kereviz": {
+   "ad": "Kereviz",
+   "latince": "Apium graveolens",
+   "hakkinda": "Maydanozgillerden, yaprağı maydanoza benzeyen, kokulu sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate",
+   "uyari": "Doğadan topladıysan yeme. Zehirli baldıran bu aileden, yaprağı benzeyebilir. Gövdesi tüysüz ve mor beneklidir.",
+   "uyari_kaynak": "umn_baldiran"
+  },
+  "pirasa": {
+   "ad": "Pırasa",
+   "latince": "Allium ampeloprasum",
+   "hakkinda": "Soğangillerden, uzun beyaz gövdeli kış sebzesi.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "sogan": {
+   "ad": "Soğan",
+   "latince": "Allium cepa",
+   "hakkinda": "Soğangillerden, katmanlı yumrusu yenen sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "taze_sogan": {
+   "ad": "Taze soğan",
+   "latince": "Allium fistulosum",
+   "hakkinda": "Yeşil, içi boş yapraklı soğangil.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "frenk_sogani": {
+   "ad": "Frenk soğanı",
+   "latince": "Allium schoenoprasum",
+   "hakkinda": "İnce boru yapraklı, mor çiçekli soğangil.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "sarimsak": {
+   "ad": "Sarımsak",
+   "latince": "Allium sativum",
+   "hakkinda": "Dişlerden oluşan başı kullanılan soğangil.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "lahana": {
+   "ad": "Lahana",
+   "latince": "Brassica oleracea",
+   "hakkinda": "Turpgillerden, serin iklim sebzesi.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "brokoli": {
+   "ad": "Brokoli",
+   "latince": "Brassica oleracea",
+   "hakkinda": "Lahanayla aynı türden, çiçek tomurcukları yenen sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "pazi_pancar": {
+   "ad": "Pazı veya pancar",
+   "latince": "Beta vulgaris",
+   "hakkinda": "Pazı ve pancar aynı türün çeşitleridir, yaprakları çok benzer.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "salatalik": {
+   "ad": "Salatalık",
+   "latince": "Cucumis sativus",
+   "hakkinda": "Kabakgillerden, sıcak ve bol su seven sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "kabak": {
+   "ad": "Kabak",
+   "latince": "Cucurbita",
+   "hakkinda": "Kabakgillerden, geniş yapraklı, sıcak seven sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "patlican": {
+   "ad": "Patlıcan",
+   "latince": "Solanum melongena",
+   "hakkinda": "Patlıcangillerden, sıcak seven sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "fasulye": {
+   "ad": "Fasulye",
+   "latince": "Phaseolus vulgaris",
+   "hakkinda": "Baklagillerden, taze ya da kuru tüketilen bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "havuc": {
+   "ad": "Havuç veya yabani havuç",
+   "latince": "Daucus carota",
+   "hakkinda": "Maydanozgillerden. Yabani havucun zehirli benzerleri var.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate",
+   "uyari": "Doğadan topladıysan yeme. Zehirli baldıran bu aileden, yaprağı benzeyebilir. Gövdesi tüysüz ve mor beneklidir.",
+   "uyari_kaynak": "umn_baldiran"
+  },
+  "turp": {
+   "ad": "Turp",
+   "latince": "Raphanus",
+   "hakkinda": "Turpgillerden, kökü yenen, çabuk büyüyen sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "patates": {
+   "ad": "Patates",
+   "latince": "Solanum tuberosum",
+   "hakkinda": "Patlıcangillerden, yumrusu yenen bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "domates": {
+   "ad": "Domates",
+   "latince": "Solanum lycopersicum",
+   "hakkinda": "Patlıcangillerden, bol güneş ve düzenli sulama isteyen sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "biber": {
+   "ad": "Biber",
+   "latince": "Capsicum annuum",
+   "hakkinda": "Patlıcangillerden, sıcak seven sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "asma": {
+   "ad": "Asma (üzüm)",
+   "latince": "Vitis vinifera",
+   "hakkinda": "Tırmanıcı, uzun ömürlü bitki. Meyvesi üzümdür.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "cilek": {
+   "ad": "Çilek",
+   "latince": "Fragaria",
+   "hakkinda": "Gülgillerden, alçak boylu, kollarıyla yayılan bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "biberiye": {
+   "ad": "Biberiye",
+   "latince": "Salvia rosmarinus",
+   "hakkinda": "Güneş seven, az su isteyen kokulu çalı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "lavanta": {
+   "ad": "Lavanta",
+   "latince": "Lavandula",
+   "hakkinda": "Kuru ve güneşli yer seven, mor çiçekli çalı."
+  },
+  "kekik": {
+   "ad": "Kekik",
+   "latince": "Thymus, Origanum",
+   "hakkinda": "Güneşli ve kuru yerlerde yetişen kokulu bitkiler.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "adacayi": {
+   "ad": "Adaçayı",
+   "latince": "Salvia officinalis",
+   "hakkinda": "Tüylü, gri yeşil yapraklı kokulu çalı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "karahindiba": {
+   "ad": "Karahindiba",
+   "latince": "Taraxacum",
+   "hakkinda": "Sarı çiçekli, kazık köklü yaygın yabani bitki."
+  },
+  "semizotu": {
+   "ad": "Semizotu",
+   "latince": "Portulaca oleracea",
+   "hakkinda": "Etli yapraklı, yere yayılan tek yıllık bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "isirgan": {
+   "ad": "Isırgan otu",
+   "latince": "Urtica",
+   "hakkinda": "Yakıcı tüyleri olan bitki. Çıplak elle dokunma."
+  },
+  "ebegumeci": {
+   "ad": "Ebegümeci",
+   "latince": "Malva",
+   "hakkinda": "Yuvarlak loplu yapraklı, pembe mor çiçekli yabani bitki."
+  },
+  "kuzukulagi": {
+   "ad": "Kuzukulağı",
+   "latince": "Rumex",
+   "hakkinda": "Ekşi yapraklı yabani bitki."
+  },
+  "tere": {
+   "ad": "Tere veya su teresi",
+   "latince": "Lepidium, Nasturtium",
+   "hakkinda": "Turpgillerden, keskin tatlı küçük yapraklı bitkiler.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "enginar": {
+   "ad": "Enginar",
+   "latince": "Cynara",
+   "hakkinda": "İri, dikenli yapraklı, tomurcuğu yenen bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "kuskonmaz": {
+   "ad": "Kuşkonmaz",
+   "latince": "Asparagus officinalis",
+   "hakkinda": "Genç sürgünleri yenen çok yıllık bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "bamya": {
+   "ad": "Bamya",
+   "latince": "Abelmoschus esculentus",
+   "hakkinda": "Ebegümecigillerden, sıcak seven sebze.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "bezelye": {
+   "ad": "Bezelye",
+   "latince": "Pisum sativum",
+   "hakkinda": "Baklagillerden, sülükleriyle tırmanan bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "bakla": {
+   "ad": "Bakla",
+   "latince": "Vicia faba",
+   "hakkinda": "Baklagillerden, serin mevsim bitkisi.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "misir": {
+   "ad": "Mısır",
+   "latince": "Zea mays",
+   "hakkinda": "Buğdaygillerden, sıcak ve güneş isteyen tek yıllık bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "soya": {
+   "ad": "Soya",
+   "latince": "Glycine max",
+   "hakkinda": "Baklagillerden tek yıllık bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "defne": {
+   "ad": "Defne",
+   "latince": "Laurus nobilis",
+   "hakkinda": "Hep yeşil, kokulu yapraklı Akdeniz ağacı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "zeytin": {
+   "ad": "Zeytin",
+   "latince": "Olea europaea",
+   "hakkinda": "Uzun ömürlü, kurağa dayanıklı Akdeniz ağacı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "incir": {
+   "ad": "İncir",
+   "latince": "Ficus carica",
+   "hakkinda": "İri loplu yapraklı meyve ağacı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "turuncgil": {
+   "ad": "Turunçgil (limon, portakal)",
+   "latince": "Citrus",
+   "hakkinda": "Dona duyarlı, hep yeşil meyve ağaçları.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "nar": {
+   "ad": "Nar",
+   "latince": "Punica granatum",
+   "hakkinda": "Kırmızı çiçekli, kurağa dayanıklı meyve ağacı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "elma": {
+   "ad": "Elma",
+   "latince": "Malus domestica",
+   "hakkinda": "Gülgillerden, serin iklim seven meyve ağacı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "armut": {
+   "ad": "Armut",
+   "latince": "Pyrus communis",
+   "hakkinda": "Gülgillerden meyve ağacı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "kiraz": {
+   "ad": "Kiraz veya vişne",
+   "latince": "Prunus avium, P. cerasus",
+   "hakkinda": "Gülgillerden meyve ağacı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "seftali": {
+   "ad": "Şeftali",
+   "latince": "Prunus persica",
+   "hakkinda": "Gülgillerden, ılıman iklim seven meyve ağacı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "kayisi": {
+   "ad": "Kayısı",
+   "latince": "Prunus armeniaca",
+   "hakkinda": "Gülgillerden, erken çiçek açan meyve ağacı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "erik": {
+   "ad": "Erik",
+   "latince": "Prunus",
+   "hakkinda": "Gülgillerden meyve ağacı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "dut": {
+   "ad": "Dut",
+   "latince": "Morus",
+   "hakkinda": "Farklı biçimli yaprakları aynı ağaçta görülebilen meyve ağacı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "ceviz": {
+   "ad": "Ceviz",
+   "latince": "Juglans regia",
+   "hakkinda": "İri, bileşik yapraklı ağaç.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "findik": {
+   "ad": "Fındık",
+   "latince": "Corylus avellana",
+   "hakkinda": "Yuvarlak, dişli yapraklı çalı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "ahududu": {
+   "ad": "Ahududu",
+   "latince": "Rubus idaeus",
+   "hakkinda": "Gülgillerden, dikenli çalı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "bogurtlen": {
+   "ad": "Böğürtlen",
+   "latince": "Rubus",
+   "hakkinda": "Dikenli, yayılan çalı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "yaban_mersini": {
+   "ad": "Yaban mersini",
+   "latince": "Vaccinium",
+   "hakkinda": "Asitli toprak seven çalı.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "melisa": {
+   "ad": "Melisa (oğul otu)",
+   "latince": "Melissa officinalis",
+   "hakkinda": "Limon kokulu, naneye benzeyen bitki.",
+   "yeme": "Fotoğrafa bakıp yenir diyemem. Marketten ya da bahçenden aldığını bildiğin ürünü yıka, küflü, çürük ya da yumuşamış yerleri yeme.",
+   "yeme_kaynak": "iastate"
+  },
+  "baldiran": {
+   "ad": "Baldıran",
+   "latince": "Conium maculatum",
+   "hakkinda": "Gövdesi tüysüz, içi boş ve mor beneklidir. Maydanoz ve yabani havuçla karıştırılabilir.",
+   "zehirli": "Bütün parçaları çok zehirli, az miktarı bile öldürebilir. Çıplak elle dokunma.",
+   "zehir_kaynak": "umn_baldiran"
+  },
+  "yabani_maydanozgil": {
+   "ad": "Yabani maydanozgil",
+   "latince": "Apiaceae",
+   "hakkinda": "Maydanoz ailesinden yabani bir bitki. Bu ailede çok zehirli türler var.",
+   "uyari": "Doğadan topladıysan yeme. Zehirli baldıran bu aileden, yaprağı benzeyebilir. Gövdesi tüysüz ve mor beneklidir.",
+   "uyari_kaynak": "umn_baldiran",
+   "zehirli": "Bu ailede çok zehirli bitkiler var. Yeme.",
+   "zehir_kaynak": "umn_baldiran"
+  },
+  "deve_tabani": {
+   "ad": "Deve tabanı",
+   "latince": "Monstera deliciosa",
+   "hakkinda": "Delikli iri yapraklı, dolaylı ışık seven tırmanıcı ev bitkisi."
+  },
+  "pothos": {
+   "ad": "Potos (salon sarmaşığı)",
+   "latince": "Epipremnum aureum",
+   "hakkinda": "Az ışığa dayanan, sarkan ev bitkisi. Toprağın üstü kuruyunca sula.",
+   "zehirli": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+   "zehir_kaynak": "poison"
+  },
+  "kurdele_cicegi": {
+   "ad": "Kurdele çiçeği",
+   "latince": "Chlorophytum comosum",
+   "hakkinda": "İnce uzun, çizgili yapraklı, bakımı kolay ev bitkisi."
+  },
+  "baris_cicegi": {
+   "ad": "Barış çiçeği",
+   "latince": "Spathiphyllum",
+   "hakkinda": "Beyaz çiçekli ev bitkisi. Susayınca yaprakları sarkar.",
+   "zehirli": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+   "zehir_kaynak": "poison"
+  },
+  "kaucuk": {
+   "ad": "Kauçuk bitkisi",
+   "latince": "Ficus elastica",
+   "hakkinda": "Parlak, kalın yapraklı ev bitkisi."
+  },
+  "benjamin": {
+   "ad": "Benjamin",
+   "latince": "Ficus benjamina",
+   "hakkinda": "Küçük yapraklı, yeri değişince yaprak dökebilen ev ağacı."
+  },
+  "keman_yaprakli": {
+   "ad": "Keman yapraklı kauçuk",
+   "latince": "Ficus lyrata",
+   "hakkinda": "İri, keman biçimli yapraklı ev bitkisi."
+  },
+  "zz_bitkisi": {
+   "ad": "ZZ bitkisi (zamia)",
+   "latince": "Zamioculcas zamiifolia",
+   "hakkinda": "Parlak yapraklı, az su ve az ışığa dayanan ev bitkisi."
+  },
+  "aloe_vera": {
+   "ad": "Aloe vera",
+   "latince": "Aloe vera",
+   "hakkinda": "Etli yapraklı bitki. Toprağı kuruyunca sula."
+  },
+  "para_agaci": {
+   "ad": "Para ağacı (Crassula)",
+   "latince": "Crassula ovata",
+   "hakkinda": "Etli yapraklı ev bitkisi. Seyrek sula, bol ışık ver."
+  },
+  "afrika_menekse": {
+   "ad": "Afrika menekşesi",
+   "latince": "Streptocarpus ionanthus",
+   "hakkinda": "Tüylü yapraklı, küçük çiçekli ev bitkisi. Yaprağını ıslatma."
+  },
+  "difenbahya": {
+   "ad": "Difenbahya",
+   "latince": "Dieffenbachia",
+   "hakkinda": "İri, benekli yapraklı ev bitkisi.",
+   "zehirli": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+   "zehir_kaynak": "poison"
+  },
+  "drasena": {
+   "ad": "Drasena",
+   "latince": "Dracaena",
+   "hakkinda": "Uzun, şerit yapraklı ev bitkisi."
+  },
+  "antoryum": {
+   "ad": "Antoryum",
+   "latince": "Anthurium",
+   "hakkinda": "Parlak kırmızı çiçek yapraklı ev bitkisi."
+  },
+  "sardunya": {
+   "ad": "Sardunya",
+   "latince": "Pelargonium",
+   "hakkinda": "Balkonların klasik çiçeği. Güneş ister, fazla suyu sevmez."
+  },
+  "begonya": {
+   "ad": "Begonya",
+   "latince": "Begonia",
+   "hakkinda": "Yarı gölge seven, etli yapraklı süs bitkisi."
+  },
+  "siklamen": {
+   "ad": "Siklamen",
+   "latince": "Cyclamen",
+   "hakkinda": "Serin yer seven, kalp yapraklı kış çiçeği."
+  },
+  "orkide": {
+   "ad": "Orkide",
+   "latince": "Phalaenopsis",
+   "hakkinda": "Dolaylı ışık seven, uzun süre çiçekli kalan ev bitkisi."
+  },
+  "ataturk_cicegi": {
+   "ad": "Atatürk çiçeği",
+   "latince": "Euphorbia pulcherrima",
+   "hakkinda": "Kışın kızaran yapraklarıyla bilinen ev bitkisi."
+  },
+  "sarmasik": {
+   "ad": "Duvar sarmaşığı",
+   "latince": "Hedera",
+   "hakkinda": "Duvarlara tutunan, gölgeye dayanıklı sarmaşık.",
+   "zehirli": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+   "zehir_kaynak": "usask"
+  },
+  "kaktus": {
+   "ad": "Kaktüs",
+   "latince": "Cactaceae",
+   "hakkinda": "Dikenli, çok az su isteyen bitkiler."
+  },
+  "sukulent": {
+   "ad": "Sukulent",
+   "latince": "Echeveria, Sempervivum, Kalanchoe",
+   "hakkinda": "Etli yapraklarında su depolayan bitkiler. Seyrek sula."
+  },
+  "telgraf_cicegi": {
+   "ad": "Telgraf çiçeği",
+   "latince": "Tradescantia",
+   "hakkinda": "Sarkan, çoğu mor ya da çizgili yapraklı bitki."
+  },
+  "peperomya": {
+   "ad": "Peperomya",
+   "latince": "Peperomia",
+   "hakkinda": "Kalın yapraklı, küçük ev bitkisi."
+  },
+  "pilea": {
+   "ad": "Çin para bitkisi (Pilea)",
+   "latince": "Pilea peperomioides",
+   "hakkinda": "Yuvarlak yapraklı küçük ev bitkisi."
+  },
+  "sefflera": {
+   "ad": "Şeflera",
+   "latince": "Heptapleurum",
+   "hakkinda": "Şemsiye gibi dizilen yapraklı ev bitkisi."
+  },
+  "kalatea": {
+   "ad": "Kalatea veya maranta",
+   "latince": "Goeppertia, Maranta",
+   "hakkinda": "Desenli yapraklı, nem seven ev bitkisi."
+  },
+  "koleus": {
+   "ad": "Koleus (yaprak güzeli)",
+   "latince": "Coleus scutellarioides",
+   "hakkinda": "Renkli yapraklı süs bitkisi."
+  },
+  "petunya": {
+   "ad": "Petunya",
+   "latince": "Petunia",
+   "hakkinda": "Bol çiçekli, güneş seven balkon bitkisi."
+  },
+  "hibiskus": {
+   "ad": "Hibiskus",
+   "latince": "Hibiscus",
+   "hakkinda": "İri çiçekli, ışık seven süs bitkisi."
+  },
+  "begonvil": {
+   "ad": "Begonvil",
+   "latince": "Bougainvillea",
+   "hakkinda": "Güneş seven, renkli yapraklı tırmanıcı."
+  },
+  "zakkum": {
+   "ad": "Zakkum",
+   "latince": "Nerium oleander",
+   "hakkinda": "Akdeniz'de yaygın, hep yeşil çalı.",
+   "zehirli": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+   "zehir_kaynak": "poison"
+  },
+  "ortanca": {
+   "ad": "Ortanca",
+   "latince": "Hydrangea macrophylla",
+   "hakkinda": "Yarı gölge ve nemli toprak seven, iri çiçekli çalı.",
+   "zehirli": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+   "zehir_kaynak": "usask"
+  },
+  "gul": {
+   "ad": "Gül",
+   "latince": "Rosa",
+   "hakkinda": "Dikenli, güneş seven çalı."
+  },
+  "lale": {
+   "ad": "Lale",
+   "latince": "Tulipa",
+   "hakkinda": "Soğanlı bahar çiçeği."
+  },
+  "papatya": {
+   "ad": "Papatya",
+   "latince": "Leucanthemum, Bellis, Matricaria",
+   "hakkinda": "Beyaz taç yapraklı, sarı göbekli çiçekler."
+  },
+  "aycicegi": {
+   "ad": "Ayçiçeği",
+   "latince": "Helianthus annuus",
+   "hakkinda": "Bol güneş isteyen tek yıllık bitki."
+  },
+  "sumbul": {
+   "ad": "Sümbül",
+   "latince": "Hyacinthus",
+   "hakkinda": "Soğanlı, kokulu bahar çiçeği.",
+   "zehirli": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+   "zehir_kaynak": "usask"
+  },
+  "nergis": {
+   "ad": "Nergis",
+   "latince": "Narcissus",
+   "hakkinda": "Soğanlı bahar çiçeği.",
+   "zehirli": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+   "zehir_kaynak": "poison"
+  },
+  "zambak": {
+   "ad": "Zambak",
+   "latince": "Lilium",
+   "hakkinda": "Soğanlı, iri çiçekli bitki.",
+   "zehirli": "Zehirli bitkiler listesinde. Yeme, çocuklardan ve evcil hayvanlardan uzak tut.",
+   "zehir_kaynak": "usask"
+  },
+  "yasemin": {
+   "ad": "Yasemin",
+   "latince": "Jasminum",
+   "hakkinda": "Kokulu çiçekli tırmanıcı."
+  },
+  "gelincik": {
+   "ad": "Gelincik",
+   "latince": "Papaver rhoeas",
+   "hakkinda": "Kırmızı çiçekli tek yıllık kır bitkisi."
+  },
+  "egrelti": {
+   "ad": "Eğrelti otu",
+   "latince": "Polypodiopsida",
+   "hakkinda": "Gölge ve nem seven, çiçeksiz bitkiler."
+  },
+  "yuka": {
+   "ad": "Yuka",
+   "latince": "Yucca",
+   "hakkinda": "Sert, kılıç yapraklı bitki."
+  },
+  "palmiye": {
+   "ad": "Palmiye",
+   "latince": "Arecaceae",
+   "hakkinda": "Yelpaze ya da tüy biçimli yapraklı ağaçlar."
+  },
+  "cam": {
+   "ad": "Çam ailesi",
+   "latince": "Pinaceae",
+   "hakkinda": "İğne yapraklı, kozalaklı ağaçlar."
+  },
+  "yonca": {
+   "ad": "Yonca (üçgül)",
+   "latince": "Trifolium",
+   "hakkinda": "Üç yaprakçıklı baklagiller."
+  },
+  "sinir_otu": {
+   "ad": "Sinir otu",
+   "latince": "Plantago",
+   "hakkinda": "Yol kenarlarında yaygın, damarlı yapraklı bitki."
+  },
+  "menekse": {
+   "ad": "Menekşe",
+   "latince": "Viola",
+   "hakkinda": "Küçük çiçekli, kalp yapraklı bitkiler."
+  }
+ },
+ "benzer": [
+  [
+   "maydanoz",
+   "kisnis",
+   "kereviz",
+   "baldiran",
+   "yabani_maydanozgil",
+   "havuc"
+  ],
+  [
+   "dereotu",
+   "rezene"
+  ],
+  [
+   "nane",
+   "melisa",
+   "feslegen"
+  ],
+  [
+   "marul",
+   "ispanak",
+   "lahana",
+   "pazi_pancar",
+   "roka",
+   "kara_lahana"
+  ],
+  [
+   "sogan",
+   "taze_sogan",
+   "pirasa",
+   "frenk_sogani",
+   "sarimsak"
+  ]
+ ],
+ "kaynaklar": {
+  "umn_baldiran": {
+   "ad": "Minnesota Üniversitesi: Poison hemlock",
+   "url": "https://extension.umn.edu/identify-invasive-species/poison-hemlock"
+  },
+  "usask": {
+   "ad": "Saskatchewan Üniversitesi: Poisonous houseplants",
+   "url": "https://gardening.usask.ca/articles-and-lists/articles-indoor-growing/poisonous-houseplants.php"
+  }
+ }
+}
